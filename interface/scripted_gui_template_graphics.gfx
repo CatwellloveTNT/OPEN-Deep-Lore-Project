@@ -215,7 +215,11 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_arc_8_acr_tank"
 		textureFile = "/gfx/interface/scripted_gui_graphics/botns_acr_tank_unit.dds"
-	}	
+	}
+	spriteType = {
+		name = "GFX_arc_8_acr_ifv"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_acr_ifv_unit.dds"
+	}		
 	spriteType = {
 		name = "GFX_botns_troop_select_box"
 		textureFile = "/gfx/interface/scripted_gui_graphics/botns_troop_select_box.dds"
@@ -231,5 +235,29 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_botns_unit_select_window_close_button"
 		textureFile = "/gfx/interface/scripted_gui_graphics/botns_unit_select_window_close_button.dds"
-	}		
+	}	
+	spriteType = {
+		name = "GFX_botns_1_8_armcav_unit_card"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_1_8_armcav_unit_select_card.dds"
+	}	
+	spriteType = {
+		name = "GFX_botns_2_8_armcav_unit_card"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_2_8_armcav_unit_select_card.dds"
+	}	
+	spriteType = {
+		name = "GFX_botns_3_1_armoured_unit_card"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_3_1_armoured_unit_select_card.dds"
+	}	
+	spriteType = {
+		name = "GFX_botns_plains_terrain"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_plains_terrain_tab.dds"
+	}	
+	spriteType = {
+		name = "GFX_botns_hills_terrain"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_hills_terrain_tab.dds"
+	}
+	spriteType = {
+		name = "GFX_botns_urban_terrain"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_urban_terrain_tab.dds"
+	}						
 }

@@ -11,11 +11,40 @@ scripted_gui = {
           has_country_flag = lav_botns_unit_select_opener
 
       }
+
       close_button_visible = {
 
           has_country_flag = lav_botns_unit_select_opener
 
-      }      
+      }     
+      
+      1_1_armoured_card_visible = {
+
+        AND = {
+
+         has_country_flag = lav_botns_unit_select_opener 
+
+        }
+
+      }
+      2_1_armoured_card_visible = {
+
+        AND = {
+
+         has_country_flag = lav_botns_unit_select_opener 
+
+        }
+
+      }    
+      3_1_armoured_card_visible = {
+
+        AND = {
+
+         has_country_flag = lav_botns_unit_select_opener 
+
+        }
+
+      }        
     }
 
   effects = {
@@ -24,6 +53,28 @@ scripted_gui = {
     close_button_click = {
         clr_country_flag = lav_botns_unit_select_opener
     }
+
+    1_1_armoured_card_click = {
+
+      set_country_flag = botns_1_1_armoured_selected
+      clr_country_flag = botns_2_1_armoured_selected
+      clr_country_flag = botns_3_1_armoured_selected      
+
+    }
+    2_1_armoured_card_click = {
+
+      set_country_flag = botns_2_1_armoured_selected
+      clr_country_flag = botns_1_1_armoured_selected
+      clr_country_flag = botns_3_1_armoured_selected        
+
+    }  
+    3_1_armoured_card_click = {
+
+      set_country_flag = botns_3_1_armoured_selected
+      clr_country_flag = botns_2_1_armoured_selected
+      clr_country_flag = botns_1_1_armoured_selected        
+
+    }      
 
    }
 

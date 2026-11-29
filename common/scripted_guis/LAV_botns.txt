@@ -4,6 +4,231 @@ scripted_gui = {
     window_name = "lav_botns_ui_window"
 
 
+    triggers = {
+      troop_box_1_1_armoured_chosen_visible = {
+
+        has_country_flag = botns_1_1_armoured_selected
+
+      }
+      troop_box_2_1_armoured_chosen_visible = {
+
+        has_country_flag = botns_2_1_armoured_selected
+
+      }      
+      troop_box_3_1_armoured_chosen_visible = {
+
+        has_country_flag = botns_3_1_armoured_selected
+
+      }    
+      
+      botns_plains_terrain_visible = {
+
+      has_global_flag = botns_plains_terrain
+      NOT = {
+        OR = {
+         has_global_flag = botns_hills_terrain 
+         has_global_flag = botns_urban_terrain 
+        }
+      }
+
+      }   
+      botns_hills_terrain_visible = {
+
+      has_global_flag = botns_hills_terrain
+      NOT = {
+        OR = {
+         has_global_flag = botns_plains_terrain 
+         has_global_flag = botns_urban_terrain 
+        }
+      }
+
+      }  
+      botns_urban_terrain_visible = {
+
+      has_global_flag = botns_urban_terrain
+      NOT = {
+        OR = {
+         has_global_flag = botns_plains_terrain 
+         has_global_flag = botns_hills_terrain 
+        }
+      }
+
+      }  
+      
+    cohesion_bar_1_left_1_1_visible = {
+
+
+      AND = {
+        has_country_flag = botns_1_1_armoured_selected
+        check_variable = {
+          var = global.1_1_armoured_cohesion 
+          value = 1
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }   
+
+    cohesion_bar_2_left_1_1_visible = {
+
+
+      AND = {
+        has_country_flag = botns_1_1_armoured_selected
+        check_variable = {
+          var = global.1_1_armoured_cohesion 
+          value = 2
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }    
+
+    cohesion_bar_3_left_1_1_visible = {
+
+
+      AND = {
+        has_country_flag = botns_1_1_armoured_selected
+        check_variable = {
+          var = global.1_1_armoured_cohesion 
+          value = 3
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }    
+    
+    cohesion_bar_1_left_2_1_visible = {
+
+
+      AND = {
+        has_country_flag = botns_2_1_armoured_selected
+        check_variable = {
+          var = global.2_1_armoured_cohesion 
+          value = 1
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }   
+
+    cohesion_bar_2_left_2_1_visible = {
+
+
+      AND = {
+        has_country_flag = botns_2_1_armoured_selected
+        check_variable = {
+          var = global.2_1_armoured_cohesion 
+          value = 2
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }    
+
+    cohesion_bar_3_left_2_1_visible = {
+
+
+      AND = {
+        has_country_flag = botns_2_1_armoured_selected
+        check_variable = {
+          var = global.2_1_armoured_cohesion 
+          value = 3
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }
+    
+    cohesion_bar_1_left_3_1_visible = {
+
+
+      AND = {
+        has_country_flag = botns_3_1_armoured_selected
+        check_variable = {
+          var = global.3_1_armoured_cohesion 
+          value = 1
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }   
+
+    cohesion_bar_2_left_3_1_visible = {
+
+
+      AND = {
+        has_country_flag = botns_3_1_armoured_selected
+        check_variable = {
+          var = global.3_1_armoured_cohesion 
+          value = 2
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }    
+
+    cohesion_bar_3_left_3_1_visible = {
+
+
+      AND = {
+        has_country_flag = botns_3_1_armoured_selected
+        check_variable = {
+          var = global.3_1_armoured_cohesion 
+          value = 3
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }    
+
+
+    }
+
 
    effects = {
 
@@ -11,6 +236,23 @@ scripted_gui = {
     troop_box_lav_click = {
         set_country_flag = lav_botns_unit_select_opener
     }
+    troop_box_1_1_armoured_chosen_click = {
+
+    set_country_flag = lav_botns_unit_select_opener
+
+    }
+    troop_box_2_1_armoured_chosen_click = {
+
+    set_country_flag = lav_botns_unit_select_opener
+
+    } 
+    troop_box_3_1_armoured_chosen_click = {
+
+    set_country_flag = lav_botns_unit_select_opener
+
+    }       
+
+
 
    }
 

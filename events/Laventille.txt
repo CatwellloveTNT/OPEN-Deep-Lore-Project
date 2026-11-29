@@ -1230,6 +1230,26 @@ country_event = { #kickoff event for the battle of the narva stretch
 		custom_effect_tooltip = lav_50_tt
 
 		set_global_flag = battle_of_the_narva_stretch_active
+		hidden_effect = {
+		random_list = {
+			34 = {
+				set_global_flag = botns_plains_terrain
+				clr_global_flag = botns_hills_terrain
+				clr_global_flag = botns_urban_terrain				
+			}
+			33 = {
+				set_global_flag = botns_hills_terrain
+				clr_global_flag = botns_plains_terrain
+				clr_global_flag = botns_urban_terrain					
+			}
+			33 = {
+				set_global_flag = botns_urban_terrain
+				clr_global_flag = botns_plains_terrain
+				clr_global_flag = botns_hills_terrain				
+			}							
+		}			
+		}
+
 
 		hidden_effect = {
 			ARC = {
@@ -1239,6 +1259,35 @@ country_event = { #kickoff event for the battle of the narva stretch
 				scoped_play_song = "lightgrid"
 			}			
 		}
+
+	}
+
+}
+
+country_event = { #testing event that removes some of laventille's botns cohesion var value for me to test to see if the cohesion bars work
+	id = lav.5000
+	title = lav.50.t
+	desc = lav.50.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #The time has come.
+		name = lav.50.a
+		ai_chance = {factor = 100}	
+
+
+		subtract_from_variable = {
+			global.1_1_armoured_cohesion = 1
+		}
+
+		subtract_from_variable = {
+			global.2_1_armoured_cohesion = 2
+		}	
+		
+		subtract_from_variable = {
+			global.3_1_armoured_cohesion = 3
+		}			
 
 	}
 
