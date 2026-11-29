@@ -1,6 +1,6 @@
 scripted_gui = {
   lav_botns_ui = {
-    context_type = player_context
+    context_type = decision_category
     window_name = "lav_botns_ui_window"
 
 
@@ -8,7 +8,9 @@ scripted_gui = {
    effects = {
 
 
-
+    troop_box_lav_click = {
+        set_country_flag = lav_botns_unit_select_opener
+    }
 
    }
 

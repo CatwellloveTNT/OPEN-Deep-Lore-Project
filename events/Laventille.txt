@@ -1182,6 +1182,15 @@ country_event = { #mayaro swaps sides
 		name = lav.48.a
 		ai_chance = {factor = 100}	
 
+		puppet = MAY
+
+		HAL = {
+		country_event = {
+			id = hal.3
+		}
+	}
+
+
 	}
 
 }
@@ -1198,6 +1207,10 @@ country_event = { #laventille defeats halfiya, arad walks along the border betwe
 		ai_chance = {factor = 100}	
 
 		custom_effect_tooltip = lav_35_tt
+
+		set_country_flag = lav_wor_phase_5
+
+		mark_focus_tree_layout_dirty = yes
 
 	}
 

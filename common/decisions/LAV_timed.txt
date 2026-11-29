@@ -454,7 +454,7 @@ lav_wars_of_revenge = {
 	lav_defeat_halfiya = {
 		priority = 320
 		icon = GFX_decision_eng_trade_unions_support
-		days_mission_timeout = 730
+		days_mission_timeout = 9999
 		is_good = no
 		days_re_enable = 5
 

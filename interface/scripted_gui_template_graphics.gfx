@@ -204,5 +204,32 @@ spriteTypes = {
 		name = "GFX_tst_portugal_carrier_the_circuit"
 		textureFile = "/gfx/interface/scripted_gui_graphics/tst_portugal_carrier_the_circuit.dds"
 	}	
-
+	spriteType = {
+		name = "GFX_arc_8_acr_insignia"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_8_acr_insignia.dds"
+	}		
+	spriteType = {
+		name = "GFX_arc_8_acr_dismount_infantry"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_acr_dismount_infantry_unit.dds"
+	}	
+	spriteType = {
+		name = "GFX_arc_8_acr_tank"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_acr_tank_unit.dds"
+	}	
+	spriteType = {
+		name = "GFX_botns_troop_select_box"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_troop_select_box.dds"
+	}		
+	spriteType = {
+		name = "GFX_botns_cohesion_bar"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_cohesion_bar.dds"
+	}	
+	spriteType = {
+		name = "GFX_botns_unit_select_window"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_unit_select_window.dds"
+	}	
+	spriteType = {
+		name = "GFX_botns_unit_select_window_close_button"
+		textureFile = "/gfx/interface/scripted_gui_graphics/botns_unit_select_window_close_button.dds"
+	}		
 }

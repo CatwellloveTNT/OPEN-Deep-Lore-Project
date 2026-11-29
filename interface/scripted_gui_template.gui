@@ -1405,9 +1405,9 @@ guiTypes = {
 guiTypes = {
 
 	containerWindowType = {
-		name = "lav_botns_ui_window" # -------------------------------------- ARCADIAN PEN AND THE SWORD -----------------------------------------
+		name = "lav_botns_ui_window" # -------------------------------------- LAVENTILLIAN BATTLE OF THE NARVA STRETCH -----------------------------------------
 		position = { x = 10 y = 0}	 # PERFECT SIZE FOR THESE SCRIPTED GUIS ARE 550 x 770, REFERENCE THE ONE I DID FOR THE SOLARIS MINIGAME
-		size = { width = 0 height= 400 } # THE WIDTH DOES NOT MATTER, IT DOESNT CHANGE. 725 HEIGHT IS THE BEST I COULD MAKE IT LOOK
+		size = { width = 0 height= 600 } # THE WIDTH DOES NOT MATTER, IT DOESNT CHANGE. 725 HEIGHT IS THE BEST I COULD MAKE IT LOOK
 		orientation = center
 		origo = center
 #		fade_time = 100 DO NOT ENABLE THE FADE, WILL LITERALLY KILL EPILEPTICS
@@ -1422,44 +1422,168 @@ guiTypes = {
 #		}
 
 		buttonType = {
-			name = "aesa"
-			spriteType = "GFX_tristan_groundforce_icon"
+			name = "troop_box_lav"
+			spriteType = "GFX_botns_troop_select_box"
 			position = {
-				x = 30 y = -50
+				x = 20 y = -100
 			}
 			orientation = CENTER
-			scale = 0.45
+			scale = 0.40
 		}
 		buttonType = {
-			name = "warcongress"
-			spriteType = "GFX_tristan_airforce_icon"
+			name = "troop_box_arc"
+			spriteType = "GFX_botns_troop_select_box"
 			position = {
-				x = 270 y = 25
+				x = 285 y = -100
 			}
 			orientation = CENTER
-			scale = 0.47
+			scale = 0.40
+		}	
+		iconType = {
+			name = "8th_acr_insignia"
+			spriteType = "GFX_arc_8_acr_insignia"
+			position = {
+				x = 285 y = -250
+			}
+			pdx_tooltip = "8thacrtt"
+			orientation = CENTER
+			scale = 0.18
+		}	
+		iconType = {
+			name = "1st_armoured_insignia"
+			spriteType = "GFX_arc_8_acr_insignia"
+			position = {
+				x = 110 y = -250
+			}
+			orientation = CENTER
+			scale = 0.18
+		}	
+		iconType = {
+			name = "cohesion_bar_1_left"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 30 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}							
+		iconType = {
+			name = "cohesion_bar_2_left"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 70 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
 		}
-		instantTextBoxType = {
-			name = "airforcetext"
-			text = "War Congress Decisions"
+		iconType = {
+			name = "cohesion_bar_3_left"
+			spriteType = "GFX_botns_cohesion_bar"
 			position = {
-				x = 315 y = 80
+				x = 110 y = 200
 			}
 			orientation = CENTER
-		
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_1_right"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 455 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
 		}
-		instantTextBoxType = {
-			name = "groundforcetext"
-			text = "AESA Decisions"
+		iconType = {
+			name = "cohesion_bar_2_right"
+			spriteType = "GFX_botns_cohesion_bar"
 			position = {
-				x = 45 y = 85
+				x = 415 y = 200
 			}
 			orientation = CENTER
-		
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_3_right"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 375 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_4_right"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 335 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
 		}		
+		
+		instantTextBoxType = {
+			name = "cohesion_text_left"
+			text = "COHESION"
+			position = {
+				x = 55 y = 240
+			}
+			orientation = CENTER
+		
+		}	
+		instantTextBoxType = {
+			name = "cohesion_text_right"
+			text = "COHESION"
+			position = {
+				x = 375 y = 240
+			}
+			orientation = CENTER
+		
+		}			
 
 
 	}
 }
+guiTypes = {
 
+	containerWindowType = {
+		name = "lav_botns_unit_select_screen_ui_window" # -------------------------------------- LAVENTILLIAN BATTLE OF THE NARVA STRETCH -----------------------------------------
+		position = { x = 10 y = 0}	 # PERFECT SIZE FOR THESE SCRIPTED GUIS ARE 550 x 770, REFERENCE THE ONE I DID FOR THE SOLARIS MINIGAME
+		size = { width = 0 height= 600 } # THE WIDTH DOES NOT MATTER, IT DOESNT CHANGE. 725 HEIGHT IS THE BEST I COULD MAKE IT LOOK
+		orientation = center
+		origo = center
+#		fade_time = 100 DO NOT ENABLE THE FADE, WILL LITERALLY KILL EPILEPTICS
+		moveable = no
+#		fade_type = linear DO NOT ENABLE THE FADE, WILL LITERALLY KILL EPILEPTICS
+		click_to_front = no
+		clipping = no
+		
+	#	background = {
+#			name = "Background"		
+#			quadTextureSprite ="GFX_pro_the_third_skirmish_ui"
+#		}
+
+		
+		iconType = {
+			name = "lav_botns_unit_select_window"
+			spriteType = "GFX_botns_unit_select_window"
+			position = {
+				x = -350 y = -300
+			}
+			orientation = CENTER
+			scale = 0.70
+		}
+
+		buttonType = {
+			name = "close_button"
+			spriteType = "GFX_botns_unit_select_window_close_button"
+			position = {
+				x = 545 y = -300
+			}
+			orientation = CENTER
+			scale = 0.70
+		}		
+
+	}
+}
 

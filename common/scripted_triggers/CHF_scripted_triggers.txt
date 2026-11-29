@@ -19,10 +19,20 @@ chf_wins_the_jerdy_war_trigger = {
 }
 
 chf_wins_the_sister_war_trigger = {
+	OR = {
 	CHF = {
 		controls_state = 734
 		controls_state = 735
 	}
+	CHF = {
+		has_country_flag = chf_sister_war_active
+		FLA = {
+			surrender_progress > 0.70
+		}
+	}
+	}
+
+
 }
 
 chf_knocks_out_protea_in_the_final_skirmish_trigger = {
