@@ -823,3 +823,174 @@ lav_foreign_advisors = {
 
 
 }
+
+lav_botns = {
+
+
+	lav_botns_attack_1_1_armoured = { 
+		priority = 310
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		allowed = {
+			original_tag = LAV
+		}
+
+		available = {
+			OR = {
+				has_country_flag = botns_1_1_armoured_selected
+		#		has_country_flag = botns_2_1_armoured_selected
+		#		has_country_flag = botns_3_1_armoured_selected
+			}
+		}
+
+		visible = {
+			AND = {
+				has_global_flag = battle_of_the_narva_stretch_active				
+				has_country_flag = botns_1_1_armoured_selected
+			}
+
+		}
+
+		cost = 0
+
+		fire_only_once = yes
+
+		days_re_enable = 20
+
+		days_remove = 5
+
+		modifier = {
+		}
+
+		complete_effect = {
+
+			botns_lav_1_1_armoured_attacks_in_plains_vs_1_8 = yes
+			botns_lav_1_1_armoured_attacks_in_plains_vs_2_8 = yes
+			botns_lav_1_1_armoured_attacks_in_plains_vs_3_8 = yes
+			botns_lav_1_1_armoured_attacks_in_hills_vs_1_8 = yes
+			botns_lav_1_1_armoured_attacks_in_hills_vs_2_8 = yes
+			botns_lav_1_1_armoured_attacks_in_hills_vs_3_8 = yes
+			botns_lav_1_1_armoured_attacks_in_urban_vs_1_8 = yes
+			botns_lav_1_1_armoured_attacks_in_urban_vs_2_8 = yes
+			botns_lav_1_1_armoured_attacks_in_urban_vs_3_8 = yes									
+		}
+
+		ai_will_do = {
+			factor = 500
+		}		
+	}
+	
+	lav_botns_attack_2_1_armoured = { 
+		priority = 310
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		allowed = {
+			original_tag = LAV
+		}
+
+		available = {
+			OR = {
+		#		has_country_flag = botns_1_1_armoured_selected
+				has_country_flag = botns_2_1_armoured_selected
+		#		has_country_flag = botns_3_1_armoured_selected
+			}
+		}
+
+		visible = {
+			AND = {
+				has_global_flag = battle_of_the_narva_stretch_active				
+				has_country_flag = botns_2_1_armoured_selected
+			}
+
+		}
+
+		cost = 0
+
+		fire_only_once = yes
+
+		days_re_enable = 20
+
+		days_remove = 5
+
+		modifier = {
+		}
+
+		complete_effect = {
+
+
+			botns_lav_2_1_armoured_attacks_in_plains_vs_1_8 = yes
+			botns_lav_2_1_armoured_attacks_in_plains_vs_2_8 = yes
+			botns_lav_2_1_armoured_attacks_in_plains_vs_3_8 = yes
+			botns_lav_2_1_armoured_attacks_in_hills_vs_1_8 = yes
+			botns_lav_2_1_armoured_attacks_in_hills_vs_2_8 = yes
+			botns_lav_2_1_armoured_attacks_in_hills_vs_3_8 = yes
+			botns_lav_2_1_armoured_attacks_in_urban_vs_1_8 = yes
+			botns_lav_2_1_armoured_attacks_in_urban_vs_2_8 = yes
+			botns_lav_2_1_armoured_attacks_in_urban_vs_3_8 = yes	
+
+
+		}
+
+		ai_will_do = {
+			factor = 500
+		}		
+	}
+
+	lav_botns_attack_3_1_armoured = { 
+		priority = 310
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		allowed = {
+			original_tag = LAV
+		}
+
+		available = {
+			OR = {
+		#		has_country_flag = botns_1_1_armoured_selected
+		#		has_country_flag = botns_2_1_armoured_selected
+				has_country_flag = botns_3_1_armoured_selected
+			}
+		}
+
+		visible = {
+			AND = {
+				has_global_flag = battle_of_the_narva_stretch_active				
+				has_country_flag = botns_3_1_armoured_selected
+			}
+
+		}
+
+		cost = 0
+
+		fire_only_once = yes
+
+		days_re_enable = 20
+
+		days_remove = 5
+
+		modifier = {
+		}
+
+		complete_effect = {
+
+			botns_lav_3_1_armoured_attacks_in_plains_vs_1_8 = yes
+			botns_lav_3_1_armoured_attacks_in_plains_vs_2_8 = yes
+			botns_lav_3_1_armoured_attacks_in_plains_vs_3_8 = yes
+			botns_lav_3_1_armoured_attacks_in_hills_vs_1_8 = yes
+			botns_lav_3_1_armoured_attacks_in_hills_vs_2_8 = yes
+			botns_lav_3_1_armoured_attacks_in_hills_vs_3_8 = yes
+			botns_lav_3_1_armoured_attacks_in_urban_vs_1_8 = yes
+			botns_lav_3_1_armoured_attacks_in_urban_vs_2_8 = yes
+			botns_lav_3_1_armoured_attacks_in_urban_vs_3_8 = yes	
+
+		}
+
+		ai_will_do = {
+			factor = 500
+		}		
+	}
+
+}

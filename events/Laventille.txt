@@ -1230,6 +1230,7 @@ country_event = { #kickoff event for the battle of the narva stretch
 		custom_effect_tooltip = lav_50_tt
 
 		set_global_flag = battle_of_the_narva_stretch_active
+		set_global_flag = botns_lav_attacking
 		hidden_effect = {
 		random_list = {
 			34 = {
@@ -1292,5 +1293,68 @@ country_event = { #testing event that removes some of laventille's botns cohesio
 	}
 
 }
+country_event = { #testing event to see if arcadian vars are affected by botns lav attacks
+	id = lav.5001
+	title = lav.5001.t
+	desc = lav.5001.d
+	#picture = GFX_haki_terror_attack_event_image
 
+	is_triggered_only = yes
+
+	option = { #The time has come.
+		name = lav.5001.a
+		ai_chance = {factor = 100}	
+		
+
+	}
+
+}
+
+country_event = { #testing event to assign a unit to arcadia in the botns minigame
+	id = lav.5002
+	title = lav.5002.t
+	desc = lav.5002.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #The time has come.
+		name = lav.5002.a
+		ai_chance = {factor = 100}	
+		
+
+		random_list = {
+			34 = {
+				ARC = {
+					set_country_flag = arc_botns_1_8_acr_selected
+					clr_country_flag = arc_botns_2_8_acr_selected
+					clr_country_flag = arc_botns_3_8_acr_selected
+					
+					log = "arcadia has 1-8 acr selected"
+				}
+			}
+			33 = {
+				ARC = {
+					set_country_flag = arc_botns_2_8_acr_selected
+					clr_country_flag = arc_botns_1_8_acr_selected
+					clr_country_flag = arc_botns_3_8_acr_selected
+					
+					log = "arcadia has 2-8 acr selected"
+			
+				}
+			}
+			33 = {
+				ARC = {
+					set_country_flag = arc_botns_3_8_acr_selected
+					clr_country_flag = arc_botns_1_8_acr_selected
+					clr_country_flag = arc_botns_2_8_acr_selected
+					
+					log = "arcadia has 3-8 acr selected"
+				}
+			}						
+		}
+
+	}
+
+}
 

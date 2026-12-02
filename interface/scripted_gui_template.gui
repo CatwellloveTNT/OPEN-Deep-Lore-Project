@@ -1432,16 +1432,16 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "troop_box_1_1_armoured_chosen"
-			spriteType = "GFX_arc_8_acr_ifv"
+			spriteType = "GFX_botns_1_1_armoured_unit_card"
 			position = {
-				x = 25 y = -95
+				x = 27 y = -98
 			}
 			orientation = CENTER
-			scale = 0.38
+			scale = 0.226
 		}		
 		buttonType = {
 			name = "troop_box_2_1_armoured_chosen"
-			spriteType = "GFX_botns_2_8_armcav_unit_card"
+			spriteType = "GFX_botns_2_1_armoured_unit_card"
 			position = {
 				x = 27 y = -98
 			}
@@ -1456,7 +1456,8 @@ guiTypes = {
 			}
 			orientation = CENTER
 			scale = 0.226
-		}					
+		}
+							
 		
 		buttonType = {
 			name = "troop_box_arc"
@@ -1467,6 +1468,34 @@ guiTypes = {
 			orientation = CENTER
 			scale = 0.40
 		}	
+
+		buttonType = {
+			name = "troop_box_1_8_acr_chosen_lav"
+			spriteType = "GFX_botns_1_8_armcav_unit_card"
+			position = {
+				x = 291 y = -98
+			}
+			orientation = CENTER
+			scale = 0.226
+		}
+		buttonType = {
+			name = "troop_box_2_8_acr_chosen_lav"
+			spriteType = "GFX_botns_2_8_armcav_unit_card"
+			position = {
+				x = 291 y = -98
+			}
+			orientation = CENTER
+			scale = 0.226
+		}
+		buttonType = {
+			name = "troop_box_3_8_acr_chosen_lav"
+			spriteType = "GFX_botns_3_8_armcav_unit_card"
+			position = {
+				x = 291 y = -98
+			}
+			orientation = CENTER
+			scale = 0.226
+		}							
 		iconType = {
 			name = "8th_acr_insignia"
 			spriteType = "GFX_arc_8_acr_insignia"
@@ -1568,7 +1597,7 @@ guiTypes = {
 			scale = 0.25
 		}					
 		iconType = {
-			name = "cohesion_bar_1_right"
+			name = "cohesion_bar_1_right_1_8"
 			spriteType = "GFX_botns_cohesion_bar"
 			position = {
 				x = 455 y = 200
@@ -1577,7 +1606,7 @@ guiTypes = {
 			scale = 0.25
 		}
 		iconType = {
-			name = "cohesion_bar_2_right"
+			name = "cohesion_bar_2_right_1_8"
 			spriteType = "GFX_botns_cohesion_bar"
 			position = {
 				x = 415 y = 200
@@ -1586,7 +1615,7 @@ guiTypes = {
 			scale = 0.25
 		}	
 		iconType = {
-			name = "cohesion_bar_3_right"
+			name = "cohesion_bar_3_right_1_8"
 			spriteType = "GFX_botns_cohesion_bar"
 			position = {
 				x = 375 y = 200
@@ -1595,7 +1624,7 @@ guiTypes = {
 			scale = 0.25
 		}	
 		iconType = {
-			name = "cohesion_bar_4_right"
+			name = "cohesion_bar_4_right_1_8"
 			spriteType = "GFX_botns_cohesion_bar"
 			position = {
 				x = 335 y = 200
@@ -1603,6 +1632,114 @@ guiTypes = {
 			orientation = CENTER
 			scale = 0.25
 		}	
+		iconType = {
+			name = "cohesion_bar_1_right_2_8"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 455 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}
+		iconType = {
+			name = "cohesion_bar_2_right_2_8"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 415 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_3_right_2_8"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 375 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_4_right_2_8"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 335 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_1_right_3_8"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 455 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}
+		iconType = {
+			name = "cohesion_bar_2_right_3_8"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 415 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_3_right_3_8"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 375 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_4_right_3_8"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 335 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}
+		iconType = {
+			name = "cohesion_bar_1_right_4_8"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 455 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}
+		iconType = {
+			name = "cohesion_bar_2_right_4_8"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 415 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_3_right_4_8"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 375 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_4_right_4_8"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 335 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}					
 		iconType = {
 			name = "botns_plains_terrain"
 			spriteType = "GFX_botns_plains_terrain"
@@ -1632,7 +1769,27 @@ guiTypes = {
 			orientation = CENTER
 			pdx_tooltip = "botns_urban_tt"
 			scale = 0.22
-		}						
+		}
+		iconType = {
+			name = "botns_attack"
+			spriteType = "GFX_botns_attack_bar"
+			position = {
+				x = 165 y = -300
+			}
+			orientation = CENTER
+		#	pdx_tooltip = "botns_urban_tt"
+			scale = 0.22
+		}
+		iconType = {
+			name = "botns_defense"
+			spriteType = "GFX_botns_defense_bar"
+			position = {
+				x = 165 y = -300
+			}
+			orientation = CENTER
+		#	pdx_tooltip = "botns_urban_tt"
+			scale = 0.22
+		}										
 		
 		instantTextBoxType = {
 			name = "cohesion_text_left"
@@ -1697,7 +1854,7 @@ guiTypes = {
 		}	
 		buttonType = {
 			name = "1_1_armoured_card"
-			spriteType = "GFX_botns_1_8_armcav_unit_card"
+			spriteType = "GFX_botns_1_1_armoured_unit_card"
 			position = {
 				x = -350 y = -298
 			}
@@ -1706,7 +1863,7 @@ guiTypes = {
 		}	
 		buttonType = {
 			name = "2_1_armoured_card"
-			spriteType = "GFX_botns_2_8_armcav_unit_card"
+			spriteType = "GFX_botns_2_1_armoured_unit_card"
 			position = {
 				x = -60 y = -298
 			}

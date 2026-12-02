@@ -1,0 +1,1009 @@
+
+# ----------------------------- TANK VS TANK ATTACKS -----------------------------  #
+# 1-1 armoured is an ifv unit
+# 2-1 armoured is a tank unit
+# 3-1 armoured is a tank unit
+
+# 1-8 acr is an infantry dismount unit
+# 2-8 acr is an ifv unit
+# 3-8 acr is a tank unit
+# 4-8 acr is a vlap unit
+
+botns_lav_2_1_armoured_attacks_in_plains_vs_3_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_3_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = { #
+		global.3_8_acr_strength = 15
+	}
+	subtract_from_variable = {
+		global.3_8_acr_cohesion = 1
+	}	
+
+	botns_3_8_acr_strength_clamper = yes
+
+	botns_3_8_acr_cohesion_clamper = yes
+
+
+	}
+
+
+
+}
+botns_lav_2_1_armoured_attacks_in_hills_vs_3_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_3_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_8_acr_strength = 10
+	}
+	subtract_from_variable = {
+		global.3_8_acr_cohesion = 1
+	}	
+
+	botns_3_8_acr_strength_clamper = yes
+
+	botns_3_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_2_1_armoured_attacks_in_urban_vs_3_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_3_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_8_acr_strength = 5
+	}
+	subtract_from_variable = {
+		global.3_8_acr_cohesion = 1
+	}	
+
+	botns_3_8_acr_strength_clamper = yes
+
+	botns_3_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_3_1_armoured_attacks_in_plains_vs_3_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_3_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = { #
+		global.3_8_acr_strength = 15
+	}
+	subtract_from_variable = {
+		global.3_8_acr_cohesion = 1
+	}	
+
+	botns_3_8_acr_strength_clamper = yes
+
+	botns_3_8_acr_cohesion_clamper = yes
+
+
+	}
+
+
+
+}
+botns_lav_3_1_armoured_attacks_in_hills_vs_3_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_3_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_8_acr_strength = 10
+	}
+	subtract_from_variable = {
+		global.3_8_acr_cohesion = 1
+	}	
+
+	botns_3_8_acr_strength_clamper = yes
+
+	botns_3_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_3_1_armoured_attacks_in_urban_vs_3_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_3_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_8_acr_strength = 5
+	}
+	subtract_from_variable = {
+		global.3_8_acr_cohesion = 1
+	}	
+
+	botns_3_8_acr_strength_clamper = yes
+
+	botns_3_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+
+# ----------------------------- TANK VS IFV ATTACKS -----------------------------  #
+# 1-1 armoured is an ifv unit
+# 2-1 armoured is a tank unit
+# 3-1 armoured is a tank unit
+
+# 1-8 acr is an infantry dismount unit
+# 2-8 acr is an ifv unit
+# 3-8 acr is a tank unit
+# 4-8 acr is a vlap unit
+
+botns_lav_2_1_armoured_attacks_in_plains_vs_2_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_2_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = { #
+		global.2_8_acr_strength = 20
+	}
+	subtract_from_variable = {
+		global.2_8_acr_cohesion = 1
+	}	
+
+	botns_2_8_acr_strength_clamper = yes
+
+	botns_2_8_acr_cohesion_clamper = yes
+
+
+	}
+
+
+
+}
+botns_lav_2_1_armoured_attacks_in_hills_vs_2_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_2_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_8_acr_strength = 15
+	}
+	subtract_from_variable = {
+		global.2_8_acr_cohesion = 1
+	}	
+
+	botns_2_8_acr_strength_clamper = yes
+
+	botns_2_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_2_1_armoured_attacks_in_urban_vs_2_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_2_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_8_acr_strength = 5
+	}
+	subtract_from_variable = {
+		global.2_8_acr_cohesion = 1
+	}	
+
+	botns_2_8_acr_strength_clamper = yes
+
+	botns_2_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_3_1_armoured_attacks_in_plains_vs_2_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_2_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = { #
+		global.2_8_acr_strength = 20
+	}
+	subtract_from_variable = {
+		global.2_8_acr_cohesion = 1
+	}	
+
+	botns_2_8_acr_strength_clamper = yes
+
+	botns_2_8_acr_cohesion_clamper = yes
+
+
+	}
+
+
+
+}
+botns_lav_3_1_armoured_attacks_in_hills_vs_2_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_2_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_8_acr_strength = 15
+	}
+	subtract_from_variable = {
+		global.2_8_acr_cohesion = 1
+	}	
+
+	botns_2_8_acr_strength_clamper = yes
+
+	botns_2_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_3_1_armoured_attacks_in_urban_vs_2_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_2_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_8_acr_strength = 5
+	}
+	subtract_from_variable = {
+		global.2_8_acr_cohesion = 1
+	}	
+
+	botns_2_8_acr_strength_clamper = yes
+
+	botns_2_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+# ----------------------------- TANK VS INFANTRY ATTACKS -----------------------------  #
+# 1-1 armoured is an ifv unit
+# 2-1 armoured is a tank unit
+# 3-1 armoured is a tank unit
+
+# 1-8 acr is an infantry dismount unit
+# 2-8 acr is an ifv unit
+# 3-8 acr is a tank unit
+# 4-8 acr is a vlap unit
+
+botns_lav_2_1_armoured_attacks_in_plains_vs_1_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_1_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = { #
+		global.1_8_acr_strength = 25
+	}
+	subtract_from_variable = {
+		global.1_8_acr_cohesion = 1
+	}	
+
+	botns_1_8_acr_strength_clamper = yes
+
+	botns_1_8_acr_cohesion_clamper = yes
+
+
+	}
+
+
+
+}
+botns_lav_2_1_armoured_attacks_in_hills_vs_1_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_1_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_8_acr_strength = 22
+	}
+	subtract_from_variable = {
+		global.1_8_acr_cohesion = 1
+	}	
+
+	botns_1_8_acr_strength_clamper = yes
+
+	botns_1_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_2_1_armoured_attacks_in_urban_vs_1_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_1_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_8_acr_strength = 5
+	}
+	subtract_from_variable = {
+		global.1_8_acr_cohesion = 1
+	}	
+
+
+	botns_1_8_acr_strength_clamper = yes
+
+	botns_1_8_acr_cohesion_clamper = yes
+	}
+
+
+
+}
+botns_lav_3_1_armoured_attacks_in_plains_vs_1_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_1_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = { #
+		global.1_8_acr_strength = 25
+	}
+	subtract_from_variable = {
+		global.1_8_acr_cohesion = 1
+	}	
+
+	botns_1_8_acr_strength_clamper = yes
+
+	botns_1_8_acr_cohesion_clamper = yes
+
+
+	}
+
+
+
+}
+botns_lav_3_1_armoured_attacks_in_hills_vs_1_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_1_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_8_acr_strength = 22
+	}
+	subtract_from_variable = {
+		global.1_8_acr_cohesion = 1
+	}	
+
+	botns_1_8_acr_strength_clamper = yes
+
+	botns_1_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_3_1_armoured_attacks_in_urban_vs_1_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_1_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_8_acr_strength = 5
+	}
+	subtract_from_variable = {
+		global.1_8_acr_cohesion = 1
+	}	
+
+	botns_1_8_acr_strength_clamper = yes
+
+	botns_1_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+
+
+# ----------------------------- IFV VS TANK ATTACKS -----------------------------  #
+# 1-1 armoured is an ifv unit
+# 2-1 armoured is a tank unit
+# 3-1 armoured is a tank unit
+
+# 1-8 acr is an infantry dismount unit
+# 2-8 acr is an ifv unit
+# 3-8 acr is a tank unit
+# 4-8 acr is a vlap unit
+
+botns_lav_1_1_armoured_attacks_in_plains_vs_3_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_3_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = { #
+		global.3_8_acr_strength = 10
+	}
+	subtract_from_variable = {
+		global.3_8_acr_cohesion = 1
+	}	
+
+	botns_3_8_acr_strength_clamper = yes
+
+	botns_3_8_acr_cohesion_clamper = yes
+
+
+	}
+
+
+
+}
+botns_lav_1_1_armoured_attacks_in_hills_vs_3_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_3_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_8_acr_strength = 15
+	}
+	subtract_from_variable = {
+		global.3_8_acr_cohesion = 1
+	}	
+
+	botns_3_8_acr_strength_clamper = yes
+
+	botns_3_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_1_1_armoured_attacks_in_urban_vs_3_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_3_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_8_acr_strength = 5
+	}
+	subtract_from_variable = {
+		global.3_8_acr_cohesion = 1
+	}	
+
+	botns_3_8_acr_strength_clamper = yes
+
+	botns_3_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+
+# ----------------------------- IFV VS IFV ATTACKS -----------------------------  #
+# 1-1 armoured is an ifv unit
+# 2-1 armoured is a tank unit
+# 3-1 armoured is a tank unit
+
+# 1-8 acr is an infantry dismount unit
+# 2-8 acr is an ifv unit
+# 3-8 acr is a tank unit
+# 4-8 acr is a vlap unit
+
+botns_lav_1_1_armoured_attacks_in_plains_vs_2_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_2_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = { #
+		global.2_8_acr_strength = 15
+	}
+	subtract_from_variable = {
+		global.2_8_acr_cohesion = 1
+	}	
+
+	botns_2_8_acr_strength_clamper = yes
+
+	botns_2_8_acr_cohesion_clamper = yes
+
+
+	}
+
+
+
+}
+botns_lav_1_1_armoured_attacks_in_hills_vs_2_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_2_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_8_acr_strength = 15
+	}
+	subtract_from_variable = {
+		global.2_8_acr_cohesion = 1
+	}	
+
+	botns_2_8_acr_strength_clamper = yes
+
+	botns_2_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_1_1_armoured_attacks_in_urban_vs_2_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_2_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_8_acr_strength = 5
+	}
+	subtract_from_variable = {
+		global.2_8_acr_cohesion = 1
+	}	
+
+	botns_2_8_acr_strength_clamper = yes
+
+	botns_2_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+
+# ----------------------------- IFV VS INFANTRY ATTACKS -----------------------------  #
+# 1-1 armoured is an ifv unit
+# 2-1 armoured is a tank unit
+# 3-1 armoured is a tank unit
+
+# 1-8 acr is an infantry dismount unit
+# 2-8 acr is an ifv unit
+# 3-8 acr is a tank unit
+# 4-8 acr is a vlap unit
+
+botns_lav_1_1_armoured_attacks_in_plains_vs_1_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_1_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = { #
+		global.1_8_acr_strength = 20
+	}
+	subtract_from_variable = {
+		global.1_8_acr_cohesion = 1
+	}	
+
+	botns_1_8_acr_strength_clamper = yes
+
+	botns_1_8_acr_cohesion_clamper = yes
+
+
+	}
+
+
+
+}
+botns_lav_1_1_armoured_attacks_in_hills_vs_1_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_1_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_8_acr_strength = 17
+	}
+	subtract_from_variable = {
+		global.1_8_acr_cohesion = 1
+	}	
+
+	botns_1_8_acr_strength_clamper = yes
+
+	botns_1_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_1_1_armoured_attacks_in_urban_vs_1_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_1_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_8_acr_strength = 5
+	}
+	subtract_from_variable = {
+		global.1_8_acr_cohesion = 1
+	}	
+
+	botns_1_8_acr_strength_clamper = yes
+
+	botns_1_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+
+
+# ----------------------------- RETROFITTED VS VLAP TANK KILLERS ATTACKS -----------------------------  #
+
+botns_lav_1_1_retrofitted_vs_4_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_1_1_retrofitted_for_aa
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_4_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.4_8_acr_strength = 15
+	}
+	subtract_from_variable = {
+		global.4_8_acr_cohesion = 1
+	}	
+
+	botns_4_8_acr_strength_clamper = yes
+
+	botns_4_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_2_1_retrofitted_vs_4_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_2_1_retrofitted_for_aa
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_4_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.4_8_acr_strength = 15
+	}
+	subtract_from_variable = {
+		global.4_8_acr_cohesion = 1
+	}	
+
+	botns_4_8_acr_strength_clamper = yes
+
+	botns_4_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}
+botns_lav_3_1_retrofitted_vs_4_8 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_3_1_retrofitted_for_aa
+			ARC = {
+			OR = {
+				has_country_flag = arc_botns_4_8_acr_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.4_8_acr_strength = 15
+	}
+	subtract_from_variable = {
+		global.4_8_acr_cohesion = 1
+	}	
+
+	botns_4_8_acr_strength_clamper = yes
+
+	botns_4_8_acr_cohesion_clamper = yes
+
+	}
+
+
+
+}

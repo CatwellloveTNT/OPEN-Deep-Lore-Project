@@ -1,5 +1,5 @@
 scripted_gui = {
-  lav_botns_unit_Select_ui = {
+  lav_botns_unit_select_ui = {
     context_type = player_context
     window_name = "lav_botns_unit_select_screen_ui_window"
 

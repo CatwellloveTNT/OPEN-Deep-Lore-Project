@@ -19,7 +19,30 @@ scripted_gui = {
 
         has_country_flag = botns_3_1_armoured_selected
 
-      }    
+      } 
+      
+      troop_box_1_8_acr_chosen_lav_visible = {
+
+        ARC = {
+          has_country_flag = arc_botns_1_8_acr_selected
+        }
+
+      }  
+      troop_box_2_8_acr_chosen_lav_visible = {
+
+        ARC = {
+          has_country_flag = arc_botns_2_8_acr_selected
+        }
+
+      }  
+      
+      troop_box_3_8_acr_chosen_lav_visible = {
+
+        ARC = {
+          has_country_flag = arc_botns_2_8_acr_selected
+        }
+
+      }       
       
       botns_plains_terrain_visible = {
 
@@ -224,8 +247,368 @@ scripted_gui = {
 
 
 
+    }   
+    
+      botns_attack_visible = {
+
+      has_global_flag = botns_lav_attacking
+      NOT = {
+        OR = {
+         has_global_flag = botns_lav_defending
+        }
+      }
+
+      }     
+      botns_defense_visible = {
+
+      has_global_flag = botns_lav_defending
+      NOT = {
+        OR = {
+         has_global_flag = botns_lav_attacking
+        }
+      }
+
+      } 
+
+    cohesion_bar_1_right_1_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_1_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.1_8_acr_cohesion 
+          value = 1
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    } 
+    cohesion_bar_2_right_1_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_1_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.1_8_acr_cohesion 
+          value = 2
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }     
+    cohesion_bar_3_right_1_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_1_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.1_8_acr_cohesion 
+          value = 3
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }  
+    cohesion_bar_4_right_1_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_1_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.1_8_acr_cohesion 
+          value = 4
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    } 
+    
+    cohesion_bar_1_right_2_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_2_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.2_8_acr_cohesion 
+          value = 1
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    } 
+    cohesion_bar_2_right_2_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_2_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.2_8_acr_cohesion 
+          value = 2
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }     
+    cohesion_bar_3_right_2_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_2_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.2_8_acr_cohesion 
+          value = 3
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }  
+    cohesion_bar_4_right_2_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_2_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.2_8_acr_cohesion 
+          value = 4
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
     }    
 
+    cohesion_bar_1_right_3_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_3_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.3_8_acr_cohesion 
+          value = 1
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    } 
+    cohesion_bar_2_right_3_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_3_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.3_8_acr_cohesion 
+          value = 2
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }     
+    cohesion_bar_3_right_3_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_3_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.3_8_acr_cohesion 
+          value = 3
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }  
+    cohesion_bar_4_right_3_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_3_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.3_8_acr_cohesion 
+          value = 4
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }
+    
+    cohesion_bar_1_right_4_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_4_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.4_8_acr_cohesion 
+          value = 1
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    } 
+    cohesion_bar_2_right_4_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_4_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.4_8_acr_cohesion 
+          value = 2
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }     
+    cohesion_bar_3_right_4_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_4_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.4_8_acr_cohesion 
+          value = 3
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }  
+    cohesion_bar_4_right_4_8_visible = {
+
+
+      AND = {
+        ARC = {
+        has_country_flag = arc_botns_4_8_acr_selected
+        }
+
+        check_variable = {
+          var = global.4_8_acr_cohesion 
+          value = 4
+          compare = greater_than_or_equals
+        }
+      }
+
+
+
+
+
+
+    }     
 
     }
 
