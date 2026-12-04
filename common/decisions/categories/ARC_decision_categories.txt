@@ -38,6 +38,28 @@
 	}
 
 
+	ARC_botns = {
+		priority = 102
+
+		icon = SOV_paranoia
+
+		scripted_gui = arc_botns_ui
+
+		allowed = {
+			original_tag = ARC
+		}
+
+		visible = {
+			AND = {
+				has_global_flag = battle_of_the_narva_stretch_active
+			}
+		}
+
+		visible_when_empty = yes
+	
+	}	
+
+
 
 
 # ---------------------------------------------------------- BABIES FIRST DECISIONS TESTING # --------------------------------------------------------------------------------

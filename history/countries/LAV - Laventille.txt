@@ -91,7 +91,6 @@ if = {
 	set_technology = {
 		basic_light_tank_chassis = 1
 		basic_heavy_tank_chassis = 1
-		basic_medium_tank_chassis = 1
 		gwtank_chassis = 1
 	}
 }
@@ -138,6 +137,28 @@ add_ideas = {
 	lav_incompetent_recruitment_office_idea
 }
 
+
+	create_equipment_variant = {
+		name = "Rex"
+		type = modern_tank_chassis_1
+		parent_version = 0
+		modules = {
+			main_armament_slot = tank_medium_cannon
+			turret_type_slot = tank_modern_tank_turret
+			suspension_type_slot = tank_bogie_suspension
+			armor_type_slot = tank_cast_armor
+			engine_type_slot = tank_gasoline_engine
+			special_type_slot_1 = tank_radio_1
+			special_type_slot_2 = stabilizer
+			special_type_slot_3 = sloped_armor
+			special_type_slot_4 = easy_maintenance
+		}
+		upgrades = {
+			tank_nsb_engine_upgrade = 5
+			tank_nsb_armor_upgrade = 5
+		}
+	#	icon = "GFX_USA_improved_medium_tank_medium"
+	}
 
 # -------------------------------------- LAVENTILLE ECONOMY VARS --------------------------------------
 set_variable = { lav_eco_dynamic_st = 0.05 } #stability

@@ -200,6 +200,8 @@ on_actions = {
 			# GLOBAL	
 			set_variable = { global.botns_days = 0 }		
 			set_variable = { global.amount_of_narva_taken = 0 }			
+				
+			}
 			# FOR THE SHADOWLORD
 			set_variable = { global.number_of_arcadian_battalions_destroyed = 0 }
 			set_variable = { global.number_of_laventillian_battalions_destroyed = 0 }							

@@ -921,6 +921,153 @@ country_event = { #cls refuses to support Nova Yanov
 
 	}
 }
+country_event = { #arc wins the botns
+	id = arc.52
+	title = arc.52.t
+	desc = arc.52.d
+#	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { # they really are second to none...
+		name = arc.52.a
+		ai_chance = {factor = 100}
+
+		custom_effect_tooltip = arc.52_tt
+
+		clr_country_flag = arc_botns_unit_select_opener
+	}
+}
+country_event = { #1-1 armoured destroyed
+	id = arc.53
+	title = arc.53.t
+	desc = arc.53.d
+#	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { # Scum!
+		name = arc.53.a
+		ai_chance = {factor = 100}
+
+
+	}
+}
+country_event = { #2-1 armoured destroyed
+	id = arc.54
+	title = arc.54.t
+	desc = arc.54.d
+#	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { # Got em!
+		name = arc.53.a
+		ai_chance = {factor = 100}
+
+
+	}
+}
+country_event = { #3-1 armoured destroyed
+	id = arc.55
+	title = arc.55.t
+	desc = arc.55.d
+#	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { # Iced!
+		name = arc.55.a
+		ai_chance = {factor = 100}
+
+
+	}
+}
+country_event = { #1-8 armcav destroyed
+	id = arc.56
+	title = arc.56.t
+	desc = arc.56.d
+#	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { # Well, they were infantry...
+		name = arc.56.a
+		ai_chance = {factor = 100}
+
+
+	}
+}
+country_event = { #2-8 armcav destroyed
+	id = arc.57
+	title = arc.57.t
+	desc = arc.57.d
+#	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { # Not good
+		name = arc.57.a
+		ai_chance = {factor = 100}
+
+
+	}
+}
+country_event = { #3-8 armcav destroyed
+	id = arc.58
+	title = arc.58.t
+	desc = arc.58.d
+#	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { # That was our best unit!
+		name = arc.58.a
+		ai_chance = {factor = 100}
+
+
+	}
+}
+country_event = { #Arcadia loses the botns minigame
+	id = arc.59
+	title = arc.59.t
+	desc = arc.59.d
+#	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { # This is horrible!
+		name = arc.59.a
+		ai_chance = {factor = 100}
+
+		custom_effect_tooltip = arc.59_tt
+
+		clr_country_flag = arc_botns_unit_select_opener
+
+	}
+}
+country_event = { #laventille goes to war with Arcadia
+	id = arc.60
+	title = arc.60.t
+	desc = arc.60.d
+#	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { # A demon of our own making, about time we struck it down
+		name = arc.60.a
+		ai_chance = {factor = 100}
+
+		hidden_effect = {
+			news_event = {
+				id = news.41
+				days = 1
+			}
+		}
+
+
+	}
+}
 
 
 

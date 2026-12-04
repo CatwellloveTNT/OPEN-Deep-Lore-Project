@@ -827,6 +827,80 @@ lav_foreign_advisors = {
 lav_botns = {
 
 
+	lav_botns_retreat = { 
+		priority = 315
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		allowed = {
+			original_tag = LAV
+		}
+
+		available = {
+
+
+			AND = {
+				check_variable = {
+					var = global.amount_of_narva_taken
+					value = 10
+					compare = greater_than_or_equals
+				}
+				NOT = {
+				has_country_flag = botns_lav_locked_in
+				
+				LAV = {
+					OR = {
+						has_country_flag = botns_1_1_armoured_selected
+						has_country_flag = botns_2_1_armoured_selected
+						has_country_flag = botns_3_1_armoured_selected
+					}
+				}	
+			}
+			}
+			
+				
+
+		}
+
+		visible = {
+			AND = {
+				has_global_flag = battle_of_the_narva_stretch_active				
+			}
+		
+
+		}
+
+		cost = 0
+
+		fire_only_once = no
+
+		days_re_enable = 2
+
+		days_remove = 4
+
+		modifier = {
+		}
+
+		remove_effect = {
+		
+			
+		}
+
+		complete_effect = {
+			subtract_from_variable = {
+				global.amount_of_narva_taken = 10
+			}
+
+			botns_reset_turn = yes
+
+			custom_effect_tooltip = lav_botns_retreat_tt
+		}
+
+		ai_will_do = {
+			factor = 0
+		}		
+	}
+
 	lav_botns_attack_1_1_armoured = { 
 		priority = 310
 
@@ -840,8 +914,20 @@ lav_botns = {
 			OR = {
 				has_country_flag = botns_1_1_armoured_selected
 		#		has_country_flag = botns_2_1_armoured_selected
-		#		has_country_flag = botns_3_1_armoured_selected
+		#		has_country_flag = botns_3_1_armoured_selected			
 			}
+				NOT = {
+				has_country_flag = botns_lav_locked_in
+				}	
+				ARC = {
+					OR = {
+						has_country_flag = arc_botns_1_8_acr_selected
+						has_country_flag = arc_botns_2_8_acr_selected
+						has_country_flag = arc_botns_3_8_acr_selected
+					}
+				}				
+				
+
 		}
 
 		visible = {
@@ -849,21 +935,24 @@ lav_botns = {
 				has_global_flag = battle_of_the_narva_stretch_active				
 				has_country_flag = botns_1_1_armoured_selected
 			}
+		
 
 		}
 
 		cost = 0
 
-		fire_only_once = yes
+		fire_only_once = no
 
-		days_re_enable = 20
+		days_re_enable = 2
 
-		days_remove = 5
+		days_remove = 4
 
 		modifier = {
 		}
 
-		complete_effect = {
+		remove_effect = {
+
+			set_country_flag = botns_lav_locked_in			
 
 			botns_lav_1_1_armoured_attacks_in_plains_vs_1_8 = yes
 			botns_lav_1_1_armoured_attacks_in_plains_vs_2_8 = yes
@@ -873,11 +962,56 @@ lav_botns = {
 			botns_lav_1_1_armoured_attacks_in_hills_vs_3_8 = yes
 			botns_lav_1_1_armoured_attacks_in_urban_vs_1_8 = yes
 			botns_lav_1_1_armoured_attacks_in_urban_vs_2_8 = yes
-			botns_lav_1_1_armoured_attacks_in_urban_vs_3_8 = yes									
+			botns_lav_1_1_armoured_attacks_in_urban_vs_3_8 = yes	
+			
+			hidden_effect = {
+			if = {
+				limit = { has_global_flag = botns_lav_attacking }
+					random_list = {
+						34 = {
+							add_to_variable = {
+								global.amount_of_narva_taken = 15
+							}
+						}
+						33 = {
+							add_to_variable = {
+								global.amount_of_narva_taken = 8
+							}
+						}	
+						33 = {
+							add_to_variable = {
+								global.amount_of_narva_taken = 5
+							}
+						}											
+					}
+			}		
+			
+			
+			botns_narva_capture_amount_clamper = yes	
+			}
+			
 		}
 
 		ai_will_do = {
-			factor = 500
+			factor = 0
+			modifier = {
+				ARC = {
+					has_country_flag = arc_botns_1_8_acr_selected
+				}
+				add = 500
+			}
+			modifier = {
+				ARC = {
+					has_country_flag = arc_botns_2_8_acr_selected
+				}
+				add = 500
+			}	
+			modifier = {
+				ARC = {
+					has_country_flag = arc_botns_3_8_acr_selected
+				}
+				add = 500
+			}
 		}		
 	}
 	
@@ -896,6 +1030,17 @@ lav_botns = {
 				has_country_flag = botns_2_1_armoured_selected
 		#		has_country_flag = botns_3_1_armoured_selected
 			}
+				NOT = {
+				has_country_flag = botns_lav_locked_in
+				}			
+			
+				ARC = {
+					OR = {
+						has_country_flag = arc_botns_1_8_acr_selected
+						has_country_flag = arc_botns_2_8_acr_selected
+						has_country_flag = arc_botns_3_8_acr_selected
+					}
+				}
 		}
 
 		visible = {
@@ -908,17 +1053,18 @@ lav_botns = {
 
 		cost = 0
 
-		fire_only_once = yes
+		fire_only_once = no
 
-		days_re_enable = 20
+		days_re_enable = 2
 
-		days_remove = 5
+		days_remove = 4
 
 		modifier = {
 		}
 
-		complete_effect = {
+		remove_effect = {
 
+			set_country_flag = botns_lav_locked_in			
 
 			botns_lav_2_1_armoured_attacks_in_plains_vs_1_8 = yes
 			botns_lav_2_1_armoured_attacks_in_plains_vs_2_8 = yes
@@ -928,13 +1074,58 @@ lav_botns = {
 			botns_lav_2_1_armoured_attacks_in_hills_vs_3_8 = yes
 			botns_lav_2_1_armoured_attacks_in_urban_vs_1_8 = yes
 			botns_lav_2_1_armoured_attacks_in_urban_vs_2_8 = yes
-			botns_lav_2_1_armoured_attacks_in_urban_vs_3_8 = yes	
+			botns_lav_2_1_armoured_attacks_in_urban_vs_3_8 = yes		
+			
 
-
+			hidden_effect = {
+			if = {
+				limit = { has_global_flag = botns_lav_attacking }
+					random_list = {
+						34 = {
+							add_to_variable = {
+								global.amount_of_narva_taken = 15
+							}
+						}
+						33 = {
+							add_to_variable = {
+								global.amount_of_narva_taken = 8
+							}
+						}	
+						33 = {
+							add_to_variable = {
+								global.amount_of_narva_taken = 5
+							}
+						}											
+					}
+			}			
+			
+			
+			botns_narva_capture_amount_clamper = yes	
+			}
+			
+			
 		}
 
 		ai_will_do = {
-			factor = 500
+			factor = 0
+			modifier = {
+				ARC = {
+					has_country_flag = arc_botns_1_8_acr_selected
+				}
+				add = 500
+			}
+			modifier = {
+				ARC = {
+					has_country_flag = arc_botns_2_8_acr_selected
+				}
+				add = 500
+			}	
+			modifier = {
+				ARC = {
+					has_country_flag = arc_botns_3_8_acr_selected
+				}
+				add = 500
+			}
 		}		
 	}
 
@@ -953,6 +1144,18 @@ lav_botns = {
 		#		has_country_flag = botns_2_1_armoured_selected
 				has_country_flag = botns_3_1_armoured_selected
 			}
+
+				NOT = {
+				has_country_flag = botns_lav_locked_in
+				}
+				ARC = {
+					OR = {
+						has_country_flag = arc_botns_1_8_acr_selected
+						has_country_flag = arc_botns_2_8_acr_selected
+						has_country_flag = arc_botns_3_8_acr_selected
+					}
+				}				
+
 		}
 
 		visible = {
@@ -965,16 +1168,18 @@ lav_botns = {
 
 		cost = 0
 
-		fire_only_once = yes
+		fire_only_once = no
 
-		days_re_enable = 20
+		days_re_enable = 2
 
-		days_remove = 5
+		days_remove = 4
 
 		modifier = {
 		}
 
-		complete_effect = {
+		remove_effect = {
+
+			set_country_flag = botns_lav_locked_in			
 
 			botns_lav_3_1_armoured_attacks_in_plains_vs_1_8 = yes
 			botns_lav_3_1_armoured_attacks_in_plains_vs_2_8 = yes
@@ -985,11 +1190,62 @@ lav_botns = {
 			botns_lav_3_1_armoured_attacks_in_urban_vs_1_8 = yes
 			botns_lav_3_1_armoured_attacks_in_urban_vs_2_8 = yes
 			botns_lav_3_1_armoured_attacks_in_urban_vs_3_8 = yes	
+			
+			hidden_effect = {
+			if = {
+				limit = { has_global_flag = botns_lav_attacking }
+					random_list = {
+						34 = {
+							add_to_variable = {
+								global.amount_of_narva_taken = 15
+							}
+						}
+						33 = {
+							add_to_variable = {
+								global.amount_of_narva_taken = 8
+							}
+						}	
+						33 = {
+							add_to_variable = {
+								global.amount_of_narva_taken = 5
+							}
+						}											
+					}
+			}		
+			
+			botns_narva_capture_amount_clamper = yes	
+
+			}			
+
+			
+		}
+
+		complete_effect = {
+
+	
 
 		}
 
 		ai_will_do = {
-			factor = 500
+			factor = 0
+			modifier = {
+				ARC = {
+					has_country_flag = arc_botns_1_8_acr_selected
+				}
+				add = 500
+			}
+			modifier = {
+				ARC = {
+					has_country_flag = arc_botns_2_8_acr_selected
+				}
+				add = 500
+			}	
+			modifier = {
+				ARC = {
+					has_country_flag = arc_botns_3_8_acr_selected
+				}
+				add = 500
+			}					
 		}		
 	}
 

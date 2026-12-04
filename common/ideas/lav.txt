@@ -521,6 +521,41 @@ ideas = {
 				resistance_damage_to_garrison = -0.05
 
 			}
+		}	
+		
+		lav_demoralized_army = {
+			picture = warmed_up_pic
+
+			allowed = {
+				always = no
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+
+
+			modifier = {
+
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+				army_speed_factor = -0.20
+				army_org_factor = -0.10
+
+
+			}
 		}		
 
 

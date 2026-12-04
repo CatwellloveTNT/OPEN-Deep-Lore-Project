@@ -9,7 +9,7 @@ set_technology = {
 
 set_politics = {
 	ruling_party = democratic
-	last_election = "1936.1.1"
+	last_election = "2032.1.1"
 	election_frequency = 48
 	elections_allowed = yes
 }
@@ -19,4 +19,10 @@ set_popularities = {
 	fascism = 0
 	communism = 0
 	neutrality = 0
+}
+
+add_ideas = {
+	bats_bats_bats_idea
+	ponies_of_the_night_idea
+	arcadian_economic_dominance_idea
 }

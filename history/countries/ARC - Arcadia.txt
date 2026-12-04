@@ -144,7 +144,7 @@ set_rule = {
 }
 
 
-
+give_guarantee = NRN
 
 puppet = ART
 

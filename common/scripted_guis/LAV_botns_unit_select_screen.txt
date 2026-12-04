@@ -23,6 +23,10 @@ scripted_gui = {
         AND = {
 
          has_country_flag = lav_botns_unit_select_opener 
+         has_country_flag = lav_botns_1_1_armoured_active    
+         NOT = {
+          has_country_flag = lav_botns_1_1_armoured_dead
+         }    
 
         }
 
@@ -32,7 +36,11 @@ scripted_gui = {
         AND = {
 
          has_country_flag = lav_botns_unit_select_opener 
-
+         has_country_flag = lav_botns_2_1_armoured_active          
+         NOT = {
+          has_country_flag = lav_botns_2_1_armoured_dead
+         }  
+         
         }
 
       }    
@@ -41,6 +49,11 @@ scripted_gui = {
         AND = {
 
          has_country_flag = lav_botns_unit_select_opener 
+         has_country_flag = lav_botns_3_1_armoured_active    
+          NOT = {
+          has_country_flag = lav_botns_3_1_armoured_dead
+         }          
+         
 
         }
 
@@ -86,7 +99,7 @@ scripted_gui = {
     ai_test_variance = 0.1
 
     ai_check = {
-      has_global_flag = global_the_circuit_is_ongoing
+      has_global_flag = battle_of_the_narva_stretch_active
     }
 
    # ai_check_scope = {
@@ -97,6 +110,34 @@ scripted_gui = {
    ai_weights = {
    
  
+    1_1_armoured_card_click = {
+      ai_will_do = {
+        factor = 100
+        modifier = {
+          has_global_flag = botns_urban_terrain
+          add = 500
+        }
+      }
+    }
+    2_1_armoured_card_click = {
+      ai_will_do = {
+        factor = 100
+        modifier = {
+          has_global_flag = botns_hills_terrain
+          add = 500
+        }
+      }
+    }
+    3_1_armoured_card_click = {
+      ai_will_do = {
+        factor = 100
+        modifier = {
+          has_global_flag = botns_plains_terrain
+          add = 500
+        }
+      }
+    }
+
     }
 
 

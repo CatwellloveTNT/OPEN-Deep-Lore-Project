@@ -1,0 +1,11 @@
+laventille_tames_the_heavens = { 
+
+	ARC = {
+		AND = {
+		has_global_flag = to_tame_the_heavens_active
+		surrender_progress = 0.85
+		}
+
+
+	}
+	}

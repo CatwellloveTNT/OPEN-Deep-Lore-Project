@@ -1,0 +1,168 @@
+scripted_gui = {
+  arc_botns_unit_select_ui = {
+    context_type = player_context
+    window_name = "arc_botns_unit_select_screen_ui_window"
+
+
+
+    triggers = {
+      arc_botns_unit_select_window_visible = {
+
+          has_country_flag = arc_botns_unit_select_opener
+
+      }
+
+      close_button_arc_visible = {
+
+          has_country_flag = arc_botns_unit_select_opener
+
+      }     
+      
+      1_8_acr_card_visible = {
+
+        AND = {
+
+         has_country_flag = arc_botns_unit_select_opener 
+         has_country_flag = arc_botns_1_8_acr_active
+         NOT = {
+          has_country_flag = arc_botns_1_8_armcav_dead
+         }
+
+        }
+
+      }
+      2_8_acr_card_visible = {
+
+        AND = {
+
+         has_country_flag = arc_botns_unit_select_opener 
+         has_country_flag = arc_botns_2_8_acr_active  
+         NOT = {
+          has_country_flag = arc_botns_2_8_armcav_dead
+         }                
+
+        }
+
+      }    
+      3_8_acr_card_visible = {
+
+        AND = {
+
+         has_country_flag = arc_botns_unit_select_opener 
+         has_country_flag = arc_botns_3_8_acr_active     
+         NOT = {
+          has_country_flag = arc_botns_3_8_armcav_dead
+         }             
+
+        }
+
+      }        
+    }
+
+  effects = {
+
+
+    close_button_arc_click = {
+        clr_country_flag = arc_botns_unit_select_opener
+    }
+
+    1_8_acr_card_click = {
+
+      set_country_flag = arc_botns_1_8_acr_selected
+      clr_country_flag = arc_botns_2_8_acr_selected
+      clr_country_flag = arc_botns_3_8_acr_selected      
+
+    }
+    2_8_acr_card_click = {
+
+      set_country_flag = arc_botns_2_8_acr_selected
+      clr_country_flag = arc_botns_1_8_acr_selected
+      clr_country_flag = arc_botns_3_8_acr_selected        
+
+    }  
+    3_8_acr_card_click = {
+
+      set_country_flag = arc_botns_3_8_acr_selected
+      clr_country_flag = arc_botns_2_8_acr_selected
+      clr_country_flag = arc_botns_1_8_acr_selected        
+
+    }      
+
+   }
+
+    ai_enabled = {
+      always = yes
+    }
+
+    ai_test_interval = 50
+    ai_test_variance = 0.1
+
+    ai_check = {
+      has_global_flag = battle_of_the_narva_stretch_active
+    }
+
+   # ai_check_scope = {
+    #  
+    #}
+
+
+   ai_weights = {
+   
+     close_button_arc_click = {
+
+      ai_will_do = {
+        factor = 0
+        modifier = {
+          has_country_flag = arc_botns_1_8_acr_selected
+          add = 500
+        }
+        modifier = {
+          has_country_flag = arc_botns_2_8_acr_selected
+          add = 500
+        }     
+        modifier = {
+          has_country_flag = arc_botns_3_8_acr_selected
+          add = 500
+        }           
+      }
+
+
+     }
+
+
+    1_8_acr_card_click = {
+      ai_will_do = {
+        factor = 100
+        modifier = {
+          has_global_flag = botns_urban_terrain
+          add = 500
+        }
+      }
+    }
+    2_8_acr_card_click = {
+      ai_will_do = {
+        factor = 100
+        modifier = {
+          has_global_flag = botns_hills_terrain
+          add = 500
+        }
+      }
+    }
+    3_8_acr_card_click = {
+      ai_will_do = {
+        factor = 100
+        modifier = {
+          has_global_flag = botns_plains_terrain
+          add = 500
+        }
+      }
+    }         
+
+    }
+
+
+  }
+
+
+
+}

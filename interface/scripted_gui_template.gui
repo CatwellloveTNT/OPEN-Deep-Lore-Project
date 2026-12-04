@@ -1777,7 +1777,7 @@ guiTypes = {
 				x = 165 y = -300
 			}
 			orientation = CENTER
-		#	pdx_tooltip = "botns_urban_tt"
+			pdx_tooltip = "botns_attack_lav_tt"
 			scale = 0.22
 		}
 		iconType = {
@@ -1813,6 +1813,421 @@ guiTypes = {
 
 	}
 }
+
+
+guiTypes = {
+
+	containerWindowType = {
+		name = "arc_botns_ui_window" # -------------------------------------- ARCADIAN BATTLE OF THE NARVA STRETCH -----------------------------------------
+		position = { x = 10 y = 0}	 # PERFECT SIZE FOR THESE SCRIPTED GUIS ARE 550 x 770, REFERENCE THE ONE I DID FOR THE SOLARIS MINIGAME
+		size = { width = 0 height= 600 } # THE WIDTH DOES NOT MATTER, IT DOESNT CHANGE. 725 HEIGHT IS THE BEST I COULD MAKE IT LOOK
+		orientation = center
+		origo = center
+#		fade_time = 100 DO NOT ENABLE THE FADE, WILL LITERALLY KILL EPILEPTICS
+		moveable = no
+#		fade_type = linear DO NOT ENABLE THE FADE, WILL LITERALLY KILL EPILEPTICS
+		click_to_front = no
+		clipping = no
+		
+	#	background = {
+#			name = "Background"		
+#			quadTextureSprite ="GFX_pro_the_third_skirmish_ui"
+#		}
+
+		buttonType = {
+			name = "troop_box_lav_a"
+			spriteType = "GFX_botns_troop_select_box"
+			position = {
+				x = 20 y = -100
+			}
+			orientation = CENTER
+			scale = 0.40
+		}
+		buttonType = {
+			name = "troop_box_1_1_armoured_chosen_a"
+			spriteType = "GFX_botns_1_1_armoured_unit_card"
+			position = {
+				x = 27 y = -98
+			}
+			orientation = CENTER
+			scale = 0.226
+		}		
+		buttonType = {
+			name = "troop_box_2_1_armoured_chosen_a"
+			spriteType = "GFX_botns_2_1_armoured_unit_card"
+			position = {
+				x = 27 y = -98
+			}
+			orientation = CENTER
+			scale = 0.226
+		}	
+		buttonType = {
+			name = "troop_box_3_1_armoured_chosen_a"
+			spriteType = "GFX_botns_3_1_armoured_unit_card"
+			position = {
+				x = 27 y = -98
+			}
+			orientation = CENTER
+			scale = 0.226
+		}
+							
+		
+		buttonType = {
+			name = "troop_box_arc_a"
+			spriteType = "GFX_botns_troop_select_box"
+			position = {
+				x = 285 y = -100
+			}
+			orientation = CENTER
+			scale = 0.40
+		}	
+
+		buttonType = {
+			name = "troop_box_1_8_acr_chosen_lav_a"
+			spriteType = "GFX_botns_1_8_armcav_unit_card"
+			position = {
+				x = 291 y = -98
+			}
+			orientation = CENTER
+			scale = 0.226
+		}
+		buttonType = {
+			name = "troop_box_2_8_acr_chosen_lav_a"
+			spriteType = "GFX_botns_2_8_armcav_unit_card"
+			position = {
+				x = 291 y = -98
+			}
+			orientation = CENTER
+			scale = 0.226
+		}
+		buttonType = {
+			name = "troop_box_3_8_acr_chosen_lav_a"
+			spriteType = "GFX_botns_3_8_armcav_unit_card"
+			position = {
+				x = 291 y = -98
+			}
+			orientation = CENTER
+			scale = 0.226
+		}							
+		iconType = {
+			name = "8th_acr_insignia_a"
+			spriteType = "GFX_arc_8_acr_insignia"
+			position = {
+				x = 285 y = -250
+			}
+			pdx_tooltip = "8thacrtt"
+			orientation = CENTER
+			scale = 0.18
+		}	
+		iconType = {
+			name = "1st_armoured_insignia_a"
+			spriteType = "GFX_arc_8_acr_insignia"
+			position = {
+				x = 110 y = -250
+			}
+			orientation = CENTER
+			scale = 0.18
+		}	
+		iconType = {
+			name = "cohesion_bar_1_left_1_1_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 30 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}							
+		iconType = {
+			name = "cohesion_bar_2_left_1_1_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 70 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}
+		iconType = {
+			name = "cohesion_bar_3_left_1_1_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 110 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_1_left_2_1_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 30 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}							
+		iconType = {
+			name = "cohesion_bar_2_left_2_1_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 70 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}
+		iconType = {
+			name = "cohesion_bar_3_left_2_1_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 110 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}		
+		iconType = {
+			name = "cohesion_bar_1_left_3_1_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 30 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}							
+		iconType = {
+			name = "cohesion_bar_2_left_3_1_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 70 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}
+		iconType = {
+			name = "cohesion_bar_3_left_3_1_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 110 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}					
+		iconType = {
+			name = "cohesion_bar_1_right_1_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 455 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}
+		iconType = {
+			name = "cohesion_bar_2_right_1_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 415 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_3_right_1_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 375 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_4_right_1_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 335 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_1_right_2_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 455 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}
+		iconType = {
+			name = "cohesion_bar_2_right_2_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 415 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_3_right_2_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 375 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_4_right_2_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 335 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_1_right_3_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 455 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}
+		iconType = {
+			name = "cohesion_bar_2_right_3_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 415 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_3_right_3_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 375 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_4_right_3_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 335 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}
+		iconType = {
+			name = "cohesion_bar_1_right_4_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 455 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}
+		iconType = {
+			name = "cohesion_bar_2_right_4_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 415 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_3_right_4_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 375 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}	
+		iconType = {
+			name = "cohesion_bar_4_right_4_8_a"
+			spriteType = "GFX_botns_cohesion_bar"
+			position = {
+				x = 335 y = 200
+			}
+			orientation = CENTER
+			scale = 0.25
+		}					
+		iconType = {
+			name = "botns_plains_terrain"
+			spriteType = "GFX_botns_plains_terrain"
+			position = {
+				x = 165 y = 240
+			}
+			orientation = CENTER
+			pdx_tooltip = "botns_plains_tt"
+			scale = 0.22
+		}	
+		iconType = {
+			name = "botns_hills_terrain"
+			spriteType = "GFX_botns_hills_terrain"
+			position = {
+				x = 165 y = 240
+			}
+			orientation = CENTER
+			pdx_tooltip = "botns_hills_tt"			
+			scale = 0.22
+		}	
+		iconType = {
+			name = "botns_urban_terrain"
+			spriteType = "GFX_botns_urban_terrain"
+			position = {
+				x = 165 y = 240
+			}
+			orientation = CENTER
+			pdx_tooltip = "botns_urban_tt"
+			scale = 0.22
+		}
+		iconType = {
+			name = "botns_attack"
+			spriteType = "GFX_botns_attack_bar"
+			position = {
+				x = 165 y = -300
+			}
+			orientation = CENTER
+			pdx_tooltip = "botns_attack_arc_tt"
+			scale = 0.22
+		}
+		iconType = {
+			name = "botns_defense"
+			spriteType = "GFX_botns_defense_bar"
+			position = {
+				x = 165 y = -300
+			}
+			orientation = CENTER
+		#	pdx_tooltip = "botns_urban_tt"
+			scale = 0.22
+		}										
+		
+		instantTextBoxType = {
+			name = "cohesion_text_left"
+			text = "COHESION"
+			position = {
+				x = 55 y = 240
+			}
+			orientation = CENTER
+		
+		}	
+		instantTextBoxType = {
+			name = "cohesion_text_right"
+			text = "COHESION"
+			position = {
+				x = 375 y = 240
+			}
+			orientation = CENTER
+		
+		}			
+
+
+	}
+}
+
+
 guiTypes = {
 
 	containerWindowType = {
@@ -1873,6 +2288,75 @@ guiTypes = {
 		buttonType = {
 			name = "3_1_armoured_card"
 			spriteType = "GFX_botns_3_1_armoured_unit_card"
+			position = {
+				x = 230 y = -298
+			}
+			orientation = CENTER
+			scale = 0.33
+		}						
+
+	}
+}
+guiTypes = {
+
+	containerWindowType = {
+		name = "arc_botns_unit_select_screen_ui_window" # -------------------------------------- LAVENTILLIAN BATTLE OF THE NARVA STRETCH -----------------------------------------
+		position = { x = 10 y = 0}	 # PERFECT SIZE FOR THESE SCRIPTED GUIS ARE 550 x 770, REFERENCE THE ONE I DID FOR THE SOLARIS MINIGAME
+		size = { width = 0 height= 600 } # THE WIDTH DOES NOT MATTER, IT DOESNT CHANGE. 725 HEIGHT IS THE BEST I COULD MAKE IT LOOK
+		orientation = center
+		origo = center
+#		fade_time = 100 DO NOT ENABLE THE FADE, WILL LITERALLY KILL EPILEPTICS
+		moveable = no
+#		fade_type = linear DO NOT ENABLE THE FADE, WILL LITERALLY KILL EPILEPTICS
+		click_to_front = no
+		clipping = no
+		
+	#	background = {
+#			name = "Background"		
+#			quadTextureSprite ="GFX_pro_the_third_skirmish_ui"
+#		}
+
+		
+		iconType = {
+			name = "arc_botns_unit_select_window"
+			spriteType = "GFX_botns_unit_select_window"
+			position = {
+				x = -350 y = -300
+			}
+			orientation = CENTER
+			scale = 0.70
+		}
+
+		buttonType = {
+			name = "close_button_arc"
+			spriteType = "GFX_botns_unit_select_window_close_button"
+			position = {
+				x = 545 y = -300
+			}
+			orientation = CENTER
+			scale = 0.70
+		}	
+		buttonType = {
+			name = "1_8_acr_card"
+			spriteType = "GFX_botns_1_8_armcav_unit_card"
+			position = {
+				x = -350 y = -298
+			}
+			orientation = CENTER
+			scale = 0.33
+		}	
+		buttonType = {
+			name = "2_8_acr_card"
+			spriteType = "GFX_botns_2_8_armcav_unit_card"
+			position = {
+				x = -60 y = -298
+			}
+			orientation = CENTER
+			scale = 0.33
+		}	
+		buttonType = {
+			name = "3_8_acr_card"
+			spriteType = "GFX_botns_3_8_armcav_unit_card"
 			position = {
 				x = 230 y = -298
 			}

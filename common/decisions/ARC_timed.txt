@@ -200,3 +200,183 @@ ARC_the_pen_and_the_sword = {
 
 }
 
+ARC_botns = {
+
+	arc_waiting_for_laventille = { #this causes some weird turn skipping issues when active, the only way this would be needed is if there was a player intentionally stalling the minigame
+		priority = 320
+		icon = GFX_decision_eng_trade_unions_support
+		days_mission_timeout = 7
+		is_good = no
+		days_re_enable = 5
+
+
+		activation = {
+	#		AND = {
+		#		has_global_flag = botns_arc_is_ready
+		#		NOT = {
+		#			has_global_flag = botns_lav_is_ready
+		#		}
+		#	}
+
+		always = no
+
+		}
+
+		available = {
+			AND = {
+			has_global_flag = botns_lav_is_ready		
+			has_global_flag = botns_arc_is_ready						
+			}
+
+		
+		}
+
+		fire_only_once = no
+
+		visible = {
+			AND = {
+				has_global_flag = botns_arc_is_ready
+				NOT = {
+					has_global_flag = botns_lav_is_ready
+				}
+			}
+		}
+
+
+		complete_effect = {
+
+			custom_effect_tooltip = botns_waiting_for_lav_tt
+
+
+
+		}
+
+		timeout_effect = {
+
+		botns_reset_turn = yes
+
+			log = "laventille inaction reset the turn"		
+
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	arc_the_1_8_rushes_to_battle = {
+		priority = 320
+		icon = GFX_decision_eng_trade_unions_support
+		days_mission_timeout = 14
+		is_good = no
+		days_re_enable = 5
+
+
+		activation = {
+			AND = {
+				NOT = {
+					ARC = {
+						has_country_flag = arc_botns_1_8_acr_active
+					}
+				}
+			}
+
+		}
+
+		available = {
+
+			always = no
+		
+		}
+
+		fire_only_once = yes
+
+		visible = {
+			AND = {
+				NOT = {
+					ARC = {
+						has_country_flag = arc_botns_1_8_acr_active
+					}
+				}
+			}
+		}
+
+
+		complete_effect = {
+
+		
+
+
+
+		}
+
+		timeout_effect = {
+
+	set_country_flag = arc_botns_1_8_acr_active	
+
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}	
+
+	arc_the_3_8_rushes_to_battle = {
+		priority = 320
+		icon = GFX_decision_eng_trade_unions_support
+		days_mission_timeout = 28
+		is_good = no
+		days_re_enable = 5
+
+
+		activation = {
+			AND = {
+				NOT = {
+					ARC = {
+						has_country_flag = arc_botns_3_8_acr_active
+					}
+				}
+			}
+
+		}
+
+		available = {
+
+			always = no
+		
+		}
+
+		fire_only_once = yes
+
+		visible = {
+			AND = {
+				NOT = {
+					ARC = {
+						has_country_flag = arc_botns_3_8_acr_active
+					}
+				}
+			}
+		}
+
+
+		complete_effect = {
+
+		
+
+
+
+		}
+
+		timeout_effect = {
+
+	set_country_flag = arc_botns_3_8_acr_active	
+
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}	
+
+}
+

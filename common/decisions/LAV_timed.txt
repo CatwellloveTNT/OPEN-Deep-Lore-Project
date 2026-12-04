@@ -76,7 +76,7 @@
 lav_the_country_collapses = {
 
 	lav_total_collapse_imminent = {
-		priority = 320
+		priority = 320 
 		icon = GFX_decision_eng_trade_unions_support
 		days_mission_timeout = 320
 		is_good = no
@@ -88,7 +88,7 @@ lav_the_country_collapses = {
 		}
 
 		available = {
-			always = no
+			always = n0
 		
 		}
 
@@ -512,6 +512,403 @@ lav_wars_of_revenge = {
 			factor = 0
 		}
 	}	
+
+
+}
+
+lav_botns = {
+
+	lav_waiting_for_arcadia = { #this causes some weird turn skipping issues when active, the only way this would be needed is if there was a player intentionally stalling the minigame
+		priority = 320
+		icon = GFX_decision_eng_trade_unions_support
+		days_mission_timeout = 7
+		is_good = no
+		days_re_enable = 5
+
+
+		activation = {
+		#	AND = {
+		#		has_global_flag = botns_lav_is_ready
+		#		NOT = {
+		#			has_global_flag = botns_arc_is_ready
+		#		}
+		#	}
+
+		always = no
+
+		}
+
+		available = {
+			AND = {
+			has_global_flag = botns_lav_is_ready		
+			has_global_flag = botns_arc_is_ready						
+			}
+
+		
+		}
+
+		fire_only_once = no
+
+		visible = {
+			AND = {
+				has_global_flag = botns_lav_is_ready
+				NOT = {
+					has_global_flag = botns_arc_is_ready
+				}
+			}
+		}
+
+
+		complete_effect = {
+
+			custom_effect_tooltip = botns_waiting_for_arc_tt
+
+
+
+		}
+
+		timeout_effect = {
+
+		botns_reset_turn = yes
+
+			log = "arcadia inaction reset the turn"		
+
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+
+}
+
+lav_to_tame_the_heavens = {
+
+
+	lav_defeat_arcadia = {
+		priority = 999
+		icon = GFX_decision_eng_trade_unions_support
+		days_mission_timeout = 9999
+		is_good = no
+		days_re_enable = 5
+
+
+		activation = {
+			OR = {
+			LAV = {
+				has_war_with = ARC
+			}		
+			}
+
+		}
+
+		available = {
+
+			laventille_tames_the_heavens = yes
+
+			}
+
+		
+		
+
+		fire_only_once = yes
+
+		visible = {
+			OR = {
+			LAV = {
+				has_war_with = ARC
+			}			
+			}
+		}
+
+
+		complete_effect = {
+
+			custom_override_tooltip = {
+				tooltip = lav_tames_the_heavens_tt
+
+			LAV = {
+				transfer_state = 143
+			}
+			LAV = {
+				transfer_state = 225
+			}
+			LAV = {
+				transfer_state = 180
+			}
+						LAV = {
+				transfer_state = 217
+			}	
+						LAV = {
+				transfer_state = 179
+			}
+						LAV = {
+				transfer_state = 170
+			}
+				LAV = {
+				transfer_state = 168
+			}	
+				LAV = {
+				transfer_state = 167
+			}		
+							LAV = {
+				transfer_state = 1450
+			}
+							LAV = {
+				transfer_state = 166
+			}		
+							LAV = {
+				transfer_state = 1451
+			}	
+							LAV = {
+				transfer_state = 165
+			}			
+							LAV = {
+				transfer_state = 164
+			}	
+							LAV = {
+				transfer_state = 27
+			}									
+				LAV = {
+				transfer_state = 26
+			}	
+				LAV = {
+				transfer_state = 24
+			}	
+				LAV = {
+				transfer_state = 25
+			}	
+							LAV = {
+				transfer_state = 23
+			}	
+				LAV = {
+				transfer_state = 386
+			}	
+							LAV = {
+				transfer_state = 22
+			}	
+							LAV = {
+				transfer_state = 20
+			}	
+							LAV = {
+				transfer_state = 19
+			}	
+							LAV = {
+				transfer_state = 385
+			}	
+							LAV = {
+				transfer_state = 21
+			}	
+							LAV = {
+				transfer_state = 18
+			}	
+							LAV = {
+				transfer_state = 17
+			}					LAV = {
+				transfer_state = 14
+			}	
+							LAV = {
+				transfer_state = 15
+			}	
+							LAV = {
+				transfer_state = 383
+			}
+							LAV = {
+				transfer_state = 13
+			}	
+							LAV = {
+				transfer_state = 12
+			}
+							LAV = {
+				transfer_state = 1416
+			}		
+							LAV = {
+				transfer_state = 11
+			}	
+										LAV = {
+				transfer_state = 10
+			}		
+							LAV = {
+				transfer_state = 9
+			}		
+							LAV = {
+				transfer_state = 8
+			}			LAV = {
+				transfer_state = 6
+			}					
+							LAV = {
+				transfer_state = 4
+			}
+							LAV = {
+				transfer_state = 379
+			}					
+							LAV = {
+				transfer_state = 7
+			}	
+							LAV = {
+				transfer_state = 129
+			}	
+							LAV = {
+				transfer_state = 128
+			}	
+							LAV = {
+				transfer_state = 127
+			}	
+							LAV = {
+				transfer_state = 126
+			}										
+							LAV = {
+				transfer_state = 125
+			}	
+							LAV = {
+				transfer_state = 124
+			}	
+							LAV = {
+				transfer_state = 123
+			}	
+							LAV = {
+				transfer_state = 1449
+			}	
+							LAV = {
+				transfer_state = 355
+			}	
+							LAV = {
+				transfer_state = 354
+			}	
+							LAV = {
+				transfer_state = 356
+			}	
+							LAV = {
+				transfer_state = 352
+			}	
+							LAV = {
+				transfer_state = 353
+			}	
+							LAV = {
+				transfer_state = 350
+			}	
+							LAV = {
+				transfer_state = 351
+			}	
+							LAV = {
+				transfer_state = 5
+			}	
+							LAV = {
+				transfer_state = 162
+			}				
+							LAV = {
+				transfer_state = 141
+			}	
+							LAV = {
+				transfer_state = 163
+			}	
+							LAV = {
+				transfer_state = 161
+			}	
+							LAV = {
+				transfer_state = 158
+			}	
+							LAV = {
+				transfer_state = 157
+			}	
+							LAV = {
+				transfer_state = 145
+			}
+							LAV = {
+				transfer_state = 146
+			}
+							LAV = {
+				transfer_state = 147
+			}
+							LAV = {
+				transfer_state = 148
+			}
+							LAV = {
+				transfer_state = 149
+			}
+							LAV = {
+				transfer_state = 135
+			}
+							LAV = {
+				transfer_state = 381
+			}
+							LAV = {
+				transfer_state = 134
+			}
+							LAV = {
+				transfer_state = 382
+			}
+							LAV = {
+				transfer_state = 131
+			}
+							LAV = {
+				transfer_state = 130
+			}
+							LAV = {
+				transfer_state = 132
+			}
+							LAV = {
+				transfer_state = 133
+			}
+							LAV = {
+				transfer_state = 136
+			}
+							LAV = {
+				transfer_state = 137
+			}
+							LAV = {
+				transfer_state = 139
+			}
+							LAV = {
+				transfer_state = 157
+			}
+							LAV = {
+				transfer_state = 140
+			}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+			}
+
+
+			set_country_flag = lav_final_phase
+
+			mark_focus_tree_layout_dirty = yes
+
+			country_event = {
+				id = lav.60
+			}
+
+
+		}
+
+		timeout_effect = {
+
+
+
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
 
 
 }

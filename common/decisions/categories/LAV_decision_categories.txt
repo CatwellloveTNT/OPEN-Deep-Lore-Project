@@ -84,3 +84,21 @@
 
 		visible_when_empty = yes
 	}
+		lav_to_tame_the_heavens = {
+		priority = 103
+
+		icon = SOV_paranoia
+
+
+		allowed = {
+			tag = LAV
+		}
+
+		visible = {
+			has_global_flag = to_tame_the_heavens_active
+		}
+
+	#	scripted_gui = lav_botns_ui
+
+		visible_when_empty = no
+	}

@@ -1,0 +1,70 @@
+ideas = {
+	country = {
+			bats_bats_bats_idea = {
+			picture = warmed_up_pic
+
+			allowed = {
+				tag = NRN
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+
+				political_power_gain = 0.50
+				stability_factor = 0.1
+				improve_relations_maintain_cost_factor = -0.50
+				monthly_population = 0.25
+				army_intel_to_others = -15
+				navy_intel_to_others = -15
+				airforce_intel_to_others = -15
+				civilian_intel_to_others = -15			
+
+
+			}
+	}
+			ponies_of_the_night_idea = {
+			picture = warmed_up_pic
+
+			allowed = {
+				tag = NRN
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+
+				land_night_attack = 0.25
+				air_night_penalty = -0.25
+				
+
+			}
+	}	
+}
+}

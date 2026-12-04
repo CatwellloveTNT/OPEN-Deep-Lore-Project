@@ -283,3 +283,8 @@ music = { #
 	file = "lightgrid.ogg"
 	volume = 1
 }
+music = { #
+	name = "sinful"
+	file = "sinful.ogg"
+	volume = 0.80
+}

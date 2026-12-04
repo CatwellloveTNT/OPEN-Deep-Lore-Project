@@ -661,5 +661,20 @@ news_event = { #Coronact Treaty is formed to counteract laventillian aggression
 	}
 
 }
+news_event = { #Laventille goes to war with Arcadia
+	id = news.41
+	title = news.41.t
+	desc = news.41.d
+	picture = GFX_news_haki_terror_attack_event_image
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = news.41.a
+	}
+
+}
 
 

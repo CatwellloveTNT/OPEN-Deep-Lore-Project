@@ -140,3 +140,41 @@ make_goons_supercharged = {
 	}
 
 }
+
+SEND_ALL_THE_DRONES_NOOOOOOOWWWWWW = { #laventille will dedicate a majority of its army to fighting arcadia
+	
+	allowed = {
+		tag = LAV
+	}
+	enable = {
+		LAV = {
+			has_war_with = ARC
+		}
+	}
+	abort = {
+		always = no
+	}
+
+
+
+	ai_strategy = {
+		type = garrison
+		value = -100
+	}
+
+	ai_strategy = {
+		type = front_unit_request
+		tag = ARC
+		value = 100
+	}
+
+	ai_strategy = {
+		type = front_armor_score
+		id = ARC
+		value = 100
+	}	
+
+
+
+
+}

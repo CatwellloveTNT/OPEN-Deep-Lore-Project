@@ -1255,9 +1255,13 @@ country_event = { #kickoff event for the battle of the narva stretch
 		hidden_effect = {
 			ARC = {
 				scoped_play_song = "lightgrid"
+				set_country_flag = arc_botns_2_8_acr_active
 			}
 			LAV = {
 				scoped_play_song = "lightgrid"
+				set_country_flag = lav_botns_1_1_armoured_active
+				set_country_flag = lav_botns_2_1_armoured_active
+				set_country_flag = lav_botns_3_1_armoured_active
 			}			
 		}
 
@@ -1265,6 +1269,220 @@ country_event = { #kickoff event for the battle of the narva stretch
 
 }
 
+country_event = { #laventille loses in narva and the 1st armoured is totally destroyed, morale in the army of revenge is shattered
+	id = lav.51
+	title = lav.51.t
+	desc = lav.51.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Who leads the 1st? Kill them now!
+		name = lav.51.a
+		ai_chance = {factor = 100}	
+
+		custom_effect_tooltip = lav_51_tt		
+		
+		clr_country_flag = lav_botns_unit_select_opener		
+
+			hidden_effect = {
+				country_event = {
+					id = lav.59
+					days = 10
+				}
+			}		
+
+	}
+
+}
+
+country_event = { #the 1-8th armcav is destroyed
+	id = lav.52
+	title = lav.52.t
+	desc = lav.52.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Nice
+		name = lav.52.a
+		ai_chance = {factor = 100}	
+
+	}
+
+}
+
+country_event = { #the 2-8th armcav is destroyed
+	id = lav.53
+	title = lav.53.t
+	desc = lav.53.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Nice
+		name = lav.53.a
+		ai_chance = {factor = 100}	
+
+	}
+
+}
+
+country_event = { #the 3-8th armcav is destroyed
+	id = lav.54
+	title = lav.54.t
+	desc = lav.54.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Nice
+		name = lav.54.a
+		ai_chance = {factor = 100}	
+
+	}
+
+}
+country_event = { #the 1-1 armoured is destroyed
+	id = lav.55
+	title = lav.55.t
+	desc = lav.55.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Hmm
+		name = lav.55.a
+		ai_chance = {factor = 100}	
+
+	}
+
+}
+country_event = { #the 2-1 armoured is destroyed
+	id = lav.56
+	title = lav.56.t
+	desc = lav.56.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Not Great
+		name = lav.56.a
+		ai_chance = {factor = 100}	
+
+	}
+
+}
+country_event = { #the 3-1 armoured is destroyed
+	id = lav.57
+	title = lav.57.t
+	desc = lav.57.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Uhhh
+		name = lav.57.a
+		ai_chance = {factor = 100}	
+
+	}
+
+}
+country_event = { #laventille wins in narva
+	id = lav.58
+	title = lav.58.t
+	desc = lav.58.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Their end is nigh!
+		name = lav.58.a
+		ai_chance = {factor = 100}	
+
+		custom_effect_tooltip = lav_58_tt	
+		
+		LAV = {
+			transfer_state = 1449
+			hidden_effect = {
+				country_event = {
+					id = lav.59
+					days = 10
+				}
+			}
+		}
+
+				clr_country_flag = lav_botns_unit_select_opener
+
+	}
+
+}
+country_event = { #laventille goes to war with arcadia
+	id = lav.59
+	title = lav.59.t
+	desc = lav.59.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Death to Arcadia!
+		name = lav.59.a
+		ai_chance = {factor = 100}	
+		
+		LAV = {
+			declare_war_on = {
+				target = ARC
+				type = annex_everything
+			}
+		}
+		LAV = {
+			declare_war_on = {
+				target = NRN
+				type = annex_everything
+			}
+		}		
+
+		if = {
+			limit = { has_global_flag = lav_lost_narva }
+
+			LAV = {
+				add_timed_idea = {
+					idea = lav_demoralized_army
+					days = 120
+				}
+			}
+		}
+
+		set_global_flag = to_tame_the_heavens_active
+
+		hidden_effect = {
+			scoped_play_song = "sinful"
+		}
+
+	
+
+	}
+
+}
+country_event = { #laventille goes to war with arcadia
+	id = lav.60
+	title = lav.60.t
+	desc = lav.60.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #We did it!
+		name = lav.60.a
+		ai_chance = {factor = 100}	
+		
+
+
+	
+
+	}
+
+}
 country_event = { #testing event that removes some of laventille's botns cohesion var value for me to test to see if the cohesion bars work
 	id = lav.5000
 	title = lav.50.t

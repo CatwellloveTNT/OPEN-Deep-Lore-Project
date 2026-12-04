@@ -538,3 +538,13 @@ music = {
 		}				
 	}
 }
+music = { 
+	song = "sinful"
+	chance = {
+		modifier = {
+			tag = LAV
+			has_war_with = ARC
+			factor = 0.15
+		}				
+	}
+}

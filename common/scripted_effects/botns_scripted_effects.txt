@@ -1,3 +1,197 @@
+# ------------------ MINIGAME FUNCTION ------------------ #
+
+botns_reset_turn = {
+	clr_global_flag = botns_lav_is_ready
+	clr_global_flag = botns_arc_is_ready
+	clr_global_flag = botns_plains_terrain
+	clr_global_flag = botns_hills_terrain	
+	clr_global_flag = botns_urban_terrain	
+	LAV = {
+	clr_country_flag = botns_1_1_armoured_selected
+	clr_country_flag = botns_2_1_armoured_selected
+	clr_country_flag = botns_3_1_armoured_selected	
+	clr_country_flag = lav_botns_unit_select_opener
+	clr_country_flag = botns_lav_locked_in
+	}
+	ARC = {
+		clr_country_flag = arc_botns_1_8_acr_selected
+		clr_country_flag = arc_botns_2_8_acr_selected
+		clr_country_flag = arc_botns_3_8_acr_selected
+		clr_country_flag = arc_botns_4_8_acr_selected	
+		clr_country_flag = arc_botns_unit_select_opener
+		clr_country_flag = botns_arc_locked_in									
+	}
+
+	if = {
+		limit = { has_global_flag = botns_lav_attacking }
+		clr_global_flag = botns_lav_attacking
+		set_global_flag = botns_lav_defending
+		else_if = {
+			limit = { has_global_flag = botns_lav_defending }
+			clr_global_flag = botns_lav_defending
+			set_global_flag = botns_lav_attacking
+		}
+	}
+
+		random_list = {
+			34 = {
+				set_global_flag = botns_plains_terrain
+				clr_global_flag = botns_hills_terrain
+				clr_global_flag = botns_urban_terrain				
+			}
+			33 = {
+				set_global_flag = botns_hills_terrain
+				clr_global_flag = botns_plains_terrain
+				clr_global_flag = botns_urban_terrain					
+			}
+			33 = {
+				set_global_flag = botns_urban_terrain
+				clr_global_flag = botns_plains_terrain
+				clr_global_flag = botns_hills_terrain				
+			}							
+		}	
+
+		add_to_variable = {
+			global.1_8_acr_cohesion = 0.5
+		}
+		add_to_variable = {
+			global.2_8_acr_cohesion = 0.5
+		}	
+		add_to_variable = {
+			global.3_8_acr_cohesion = 0.5
+		}		
+		add_to_variable = {
+			global.4_8_acr_cohesion = 0.5
+		}			
+		add_to_variable = {
+			global.1_1_armoured_cohesion = 0.5
+		}
+		add_to_variable = {
+			global.2_1_armoured_cohesion = 0.5
+		}		
+		add_to_variable = {
+			global.3_1_armoured_cohesion = 0.5
+		}
+
+		botns_1_8_acr_cohesion_clamper = yes
+		botns_2_8_acr_cohesion_clamper = yes		
+		botns_3_8_acr_cohesion_clamper = yes
+		botns_1_1_armoured_cohesion_clamper = yes		
+		botns_2_1_armoured_cohesion_clamper = yes	
+		botns_3_1_armoured_cohesion_clamper = yes	
+}
+
+
+# ------------------ CLAMPERS ------------------ #
+botns_1_8_acr_strength_clamper = {
+clamp_variable = {
+	var = var:global.1_8_acr_strength
+	min = 0
+	max = 100
+}	
+}
+botns_2_8_acr_strength_clamper = {
+clamp_variable = {
+	var = var:global.2_8_acr_strength
+	min = 0
+	max = 100
+}	
+}
+botns_3_8_acr_strength_clamper = {
+clamp_variable = {
+	var = var:global.3_8_acr_strength
+	min = 0
+	max = 100
+}	
+}
+botns_4_8_acr_strength_clamper = {
+clamp_variable = {
+	var = var:global.4_8_acr_strength
+	min = 0
+	max = 100
+}	
+}
+botns_1_1_armoured_strength_clamper = {
+clamp_variable = {
+	var = var:global.1_1_armoured_strength
+	min = 0
+	max = 100
+}	
+}
+botns_2_1_armoured_strength_clamper = {
+clamp_variable = {
+	var = var:global.2_1_armoured_strength
+	min = 0
+	max = 100
+}	
+}
+botns_3_1_armoured_strength_clamper = {
+clamp_variable = {
+	var = var:global.3_1_armoured_strength
+	min = 0
+	max = 100
+}	
+}
+botns_1_8_acr_cohesion_clamper = {
+clamp_variable = {
+	var = var:global.1_8_acr_cohesion
+	min = 0
+	max = 4
+}	
+}
+botns_2_8_acr_cohesion_clamper = {
+clamp_variable = {
+	var = var:global.2_8_acr_cohesion
+	min = 0
+	max = 4
+}	
+}
+botns_3_8_acr_cohesion_clamper = {
+clamp_variable = {
+	var = var:global.3_8_acr_cohesion
+	min = 0
+	max = 4
+}	
+}
+botns_4_8_acr_cohesion_clamper = {
+clamp_variable = {
+	var = var:global.4_8_acr_cohesion
+	min = 0
+	max = 4
+}	
+}
+botns_1_1_armoured_cohesion_clamper = {
+clamp_variable = {
+	var = var:global.1_1_armoured_cohesion
+	min = 0
+	max = 3
+}	
+}
+botns_2_1_armoured_cohesion_clamper = {
+clamp_variable = {
+	var = var:global.2_1_armoured_cohesion
+	min = 0
+	max = 3
+}	
+}
+botns_3_1_armoured_cohesion_clamper = {
+clamp_variable = {
+	var = var:global.3_1_armoured_cohesion
+	min = 0
+	max = 3
+}	
+}
+botns_narva_capture_amount_clamper = {
+clamp_variable = {
+	var = var:global.amount_of_narva_taken
+	min = 0
+	max = 100
+}	
+}
+
+
+
+
 
 # ----------------------------- TANK VS TANK ATTACKS -----------------------------  #
 # 1-1 armoured is an ifv unit
@@ -35,6 +229,8 @@ botns_lav_2_1_armoured_attacks_in_plains_vs_3_8 = {
 
 	botns_3_8_acr_cohesion_clamper = yes
 
+	set_global_flag = botns_lav_is_ready
+
 
 	}
 
@@ -69,7 +265,7 @@ botns_lav_2_1_armoured_attacks_in_hills_vs_3_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_2_1_armoured_attacks_in_urban_vs_3_8 = {
@@ -100,7 +296,7 @@ botns_lav_2_1_armoured_attacks_in_urban_vs_3_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_3_1_armoured_attacks_in_plains_vs_3_8 = {
@@ -132,7 +328,7 @@ botns_lav_3_1_armoured_attacks_in_plains_vs_3_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_3_1_armoured_attacks_in_hills_vs_3_8 = {
@@ -163,7 +359,7 @@ botns_lav_3_1_armoured_attacks_in_hills_vs_3_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_3_1_armoured_attacks_in_urban_vs_3_8 = {
@@ -194,7 +390,7 @@ botns_lav_3_1_armoured_attacks_in_urban_vs_3_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 
@@ -237,7 +433,7 @@ botns_lav_2_1_armoured_attacks_in_plains_vs_2_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_2_1_armoured_attacks_in_hills_vs_2_8 = {
@@ -268,7 +464,7 @@ botns_lav_2_1_armoured_attacks_in_hills_vs_2_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_2_1_armoured_attacks_in_urban_vs_2_8 = {
@@ -299,7 +495,7 @@ botns_lav_2_1_armoured_attacks_in_urban_vs_2_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_3_1_armoured_attacks_in_plains_vs_2_8 = {
@@ -331,7 +527,7 @@ botns_lav_3_1_armoured_attacks_in_plains_vs_2_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_3_1_armoured_attacks_in_hills_vs_2_8 = {
@@ -362,7 +558,7 @@ botns_lav_3_1_armoured_attacks_in_hills_vs_2_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_3_1_armoured_attacks_in_urban_vs_2_8 = {
@@ -393,7 +589,7 @@ botns_lav_3_1_armoured_attacks_in_urban_vs_2_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 # ----------------------------- TANK VS INFANTRY ATTACKS -----------------------------  #
@@ -435,7 +631,7 @@ botns_lav_2_1_armoured_attacks_in_plains_vs_1_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_2_1_armoured_attacks_in_hills_vs_1_8 = {
@@ -466,7 +662,7 @@ botns_lav_2_1_armoured_attacks_in_hills_vs_1_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_2_1_armoured_attacks_in_urban_vs_1_8 = {
@@ -497,7 +693,7 @@ botns_lav_2_1_armoured_attacks_in_urban_vs_1_8 = {
 	botns_1_8_acr_cohesion_clamper = yes
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_3_1_armoured_attacks_in_plains_vs_1_8 = {
@@ -529,7 +725,7 @@ botns_lav_3_1_armoured_attacks_in_plains_vs_1_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_3_1_armoured_attacks_in_hills_vs_1_8 = {
@@ -560,7 +756,7 @@ botns_lav_3_1_armoured_attacks_in_hills_vs_1_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_3_1_armoured_attacks_in_urban_vs_1_8 = {
@@ -591,7 +787,7 @@ botns_lav_3_1_armoured_attacks_in_urban_vs_1_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 
@@ -635,7 +831,7 @@ botns_lav_1_1_armoured_attacks_in_plains_vs_3_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_1_1_armoured_attacks_in_hills_vs_3_8 = {
@@ -697,7 +893,7 @@ botns_lav_1_1_armoured_attacks_in_urban_vs_3_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 
@@ -740,7 +936,7 @@ botns_lav_1_1_armoured_attacks_in_plains_vs_2_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_1_1_armoured_attacks_in_hills_vs_2_8 = {
@@ -802,7 +998,7 @@ botns_lav_1_1_armoured_attacks_in_urban_vs_2_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 
@@ -876,7 +1072,7 @@ botns_lav_1_1_armoured_attacks_in_hills_vs_1_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 botns_lav_1_1_armoured_attacks_in_urban_vs_1_8 = {
@@ -907,7 +1103,7 @@ botns_lav_1_1_armoured_attacks_in_urban_vs_1_8 = {
 
 	}
 
-
+	set_global_flag = botns_lav_is_ready
 
 }
 
@@ -941,7 +1137,6 @@ botns_lav_1_1_retrofitted_vs_4_8 = {
 	botns_4_8_acr_cohesion_clamper = yes
 
 	}
-
 
 
 }
@@ -1005,5 +1200,853 @@ botns_lav_3_1_retrofitted_vs_4_8 = {
 	}
 
 
+
+}
+
+# ----------------------- ARCADIAN 8TH ARMOURED CAVALRY REGIMENT EFFECTS ----------------------- #
+
+# ------------------ INFANTRY DISMOUNTS VS LAVENTILLE ------------------ #
+
+botns_arc_1_8_armcav_attacks_in_plains_vs_1_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_1_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_1_armoured_strength = 10
+	}
+	subtract_from_variable = {
+		global.1_1_armoured_cohesion = 1
+	}	
+
+	botns_1_1_armoured_strength_clamper = yes
+
+	botns_1_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_1_8_armcav_attacks_in_hills_vs_1_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_1_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_1_armoured_strength = 10
+	}
+	subtract_from_variable = {
+		global.1_1_armoured_cohesion = 1
+	}	
+
+	botns_1_1_armoured_strength_clamper = yes
+
+	botns_1_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_1_8_armcav_attacks_in_urban_vs_1_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_1_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_1_armoured_strength = 20
+	}
+	subtract_from_variable = {
+		global.1_1_armoured_cohesion = 1
+	}	
+
+	botns_1_1_armoured_strength_clamper = yes
+
+	botns_1_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+
+botns_arc_1_8_armcav_attacks_in_plains_vs_2_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_2_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_1_armoured_strength = 5
+	}
+	subtract_from_variable = {
+		global.2_1_armoured_cohesion = 1
+	}	
+
+	botns_2_1_armoured_strength_clamper = yes
+
+	botns_2_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_1_8_armcav_attacks_in_hills_vs_2_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_2_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_1_armoured_strength = 5
+	}
+	subtract_from_variable = {
+		global.2_1_armoured_cohesion = 1
+	}	
+
+	botns_2_1_armoured_strength_clamper = yes
+
+	botns_2_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_1_8_armcav_attacks_in_urban_vs_2_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_2_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_1_armoured_strength = 20
+	}
+	subtract_from_variable = {
+		global.2_1_armoured_cohesion = 1
+	}	
+
+	botns_2_1_armoured_strength_clamper = yes
+
+	botns_2_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_1_8_armcav_attacks_in_plains_vs_3_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_3_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_1_armoured_strength = 5
+	}
+	subtract_from_variable = {
+		global.3_1_armoured_cohesion = 1
+	}	
+
+	botns_3_1_armoured_strength_clamper = yes
+
+	botns_3_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_1_8_armcav_attacks_in_hills_vs_3_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_3_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_1_armoured_strength = 5
+	}
+	subtract_from_variable = {
+		global.3_1_armoured_cohesion = 1
+	}	
+
+	botns_3_1_armoured_strength_clamper = yes
+
+	botns_3_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_1_8_armcav_attacks_in_urban_vs_3_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_3_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_1_armoured_strength = 20
+	}
+	subtract_from_variable = {
+		global.3_1_armoured_cohesion = 1
+	}	
+
+	botns_3_1_armoured_strength_clamper = yes
+
+	botns_3_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+# ------------------ IFVS VS LAVENTILLE ------------------ #
+botns_arc_2_8_armcav_attacks_in_plains_vs_1_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_1_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_1_armoured_strength = 15
+	}
+	subtract_from_variable = {
+		global.1_1_armoured_cohesion = 1
+	}	
+
+	botns_1_1_armoured_strength_clamper = yes
+
+	botns_1_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_2_8_armcav_attacks_in_hills_vs_1_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_1_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_1_armoured_strength = 17
+	}
+	subtract_from_variable = {
+		global.1_1_armoured_cohesion = 1
+	}	
+
+	botns_1_1_armoured_strength_clamper = yes
+
+	botns_1_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_2_8_armcav_attacks_in_urban_vs_1_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_1_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_1_armoured_strength = 5
+	}
+	subtract_from_variable = {
+		global.1_1_armoured_cohesion = 1
+	}	
+
+	botns_1_1_armoured_strength_clamper = yes
+
+	botns_1_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_2_8_armcav_attacks_in_plains_vs_2_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_2_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_1_armoured_strength = 10
+	}
+	subtract_from_variable = {
+		global.2_1_armoured_cohesion = 1
+	}	
+
+	botns_2_1_armoured_strength_clamper = yes
+
+	botns_2_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_2_8_armcav_attacks_in_hills_vs_2_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_2_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_1_armoured_strength = 12
+	}
+	subtract_from_variable = {
+		global.2_1_armoured_cohesion = 1
+	}	
+
+	botns_2_1_armoured_strength_clamper = yes
+
+	botns_2_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_2_8_armcav_attacks_in_urban_vs_2_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_2_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_1_armoured_strength = 5
+	}
+	subtract_from_variable = {
+		global.2_1_armoured_cohesion = 1
+	}	
+
+	botns_2_1_armoured_strength_clamper = yes
+
+	botns_2_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_2_8_armcav_attacks_in_plains_vs_3_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_3_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_1_armoured_strength = 10
+	}
+	subtract_from_variable = {
+		global.3_1_armoured_cohesion = 1
+	}	
+
+	botns_3_1_armoured_strength_clamper = yes
+
+	botns_3_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_2_8_armcav_attacks_in_hills_vs_3_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_3_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_1_armoured_strength = 12
+	}
+	subtract_from_variable = {
+		global.3_1_armoured_cohesion = 1
+	}	
+
+	botns_3_1_armoured_strength_clamper = yes
+
+	botns_3_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_2_8_armcav_attacks_in_urban_vs_3_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_3_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_1_armoured_strength = 20
+	}
+	subtract_from_variable = {
+		global.3_1_armoured_cohesion = 1
+	}	
+
+	botns_3_1_armoured_strength_clamper = yes
+
+	botns_3_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+
+# ------------------ TANKS VS LAVENTILLE ------------------ #
+botns_arc_3_8_armcav_attacks_in_plains_vs_1_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_1_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_1_armoured_strength = 20
+	}
+	subtract_from_variable = {
+		global.1_1_armoured_cohesion = 1
+	}	
+
+	botns_1_1_armoured_strength_clamper = yes
+
+	botns_1_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_3_8_armcav_attacks_in_hills_vs_1_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_1_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_1_armoured_strength = 15
+	}
+	subtract_from_variable = {
+		global.1_1_armoured_cohesion = 1
+	}	
+
+	botns_1_1_armoured_strength_clamper = yes
+
+	botns_1_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_3_8_armcav_attacks_in_urban_vs_1_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_1_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.1_1_armoured_strength = 5
+	}
+	subtract_from_variable = {
+		global.1_1_armoured_cohesion = 1
+	}	
+
+	botns_1_1_armoured_strength_clamper = yes
+
+	botns_1_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+
+botns_arc_3_8_armcav_attacks_in_plains_vs_2_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_2_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_1_armoured_strength = 15
+	}
+	subtract_from_variable = {
+		global.2_1_armoured_cohesion = 1
+	}	
+
+	botns_2_1_armoured_strength_clamper = yes
+
+	botns_2_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_3_8_armcav_attacks_in_hills_vs_2_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_2_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_1_armoured_strength = 15
+	}
+	subtract_from_variable = {
+		global.2_1_armoured_cohesion = 1
+	}	
+
+	botns_2_1_armoured_strength_clamper = yes
+
+	botns_2_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_3_8_armcav_attacks_in_urban_vs_2_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_2_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.2_1_armoured_strength = 5
+	}
+	subtract_from_variable = {
+		global.2_1_armoured_cohesion = 1
+	}	
+
+	botns_2_1_armoured_strength_clamper = yes
+
+	botns_2_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+
+botns_arc_3_8_armcav_attacks_in_plains_vs_3_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_plains_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_3_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_1_armoured_strength = 20
+	}
+	subtract_from_variable = {
+		global.3_1_armoured_cohesion = 1
+	}	
+
+	botns_3_1_armoured_strength_clamper = yes
+
+	botns_3_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_3_8_armcav_attacks_in_hills_vs_3_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_hills_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_3_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_1_armoured_strength = 15
+	}
+	subtract_from_variable = {
+		global.3_1_armoured_cohesion = 1
+	}	
+
+	botns_3_1_armoured_strength_clamper = yes
+
+	botns_3_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
+
+}
+botns_arc_3_8_armcav_attacks_in_urban_vs_3_1 = {
+
+	if = {
+		limit = { 
+			AND = {
+			has_global_flag = botns_urban_terrain
+			LAV = {
+			OR = {
+				has_country_flag = botns_3_1_armoured_selected
+			}
+		} 
+			}
+
+	}
+
+	subtract_from_variable = {
+		global.3_1_armoured_strength = 5
+	}
+	subtract_from_variable = {
+		global.3_1_armoured_cohesion = 1
+	}	
+
+	botns_3_1_armoured_strength_clamper = yes
+
+	botns_3_1_armoured_cohesion_clamper = yes
+
+	}
+
+	set_global_flag = botns_arc_is_ready
 
 }

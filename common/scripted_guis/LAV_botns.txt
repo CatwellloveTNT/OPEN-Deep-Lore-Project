@@ -39,7 +39,7 @@ scripted_gui = {
       troop_box_3_8_acr_chosen_lav_visible = {
 
         ARC = {
-          has_country_flag = arc_botns_2_8_acr_selected
+          has_country_flag = arc_botns_3_8_acr_selected
         }
 
       }       
@@ -647,7 +647,7 @@ scripted_gui = {
     ai_test_variance = 0.1
 
     ai_check = {
-      has_global_flag = global_the_circuit_is_ongoing
+      has_global_flag = battle_of_the_narva_stretch_active
     }
 
    # ai_check_scope = {
@@ -657,7 +657,30 @@ scripted_gui = {
 
    ai_weights = {
    
- 
+   troop_box_lav_click = {
+
+    ai_will_do = {
+      factor = 500
+      modifier = {
+        has_country_flag = lav_botns_unit_select_opener
+        add = -1000
+      }
+      modifier = {
+        has_country_flag = botns_1_1_armoured_selected
+        add = -1000
+      }    
+      modifier = {
+        has_country_flag = botns_2_1_armoured_selected
+        add = -1000
+      }   
+      modifier = {
+        has_country_flag = botns_3_1_armoured_selected
+        add = -1000
+      }                 
+    }
+
+  }
+
     }
 
 
