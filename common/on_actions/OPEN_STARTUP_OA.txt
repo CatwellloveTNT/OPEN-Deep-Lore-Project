@@ -201,7 +201,7 @@ on_actions = {
 			set_variable = { global.botns_days = 0 }		
 			set_variable = { global.amount_of_narva_taken = 0 }			
 				
-			}
+			
 			# FOR THE SHADOWLORD
 			set_variable = { global.number_of_arcadian_battalions_destroyed = 0 }
 			set_variable = { global.number_of_laventillian_battalions_destroyed = 0 }							
@@ -319,7 +319,7 @@ on_actions = {
 					base = 3
 					modifier = {
 					factor = 2
-					tag = CLS			
+					tag = CLS
 					}
 				}
 				id = 5000 #coalition create unit ids start at 5000 because they are the fifth country i developed
