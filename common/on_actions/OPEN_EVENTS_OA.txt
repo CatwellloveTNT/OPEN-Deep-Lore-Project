@@ -88,7 +88,7 @@ on_actions = {
 				}
 			}
 			PRO = {
-				country_event = {
+				country_event = { #ITS A LONG WAY... TO MUKUMBURA...
 					id = pro.2006
 					days = 60
 				}
@@ -124,7 +124,14 @@ on_actions = {
 					id = lav.1
 					days = 1
 				}
-			}											
+			}	
+			# ------------- MADRIGAL EVENTS -------------				
+			MAD = {
+				country_event = {
+					id = mad.1
+					days = 1
+				}
+			}													
 
 		}
 	}

@@ -263,6 +263,23 @@ l_english:
  LAV_improved_mining_equipment_tt:0 "The §YEconomy of Revenge§W Spirit will be improved by: \n§G+ 10% Construction Speed§W"
  LAV_help_most_useful_tt:0 "The §YEconomy of Revenge§W Spirit will be improved by: \n§G+ 2.50% Local Resources§W\n§G- 2.50% Lack of Resources Penality§W"
  LAV_harsh_crackdowns_tt:0 "§WThe compliance on §Yevery Nova Yanovan state§W will be set to §G35%§W"
+ LAV_study_arcadian_air_doctrine_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 10% Air Attack§W\n§G+ 5% Air Agility§W"
+ LAV_learn_from_the_hud_tapes_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 5% Air Defense§W\n§G+ 5% Air Superiority§W\n§G- 5% Air Accident Chance§W"
+ LAV_the_20_nauctial_mile_question_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 5% Air Attack§W\n§G+ 5% Air Range§W"
+ LAV_the_kinetic_solution_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 5% Air Attack§W\n§G+ 5% Air Agility§W"
+ LAV_4_stage_booster_engines_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 10% Air Defense§W\n§G+ 5% Air Range§W"
+ LAV_the_rex_bvraam_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 5% Air Attack§W\n§G+ 5% Air Defense§W\n§G+ 5% Air Superiority§W\n§G+ 5% Air Range§W"
+ LAV_the_technical_solution_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 5% Air Attack§W\n§G+ 5% Air Agility§W"
+ LAV_develop_the_talcyon_225_engine_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 10% Air Agility§W\n§G+ 5% Air Range§W"
+ LAV_magically_enchanced_alluminum_tt:0 "§WThe §YFieri Ventus§W Spirit will be improved by: \n§G+ 10% Air Defense§W\n§G- 5% Air Accident Chance§W"
+ LAV_rigorous_airfoil_testing_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 5% Air Attack§W\n§G+ 5% Air Defense§W\n§G+ 5% Air Agility§W"
+ LAV_follow_in_aviceyns_talonsteps_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 5% Air Attack§W\n§G+ 5% Air Superiority§W"
+ LAV_advanced_stealth_designs_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 5% Air Defense§W\n§G+ 5% Air Superiority§W"
+ LAV_magical_stealth_coating_spells_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 2.5% Air Superiority§W"
+ LAV_indigenous_ai_wingmen_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 5% Air Attack§W\n§G+ 5% Air Defense§W\n§G+ 2.5% Air Superiority§W"
+ LAV_iterate_on_the_aryx_platform_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 5% Air Attack§W\n§G+ 5% Air Defense§W"
+ LAV_develop_new_aircraft_designs_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 10% Air Attack§W\n§G+ 10% Air Defense§W"
+ LAV_develop_the_altis_fighter_tt:0 "The §YFieri Ventus§W Spirit will be improved by: \n§G+ 5% Air Attack§W\n§G+ 5% Air Defense§W\n§G+ 5% Air Superiority§W"
 
 
 # -- COUNTRY FLAG FOR FOCUS HINT PROGRESSION LOC -- #

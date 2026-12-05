@@ -519,6 +519,7 @@ ideas = {
 				compliance_gain = 0.05
 				resistance_growth = -0.05
 				resistance_damage_to_garrison = -0.05
+				non_core_manpower = 0.05
 
 			}
 		}	
@@ -556,8 +557,189 @@ ideas = {
 
 
 			}
+		}
+		
+		lav_anti_arcadian_idea = {
+			picture = warmed_up_pic
+
+			allowed = {
+				always = no
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+
+
+			modifier = {
+
+				air_detection = 0.1
+				experience_gain_air_factor = 0.05
+
+
+			}
+		}	
+		
+		lav_indigenous_aerospace_workforce_idea = {
+			picture = warmed_up_pic
+
+			allowed = {
+				always = no
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			research_bonus = {
+				air_equipment = 0.05
+			}
+
+				equipment_bonus = {
+					small_plane_airframe = {
+						build_cost_ic = -0.05
+						instant = yes						
+					}
+							
+					
+
+				}			
+
+
+
+
 		}		
 
+		lav_indigenous_aerospace_workforce_idea_2 = {
+			picture = warmed_up_pic
+
+			allowed = {
+				always = no
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			research_bonus = {
+				air_equipment = 0.10
+			}
+
+				equipment_bonus = {
+					small_plane_airframe = {
+						build_cost_ic = -0.10
+						instant = yes						
+					}
+							
+					
+
+				}			
+
+
+
+
+		}
+		
+		
+		lav_hire_the_brightest_idea = {
+			picture = warmed_up_pic
+
+			allowed = {
+				always = no
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			research_bonus = {
+				air_equipment = 0.20
+			}
+
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+	
+
+		}	
+		
+		lav_hire_the_brightest_idea_2 = {
+			picture = warmed_up_pic
+
+			allowed = {
+				always = no
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			research_bonus = {
+				air_equipment = 0.20
+			}
+
+			modifier = {
+				consumer_goods_factor = 0.10
+			}
+	
+
+		}		
 
 }
 }

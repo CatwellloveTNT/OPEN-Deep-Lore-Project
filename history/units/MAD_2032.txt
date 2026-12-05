@@ -1,0 +1,195 @@
+﻿
+division_template = {
+	name = "Infantry Division"
+	division_names_group = FLA_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }	
+		artillery_brigade = { x = 2 y = 0 }		
+		artillery_brigade = { x = 2 y = 1 }					
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+        artillery = { x = 0 y = 1 }
+	}
+
+
+}
+
+division_template = {
+	name = "Armoured Division"
+	division_names_group = FLA_ARM_01
+
+	regiments = {
+		open_ifv_unit = { x = 0 y = 0 }
+		open_ifv_unit = { x = 0 y = 1 }
+		modern_armor = { x = 1 y = 0 }
+		modern_armor = { x = 1 y = 1 }
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+	}
+
+}
+
+
+division_template = {
+	name = "IFV Division"
+	division_names_group = FLA_MEC_01
+
+	regiments = {
+		open_ifv_unit = { x = 0 y = 0 }
+		open_ifv_unit = { x = 0 y = 1 }
+		open_ifv_unit = { x = 0 y = 2 }
+		open_ifv_unit = { x = 0 y = 3 }
+		mot_artillery_brigade = { x = 1 y = 0 }
+		mot_artillery_brigade = { x = 1 y = 1 }		
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+	}
+
+
+}
+
+division_template = {
+	name = "APC Division"
+	division_names_group = FLA_MEC_01
+
+	regiments = {
+		open_apc_unit = { x = 0 y = 0 }
+		open_apc_unit = { x = 0 y = 1 }
+		open_apc_unit = { x = 0 y = 2 }
+		open_apc_unit = { x = 0 y = 3 }
+		mot_artillery_brigade = { x = 1 y = 0 }
+		mot_artillery_brigade = { x = 1 y = 1 }		
+	}
+}
+
+units = {
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 19971 # POLAND HEIGHTS
+		division_template = "IFV Division"
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.22
+
+	}
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 14209 # Havana
+		division_template = "IFV Division"
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.1
+
+	}
+	
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 14162 # Havana
+		division_template = "Infantry Division"
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.22
+
+	}	
+	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 13609 # Havana
+		division_template = "Infantry Division"
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.20
+
+	}	
+
+
+	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 14163 # Havana
+		division_template = "Infantry Division"
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.12
+
+	}		
+	
+	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 14331 # Havana
+		division_template = "Infantry Division"
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.27
+
+	}	
+
+
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 14326 # Havana
+		division_template = "Infantry Division"
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.23
+
+	}	
+		
+	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 13380 # Havana
+		division_template = "Infantry Division"
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.1
+
+	}		
+
+	##### No Notable Naval Forces #####
+}
+
+##### No Notable Air Forces #####
+
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "MAD"
+		}
+		requested_factories = 1
+		progress = 0.54
+		efficiency = 100
+	}
+}

@@ -1,0 +1,26 @@
+﻿#####################
+# MADRIGAL EVENTS
+###########################
+
+add_namespace = mad
+
+
+
+
+country_event = { #madrigal opening event
+	id = mad.1
+	title = mad.1.t
+	desc = mad.1.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # But we still have hope
+		name = mad.1.a
+		ai_chance = {factor = 100}
+
+	}
+}
+
+
+

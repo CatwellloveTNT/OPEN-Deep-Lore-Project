@@ -37,8 +37,8 @@ state={
 			industrial_complex = 0
 			arms_factory = 0
 			radar_station = 0
-			dockyard = 1
-			air_base = 2
+			dockyard = 0
+			air_base = 1
 			13609 = {
 				naval_base = 3
 			}

@@ -1170,6 +1170,9 @@ avi.18.a: "Idiots"
 avi.19.t: "Humanity Fights Alongside Nova Yanov!"
 avi.19.d: "todo: The Coalition intervenes in nova yanov"
 avi.19.a: "Why they hell would they do that!?"
+avi.20.t: "Laventille Proposes the Talcyon-Neighyuta 225 Joint Engine Project"
+avi.20.d: "todo: Laventille requests join development of the talcyon 225 engine"
+avi.20.a: "To think they were mudeaters not that long ago..."
 
 # -------------------- JERDY -------------------- 
 jer.1.t: "Chaffia Wants Us to Expell Our Human Population!"
@@ -1654,6 +1657,24 @@ lav.59.a: "Death to Arcadia!"
 lav.60.t: "The Tale of the Phoenix and the Queen"
 lav.60.d: "todo: arad stands in the everbright district of arcadia's captial and gives a speech to the defeated looking prisoners of war, cheerly laventillian soldiers and scared acradian civilians"
 lav.60.a: "Ponyland is free..."
+lav.61.t: "Cowardice, Through Intelligence"
+lav.61.d: "todo: Laventille top aeronautic researcher paces around in his office and speaks to himself about the best way to tackle the 20 nautical mile problem (incase you forgot somehow, the 20 nautical mile problem is a fundamental part of Arcadian air doctine, when they notice a contact within 20 nautical miles, arcadian aircraft will retreat, making them very difficult to kill for anything but the most advanced missiles)"
+lav.61.a: "What a tricky situation"
+lav.62.t: "Temperment"
+lav.62.d: "todo: laventillian ponies begin to flood across acradia, they are given land and property"
+lav.62.a: "Our warriors must be rewarded"
+lav.63.t: "The New Order: Last Days of Ponyland"
+lav.63.d: "todo: arad divides up the occupied areas of ponyland into laventillian sattelite states, she assigns governers to each region who each have a hatred for arcadians"
+lav.63.a: "Never again shall we be wronged by empire"
+lav.64.t: "A Spear to the Heart of Hope"
+lav.64.d: "todo: laventille begins destroying arcadian cultural symbols and symbols of resistence"
+lav.64.a: "Hope always dies last..."
+lav.65.t: "To Control Their Tongues"
+lav.65.d: "todo: laventille changes the official language of Arcadia to spanish (ponylander), trinidadian (english) is outlawed and anyone speaking it is jailed or killed, schools abaondon trinidadian and a hopeless shadow begins to form over Arcadia"
+lav.65.a: "Good Riddance"
+lav.66.t: "An Empire for 1000 Years..."
+lav.66.d: "todo: Arad thinks over the events of the game in her head, she narratives her struggles and doubts, and she speaks of the future of laventille with hope"
+lav.66.a: "We've done it"
 
 
 
@@ -1661,6 +1682,14 @@ lav.60.a: "Ponyland is free..."
 lav.5001.t: "botns arcadian vars"
 lav.5001.d: "1-8 str [?global.1_8_acr_strength]\n2-8 str [?global.2_8_acr_strength]\n3-8 str [?global.3_8_acr_strength]\n4-8 str [?global.4_8_acr_strength]\n1-8 coh [?global.1_8_acr_cohesion]\n2-8 coh [?global.2_8_acr_cohesion]\n3-8 coh [?global.3_8_acr_cohesion]\n4-8 coh [?global.4_8_acr_cohesion]"
 lav.5001.a: "sybau"
+
+
+
+# -------------------- MADRIGAL --------------------
+mad.1.t: "Madrigal - Left in Pieces"
+mad.1.d: "todo: genuinely i have no clue coco has to lock in"
+mad.1.a: "But hope... It's something we still have..."
+
 
 
 # -------------------- XPERIA --------------------

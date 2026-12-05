@@ -1464,7 +1464,7 @@ country_event = { #laventille goes to war with arcadia
 	}
 
 }
-country_event = { #laventille goes to war with arcadia
+country_event = { #laventille wins against arcadia
 	id = lav.60
 	title = lav.60.t
 	desc = lav.60.d
@@ -1477,8 +1477,132 @@ country_event = { #laventille goes to war with arcadia
 		ai_chance = {factor = 100}	
 		
 
+		every_country = {
+			limit = {
+				has_idea = arcadian_economic_dominance_idea
+			}
+
+			remove_ideas = arcadian_economic_dominance_idea
+		}
+
+			clr_country_flag = lav_war_of_conquest_flag
+			clr_country_flag = lav_third_phase
+			clr_country_flag = lav_wor_phase_2
+			clr_country_flag = lav_military_tree_second_phase
+			clr_country_flag = lav_wor_phase_3
+			clr_country_flag = lav_wor_phase_4
+			clr_country_flag = lav_wor_phase_5
+
+			set_country_flag = lav_final_phase
+
+			mark_focus_tree_layout_dirty = yes		
+	
+
+	}
+
+}
+country_event = { #Laventille top aeronautic researcher paces around in his office and speaks to himself about the best way to tackle the 20 nautical mile problem (incase you forgot somehow, the 20 nautical mile problem is a fundamental part of Arcadian air doctine, when they notice a contact within 20 nautical miles, arcadian aircraft will retreat, making them very difficult to kill for anything but the most advanced missiles)
+	id = lav.61
+	title = lav.61.t
+	desc = lav.61.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #What a tricky situation
+		name = lav.61.a
+		ai_chance = {factor = 100}	
+		
+
 
 	
+
+	}
+
+}
+country_event = { #laventillian ponies begin to flood across acradia, they are given land and property
+	id = lav.62
+	title = lav.62.t
+	desc = lav.62.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Our warriors must be rewarded
+		name = lav.62.a
+		ai_chance = {factor = 100}	
+		
+
+
+	
+
+	}
+
+}
+country_event = { #arad divides up the occupied areas of ponyland into laventillian sattelite states, she assigns governers to each region who each have a hatred for arcadians
+	id = lav.63
+	title = lav.63.t
+	desc = lav.63.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Ponyland must be put in its place
+		name = lav.63.a
+		ai_chance = {factor = 100}	
+		
+		LAV = {
+			annex_country = {
+				target = MAY
+			}
+		}
+
+	
+
+	}
+
+}
+country_event = { #laventille begins destroying arcadian cultural symbols and symbols of resistence
+	id = lav.64
+	title = lav.64.t
+	desc = lav.64.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Ponyland must be put in its place
+		name = lav.64.a
+		ai_chance = {factor = 100}		
+
+	}
+
+}
+country_event = { #laventille changes the official language of Arcadia to spanish (ponylander), trinidadian (english) is outlawed and anyone speaking it is jailed or killed, schools abaondon trinidadian and a hopeless shadow begins to form over Arcadia
+	id = lav.65
+	title = lav.65.t
+	desc = lav.65.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Ponyland must be put in its place
+		name = lav.65.a
+		ai_chance = {factor = 100}		
+
+	}
+
+}
+country_event = { #Arad thinks over the events of the game in her head, she narratives her struggles and doubts, and she speaks of the future of laventille with hope
+	id = lav.66
+	title = lav.66.t
+	desc = lav.66.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #We've done it
+		name = lav.66.a
+		ai_chance = {factor = 100}		
 
 	}
 

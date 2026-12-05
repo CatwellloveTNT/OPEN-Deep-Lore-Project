@@ -88,7 +88,7 @@ lav_the_country_collapses = {
 		}
 
 		available = {
-			always = n0
+			always = no
 		
 		}
 

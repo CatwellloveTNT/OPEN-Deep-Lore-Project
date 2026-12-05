@@ -33,6 +33,16 @@ sub_units = {
 		land_air_wing_size = 100
 		mega_carrier_air_wing_size = 10
 	}		
+	mobius = {
+		sprite = light_plane
+		priority = 1
+		active = yes
+		type = fighter
+		need = { mobius_arche = 1 }
+		categories = { category_fighter }
+		land_air_wing_size = 100
+		mega_carrier_air_wing_size = 10
+	}		
 
 
 	fighter = {

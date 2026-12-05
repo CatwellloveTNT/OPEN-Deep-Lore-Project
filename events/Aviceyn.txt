@@ -397,6 +397,27 @@ country_event = { #Coalition forces move to support nova yanov
 
 	}
 }
+country_event = { #Laventille requests join development of the talcyon 225 engine
+	id = avi.20
+	title = avi.20.t
+	desc = avi.20.d
+	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { #To think they were mudeaters not that long ago...
+		name = avi.20.a
+		ai_chance = {factor = 100}	
+
+			add_tech_bonus = {
+			bonus = 0.50
+			uses = 1
+			category = air_equipment
+			name = "From Event"
+		}
+
+	}
+}
 
 
 

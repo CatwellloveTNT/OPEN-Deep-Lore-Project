@@ -19,6 +19,17 @@ bookmarks = { # ----------------- THIS IS THE THIRD WORLD -------------------
 				CHF_healing_the_wounds_of_the_past
 			}
 		}
+		"LAV" = {
+			history = LAV_BOOKMARK_DESC
+			ideology = democratic
+			ideas = {
+				arcadian_economic_dominance_idea
+				lav_overwhelming_hopelessness_idea
+			}
+			focuses = {
+				LAV_race_for_the_polls
+			}
+		}		
 
 		"---"={
 			history = "IRRELEVANTS_DESC"

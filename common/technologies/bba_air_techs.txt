@@ -3075,6 +3075,30 @@ technologies = {
 		}
 	}
 
+	the_mobius = {
+
+		enable_equipments = {
+			mobius_equipment
+		}
+				
+		research_cost = 1.5 #Carrier Variant
+		start_year = 2038
+
+		# only from focus!!! #####
+		allow = {
+			always = no
+		}
+
+		#folder = {
+		#	name = air_techs_folder
+		#	position = { x = -2 y = 8 }
+		#}
+		
+		ai_will_do = {
+			factor = 0
+		}
+		################
+	}
 
 
 }
