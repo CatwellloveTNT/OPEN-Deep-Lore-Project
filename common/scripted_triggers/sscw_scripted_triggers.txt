@@ -1,0 +1,28 @@
+nsk_sscw_win_trigger = {
+
+
+		SSK = {
+		AND = {
+		has_global_flag = second_srakin_civil_war_active
+		surrender_progress = 0.90
+		}
+
+
+	}
+
+
+}
+ssk_sscw_win_trigger = {
+
+
+		NSK = {
+		AND = {
+		has_global_flag = second_srakin_civil_war_active
+		surrender_progress = 0.90
+		}
+
+
+	}
+
+
+}

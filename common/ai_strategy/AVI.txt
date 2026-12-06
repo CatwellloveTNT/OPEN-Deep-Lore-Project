@@ -1,0 +1,125 @@
+AVI_create_goons = { #this shit was kicking my ass before i figured it out, in order for the ai to not decomm custom units, the id needs to be the same as the unit in the ai templates file
+	allowed = {
+		tag = AVI
+	}
+	enable = {
+			AVI = {
+				has_country_flag = avi_buddy_its_time_to_make_divs
+			}
+	}
+	abort = {
+			AVI = {
+				has_country_flag = avi_buddy_its_time_to_chill
+			}
+	}
+
+
+	ai_strategy = {
+		type = role_ratio
+		id = open_ifvs_ai
+		value = 15
+	}
+
+
+
+	ai_strategy = {
+		type = role_ratio
+		id = open_tanks_ai
+		value = 5
+	}
+
+
+
+}
+
+AVI_never_make_goons_again_in_ur_life = { #THEY WOILL NOT LAG THE GAME!!!!!!!!!!!!!!!!!!
+	allowed = {
+		tag = AVI
+	}
+	enable = {
+			AVI = {					
+				has_country_flag = avi_buddy_its_time_to_chill
+			}
+	}
+	abort = {
+			AVI = {
+				has_country_flag = avi_buddy_its_time_to_make_divs
+			}
+	}
+
+
+	ai_strategy = {
+		type = role_ratio
+		id = open_ifvs_ai
+		value = -500
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = open_tanks_ai
+		value = -500
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = open_ground_assault_infantry_ai
+		value = -500
+	}	
+
+
+
+
+}
+
+AVI_support_nsk = { #SUPPORT THE GOOOOOOOOOOOOONS!
+	allowed = {
+		tag = AVI
+	}
+
+	enable = {
+		AND = {
+			has_global_flag = second_srakin_civil_war_active
+		}
+	}
+
+	abort_when_not_enabled = yes	
+
+
+	ai_strategy = {
+		type = conquer
+		id = SSK
+		value = 1000
+	}	
+
+	ai_strategy = {
+	    type = front_unit_request
+	    tag = SSK
+	    value = 125
+	}	
+
+	ai_strategy = {
+   	 type = force_defend_ally_borders
+   	 id = NSK
+  	  value = 1000
+	}	
+
+	ai_strategy = {
+ 	   type = garrison
+   	 value = -1000
+	}	
+
+	ai_strategy = {
+   	 type = garrison_reinforcement_priority
+    	value = -1000
+	}
+
+#	ai_strategy = {
+#		type = area_priority
+#		id = triste_naval_invasion_zone
+#		value = 1000
+#	}
+
+}
+
+
+
+
+

@@ -94,6 +94,29 @@ CLS_kill_triste = { #KILL!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 }
 
 
+CLS_intervene_in_south_srakin_civil_war = { #the members of the CHDI will move to send goons to jerdy when the jerdy crisis breaks out
+	allowed = {
+		TAG = CLS
+	}
+
+ enable = {
+	always = yes
+ }
+
+ abort = {
+	always = no
+ }
+ abort_when_not_enabled = yes
+
+ ai_strategy = {
+	type = send_volunteers_desire
+	id = SSK
+	value = 200
+ }
+	
+}
+
+
 
 
 

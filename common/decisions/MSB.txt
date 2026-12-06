@@ -3397,6 +3397,66 @@ puppetmaster = {
 
 }
 
+	msb_avi_event_to_intervene_in_sscw = { 
+		priority = 310
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		allowed = {
+			original_tag = MSB
+		}
+
+		available = {
+
+
+			AND = {
+
+				has_global_flag = second_srakin_civil_war_active
+
+			}
+
+
+							
+
+
+		}
+
+		visible = {
+			always = yes
+		}
+
+		cost = 0
+
+		fire_only_once = yes
+
+		days_re_enable = 1
+
+		days_remove = 25
+
+		modifier = {
+		}
+
+
+		remove_effect = {
+			
+			AVI = {
+			country_event = {
+				id = avi.21
+			}
+			}
+
+
+		}
+
+
+		ai_will_do = {
+			factor = 5000
+		}		
+
+	
+
+}
+
 
 }
 

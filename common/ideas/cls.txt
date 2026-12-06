@@ -439,7 +439,36 @@ ideas = {
 				defensive_war_stability_factor = -0.15
 				conscription_factor = -0.50
 			}
-		}		
+		}	
+		
+		cls_expeditionary_time_idea = {
+			picture = solaris_1
+
+			allowed = {
+				TAG = CLS
+			}
+
+			available = {
+			
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				
+				send_volunteer_size = 18
+	
+			}
+		}			
 
 
 	}

@@ -1,0 +1,21 @@
+	ssk_defeat_nsk_decision = {
+		priority = 102
+
+		icon = SOV_paranoia
+
+
+		allowed = {
+			original_tag = SSK
+		}
+
+		visible = {
+			always = yes
+		}
+
+		visible_when_empty = yes
+	}
+
+
+
+
+# ---------------------------------------------------------- BABIES FIRST DECISIONS TESTING # --------------------------------------------------------------------------------

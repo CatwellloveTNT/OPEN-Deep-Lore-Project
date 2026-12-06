@@ -1,0 +1,32 @@
+nsk_win_scripted_effect = {
+
+
+	annex_country = {
+		target = SSK
+	}
+
+
+	hidden_effect = {
+		news_event = {
+			id = news.43
+		}
+	}	
+
+}
+ssk_win_scripted_effect = {
+
+
+	annex_country = {
+		target = NSK
+	}
+
+	hidden_effect = {
+		news_event = {
+			id = news.44
+		}
+	}
+
+	white_peace = AVI
+
+
+}

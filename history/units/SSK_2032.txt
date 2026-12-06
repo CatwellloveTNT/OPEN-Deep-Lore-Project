@@ -1,0 +1,633 @@
+﻿division_template = {
+	name = "Infantry Division"
+	division_names_group = SSK_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }	
+		artillery_brigade = { x = 2 y = 0 }		
+		artillery_brigade = { x = 2 y = 1 }					
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+        artillery = { x = 0 y = 1 }
+	}
+
+
+}
+
+division_template = {
+	name = "Conscripted Infantry"
+	division_names_group = SSK_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }			
+	}
+
+	is_locked = yes
+
+}
+
+division_template = {
+	name = "Armoured Division"
+	division_names_group = SSK_ARM_01
+
+	regiments = {
+		open_ifv_unit = { x = 0 y = 0 }
+		open_ifv_unit = { x = 0 y = 1 }
+		modern_armor = { x = 1 y = 0 }
+		modern_armor = { x = 1 y = 1 }
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+	}
+
+}
+
+division_template = {
+	name = "Air Cavalry Division"
+	division_names_group = SSK_AIR_01
+
+	regiments = {
+		airmoble_vlaps = { x = 0 y = 0 }
+		airmoble_vlaps = { x = 0 y = 1 }
+		airmoble_vlaps = { x = 0 y = 2 }
+		attack_helicopters = { x = 1 y = 0 }
+		attack_helicopters = { x = 1 y = 1 }		
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+	}
+	
+}
+
+division_template = {
+	name = "IFV Division"
+	division_names_group = SSK_MEC_01
+
+	regiments = {
+		open_ifv_unit = { x = 0 y = 0 }
+		open_ifv_unit = { x = 0 y = 1 }
+		open_ifv_unit = { x = 0 y = 2 }
+		open_ifv_unit = { x = 0 y = 3 }
+		mot_artillery_brigade = { x = 1 y = 0 }
+		mot_artillery_brigade = { x = 1 y = 1 }		
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+	}
+
+
+}
+
+division_template = {
+	name = "APC Division"
+	division_names_group = SSK_MEC_01
+
+	regiments = {
+		open_apc_unit = { x = 0 y = 0 }
+		open_apc_unit = { x = 0 y = 1 }
+		open_apc_unit = { x = 0 y = 2 }
+		open_apc_unit = { x = 0 y = 3 }
+		mot_artillery_brigade = { x = 1 y = 0 }
+		mot_artillery_brigade = { x = 1 y = 1 }		
+	}
+}
+
+units = {
+	##### Ejército de Cuba #####
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 19894 # Havana
+		name = "1st Air Assault Division"		
+		division_template = "Air Cavalry Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+
+	}
+	
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15184 # Havana
+		name = "4th Air Assault Division"		
+		division_template = "Air Cavalry Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}		
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 20321 # Havana
+		name = "1st Mechanized Division"			
+		division_template = "IFV Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+
+	}
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15170 # Havana
+		name = "2nd Mechanized Division"			
+		division_template = "IFV Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+
+	}	
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15320 # Havana
+		name = "3rd Mechanized Division"			
+		division_template = "IFV Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+
+	}	
+	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 19893 # Havana
+		name = "4th Mechanized Division"			
+		division_template = "IFV Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+
+	}
+	
+	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15164 # Havana
+		name = "9th Mechanized Division"			
+		division_template = "IFV Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+
+	}
+	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 20321 # Havana
+		name = "10th Mechanized Division"			
+		division_template = "IFV Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+
+	}	
+	
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15334 # Havana
+		name = "1st Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.7
+
+	}
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15177 # Havana
+		name = "2nd Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.7
+
+	}
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15190 # Havana
+		name = "3rd Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.7
+
+	}
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15306 # Havana
+		name = "4th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.7
+
+	}	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15158 # Havana
+		name = "5th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.7
+
+	}	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15145 # Havana
+		name = "6th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.7
+
+	}	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15238 # Havana
+		name = "7th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.7
+
+	}
+
+	# ------------------------ GOONS AT THE BORDER ------------------------ #
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15238 # Havana
+		name = "8th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 20337 # Havana
+		name = "9th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15278 # Havana
+		name = "10th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15282 # Havana
+		name = "11th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15280 # Havana
+		name = "12th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15246 # Havana
+		name = "13th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15252 # Havana
+		name = "14th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}										
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15293 # Havana
+		name = "15th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15265 # Havana
+		name = "16th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15153 # Havana
+		name = "17th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}	
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15184 # Havana
+		name = "18th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15334 # Havana
+		name = "19th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15342 # Havana
+		name = "20th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15340 # Havana
+		name = "21th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}	
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15312 # Havana
+		name = "22th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}
+		division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15315 # Havana
+		name = "23th Infantry Division"			
+		division_template = "Infantry Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1
+
+	}								
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15184 # Havana
+		name = "1st Armoured Division"		
+		division_template = "Armoured Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+
+	}
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15334 # Havana
+		name = "2nd Armoured Division"		
+		division_template = "Armoured Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+
+	}
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15156 # Havana
+		name = "3rd Armoured Division"		
+		division_template = "Armoured Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+
+	}
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15278 # Havana
+		name = "4th Armoured Division"		
+		division_template = "Armoured Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+
+	}	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15309 # Havana
+		name = "4th Armoured Division"		
+		division_template = "Armoured Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+
+	}
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 20329 # Havana
+		name = "11th Mechanized Division"			
+		division_template = "IFV Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+
+	}	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15246 # Havana
+		name = "12th Mechanized Division"			
+		division_template = "IFV Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+
+	}
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15342 # Havana
+		name = "13th Mechanized Division"			
+		division_template = "IFV Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+
+	}	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15238 # Havana
+		name = "14th Mechanized Division"			
+		division_template = "IFV Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+
+	}
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 15252 # Havana
+		name = "15th Mechanized Division"			
+		division_template = "IFV Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+
+	}											
+
+	##### No Notable Naval Forces #####
+}
+
+##### No Notable Air Forces #####
+
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "SSK"
+		}
+		requested_factories = 1
+		progress = 0.54
+		efficiency = 100
+	}
+}

@@ -1,0 +1,83 @@
+SSK_create_goons = { #this shit was kicking my ass before i figured it out, in order for the ai to not decomm custom units, the id needs to be the same as the unit in the ai templates file
+	allowed = {
+		tag = SSK
+	}
+	enable = {
+		always = yes
+	}
+	abort = {
+		always = no
+	}
+
+
+	ai_strategy = {
+		type = role_ratio
+		id = open_ifvs_ai
+		value = 150
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = open_ground_assault_infantry_ai
+		value = -10
+	}
+
+
+	ai_strategy = {
+		type = role_ratio
+		id = open_tanks_ai
+		value = 5
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = open_apaches_ai
+		value = 5
+	}	
+
+
+
+}
+
+
+
+
+
+FLA_forget_about_the_boats = { #GOD DAMMIT BRO YOU ARE NOT THE BOAT GUY!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	allowed = {
+		tag = FLA
+	}
+
+	enable = {
+		date > 2032.1.1 
+	}
+	abort = {
+		date > 2038.1.1 
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = capital_ship
+		value = -3
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = submarine
+		value = -3
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = screen_ship
+		value = -3
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = convoy
+		value = 3
+	}
+
+
+}

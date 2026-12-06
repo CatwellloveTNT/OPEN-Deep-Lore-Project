@@ -403,12 +403,12 @@ LEG = {
 	color_ui = rgb { 65 34 39 }
 }
 NSK = {
-	color = rgb { 39 39 39 }
-	color_ui = rgb { 39 39 39 }
+	color = rgb { 151 61 74 }
+	color_ui = rgb { 151 61 74 }
 }
 SSK = {
-	color = rgb { 59 59 59 }
-	color_ui = rgb { 59 59 59 }
+	color = rgb { 48 70 113 }
+	color_ui = rgb { 48 70 113 }
 }
 TTW = {
 	color = rgb { 132 48 60 }

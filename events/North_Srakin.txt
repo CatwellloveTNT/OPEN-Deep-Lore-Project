@@ -20,6 +20,8 @@ country_event = {
 		hidden_effect = {
 		}		
 
+		set_global_flag = second_srakin_civil_war_active
+
 		news_event = {
 			id = news.4
 			days = 0
@@ -28,13 +30,22 @@ country_event = {
 			target = SSK
 			type = annex_everything
 		}
+
 		hidden_effect = {
 			CLS = {
 				country_event = {
-					id = col.2700
+					id = col.27
+					days = 4
 				}
 			}
 		}
+		hidden_effect = {
+			AVI = {
+				country_event = {
+					id = avi.22
+				}
+			}
+		}		
 	}
 
 }

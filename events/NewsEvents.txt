@@ -74,14 +74,6 @@ news_event = { #srakin civil war
 	option = {
 		name = news.4.a
 
-		hidden_effect = {
-			CLS = {
-				country_event = {
-					id = col.27
-					days = 4
-				}
-			}
-		}
 
 	}
 
@@ -673,6 +665,53 @@ news_event = { #Laventille goes to war with Arcadia
 	
 	option = {
 		name = news.41.a
+	}
+
+}
+news_event = { #Aviceyn intervenes in the second srakin civil war
+	id = news.42
+	title = news.42.t
+	desc = news.42.d
+	picture = GFX_news_haki_terror_attack_event_image
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = news.42.a
+	}
+
+}
+
+news_event = { #NSK wins the sscw
+	id = news.43
+	title = news.43.t
+	desc = news.43.d
+	picture = GFX_news_haki_terror_attack_event_image
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = news.43.a
+	}
+
+}
+
+news_event = { #SSK wins the sscw
+	id = news.44
+	title = news.44.t
+	desc = news.44.d
+	picture = GFX_news_haki_terror_attack_event_image
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = news.44.a
 	}
 
 }

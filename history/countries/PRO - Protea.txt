@@ -30,7 +30,7 @@ set_convoys = 121
 
 set_politics = {
 	ruling_party = protean_democracy
-	last_election = "1936.1.1"
+	last_election = "2031.1.1"
 	election_frequency = 48
 	elections_allowed = yes
 }
@@ -201,7 +201,7 @@ set_grand_doctrine = grand_battleplan
 			has_dlc = "No Step Back"
 		}
 		create_equipment_variant = {
-			name = "Panzer Gen. XXV Ausf. B "
+			name = "Bachak Ausf. P "
 			type = modern_tank_chassis_1
 			parent_version = 0
 			modules = {

@@ -79,7 +79,8 @@ on_actions = {
 				set_country_flag = notrigger 
 				set_country_flag = starail_unelected
 				set_country_flag = starail_deciding		
-				set_country_flag = election_unfinished				
+				set_country_flag = election_unfinished	
+
 			}
 			PRO = {
 				set_country_flag = first_phase_pro
@@ -92,6 +93,9 @@ on_actions = {
 			}
 			LAV = {
 				set_country_flag = first_phase_lav
+			}
+			AVI = {
+				set_country_flag = avi_buddy_its_time_to_chill
 			}
 			set_global_flag = nuclear_exchange_hasnt_happened
 		}

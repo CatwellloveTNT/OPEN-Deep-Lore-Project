@@ -1173,6 +1173,12 @@ avi.19.a: "Why they hell would they do that!?"
 avi.20.t: "Laventille Proposes the Talcyon-Neighyuta 225 Joint Engine Project"
 avi.20.d: "todo: Laventille requests join development of the talcyon 225 engine"
 avi.20.a: "To think they were mudeaters not that long ago..."
+avi.21.t: "If You Want Something Done Right..."
+avi.21.d: "todo: Aviceyn joins the second srakin civil war"
+avi.21.a: "Soldiers..."
+avi.22.t: "North Srakin Attacks South Srakin!"
+avi.22.d: "todo: Nsk attacks ssk without asking for permission from avi"
+avi.22.a: "DID WE ASK THEM TO DO THAT?!?!?!"
 
 # -------------------- JERDY -------------------- 
 jer.1.t: "Chaffia Wants Us to Expell Our Human Population!"
@@ -1847,6 +1853,7 @@ hal.3.t: "Mayaro Betrays the Alliance!"
  lav_51_tt:0 "§YWe have failed to seize the Narva Stretch, the invincible 1st Armoured has been destroyed and morale of the common soldier has taken a hit. Regardless, we did not come this far to quit because of a chokepoint. We will conduct a full scale invasion of Arcadia and Nightreign in 10 days regardless of the mood of the troops...§R\n\nAs we have lost the Narva Stretch minigame, we will recieve a temporary debuff immediately after our declaration of war against Arcadia and Nightreign§W"
  arc.59_tt:0 "§RWe have failed to defend the Narva Stretch, and Laventille has quickly moved their troops in to consolidate their position. we can only assume a full scale invasion of Arcadia is imminent...§W"
  lav_58_tt:0 "§YWe have taken control of the Narva Stretch, this shall make our invasion of Arcadia much smoother...§R\n\n In 10 days, we will commit out army to a full scale invasion of both Arcadia and Nightreign§W"
+ avi.21_tt:0 "В путь! В путь! В путь!"
 
 
  

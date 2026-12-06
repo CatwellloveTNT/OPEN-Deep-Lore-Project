@@ -418,6 +418,56 @@ country_event = { #Laventille requests join development of the talcyon 225 engin
 
 	}
 }
+country_event = { #aviceyn joins the second srakin civil war
+	id = avi.21
+	title = avi.21.t
+	desc = avi.21.d
+	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { #Soldiers
+		name = avi.21.a
+		ai_chance = {factor = 100}	
+
+
+
+		custom_effect_tooltip = avi.21_tt
+		custom_effect_tooltip = extra_space		
+
+		add_to_war = {
+			targeted_alliance = NSK
+			enemy = SSK
+		}
+
+		add_to_faction = NSK
+
+		hidden_effect = {
+			news_event = {
+				id = news.42
+				days = 1
+			}
+		}
+
+
+
+
+	}
+}
+country_event = { #the second scrakin civil war kicks off and aviceyn is mad
+	id = avi.22
+	title = avi.22.t
+	desc = avi.22.d
+	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { #Did we tell them to do that?!
+		name = avi.22.a
+		ai_chance = {factor = 100}	
+
+	}
+}
 
 
 

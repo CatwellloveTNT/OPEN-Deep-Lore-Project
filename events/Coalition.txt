@@ -593,20 +593,24 @@ country_event = {
 
 	option = { # We made a promise, we'll keep it!"
 		name = col.27.a
-		ai_chance = {factor = 100}
-		set_country_flag = cls_srakin_reunification_war
+		ai_chance = {base = 100}
+		set_global_flag = second_srakin_civil_war_active
+		add_timed_idea = {
+			idea = cls_expeditionary_time_idea
+			days = 60
+		}
 		custom_effect_tooltip = ssk_accept_war
 		mark_focus_tree_layout_dirty = yes
 
 		news_event = {
 			id = news.20
-			days = 0
+			days = 1
 		}
 
 	}
 	option = { # there are better things to do"
 		name = col.27.b
-		ai_chance = {factor = 100}
+		ai_chance = {base = 0}
 		add_political_power = -50
 		add_war_support = -0.1
 		custom_effect_tooltip = extra_space

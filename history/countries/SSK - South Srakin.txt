@@ -1,5 +1,5 @@
 capital = 1388
-OOB = ""
+OOB = "SSK_2032"
 set_technology = {
 	infantry_weapons = 1
 	tech_trucks = 1
@@ -9,7 +9,7 @@ set_technology = {
 
 set_politics = {
 	ruling_party = democratic
-	last_election = "1936.1.1"
+	last_election = "2030.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
@@ -20,3 +20,289 @@ set_popularities = {
 	communism = 0
 	neutrality = 0
 }
+
+	if = {
+		limit = {
+			has_dlc = "No Step Back"
+		}
+		create_equipment_variant = {
+			name = "Bachak Ausf. SK "
+			type = modern_tank_chassis_1
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_medium_cannon
+				turret_type_slot = tank_modern_tank_turret
+				suspension_type_slot = tank_torsion_bar_suspension
+				armor_type_slot = tank_welded_armor
+				engine_type_slot = tank_gasoline_engine
+				special_type_slot_1 = tank_radio_1
+				special_type_slot_2 = empty
+				special_type_slot_3 = empty
+				special_type_slot_4 = empty
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 6
+				tank_nsb_armor_upgrade = 3
+			}
+			icon = "GFX_GER_basic_medium_tank_medium"
+		}
+	}
+
+	set_technology = {
+
+		#doctrines
+
+		#electronics
+		electronic_mechanical_engineering = 1
+		radio = 1
+
+		#industry
+		basic_machine_tools = 1
+
+		infantry_weapons = 1
+		infantry_weapons1 = 1
+		tech_trucks = 1 
+		tech_support = 1
+		support_weapons = 1
+		manpads = 1
+		atgms = 1
+		tech_engineers = 1
+		tech_logistics_company = 1
+		modern_helicopter_technology = 1
+		vlap1 = 1
+		attack_helo1 = 1
+		transport_helo1 = 1
+		gw_artillery = 1
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1		
+		early_ship_hull_light = 1 
+		basic_ship_hull_light = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_cruiser = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_light_battery = 1
+		basic_torpedo = 1
+
+
+
+	}
+	create_equipment_variant = {
+		name = "Trinidad Class"
+		type = ship_hull_light_2
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = dp_light_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = ship_sonar_1
+			fixed_ship_engine_slot = light_ship_engine_2
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			mid_1_custom_slot = ship_torpedo_1
+			rear_1_custom_slot = ship_depth_charge_1
+		}
+	}
+	
+	
+#	create_equipment_variant = {
+#		name = "Noncanonical Class"
+#		type = battleship_1
+#		parent_version = 0
+#		upgrades = {
+#			ship_reliability_upgrade = 1
+#			ship_engine_upgrade = 2
+#			ship_armor_upgrade = 1
+#		}
+#	}	
+	
+	
+	create_equipment_variant = {
+		name = "Caribbean Class"
+		type = ship_hull_cruiser_1
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_medium_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_2
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			fixed_ship_secondaries_slot = dp_ship_secondaries_1
+			mid_1_custom_slot = empty
+			mid_2_custom_slot = ship_torpedo_1
+			rear_1_custom_slot = ship_airplane_launcher_1
+		}
+	}	
+	
+		create_equipment_variant = {
+			name = "Dagger Class"
+			type = ship_hull_submarine_2
+			parent_version = 0
+			modules = {
+				fixed_ship_torpedo_slot = ship_torpedo_sub_2
+				fixed_ship_engine_slot = sub_ship_engine_2
+				rear_1_custom_slot = empty
+			}
+		}	
+
+
+
+
+if = {
+	limit = {
+		NOT = { has_dlc = "By Blood Alone" }
+	}
+	set_technology = {
+		early_fighter = 1
+		fighter1 = 1
+		early_bomber = 1
+		tactical_bomber1 = 1
+		strategic_bomber1 = 1
+		CAS1 = 1
+		naval_bomber1 = 1
+	}
+}
+
+if = {
+	limit = {
+		 has_dlc = "By Blood Alone" 
+	}
+	set_technology = {
+		early_bombs = 1
+		aa_hmg = 1
+		air_torpedoe_1 = 1
+		modern_missile_systems = 1
+		aircraft_construction = 1
+		engines_1_tvc = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		engines_1 = 1
+		aa_lmg = 1		
+	}
+}
+
+if = {
+	limit = {
+		NOT = {
+			has_dlc = "No Step Back"
+		}
+	}
+	set_technology = {
+		basic_light_tank = 1
+		basic_medium_tank = 1
+		basic_heavy_tank = 1
+
+	}
+}
+if = {
+	limit = {
+		
+		has_dlc = "No Step Back"
+		
+	}
+	set_technology = {
+		basic_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+	#	basic_medium_tank_chassis = 1
+		gwtank_chassis = 1
+	}
+}
+if = {
+	limit = {
+		not = { has_dlc = "Man the Guns" }
+	}
+	set_technology = {
+		transport = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		mtg_transport = 1
+	}
+}
+
+
+
+	add_equipment_to_stockpile = {
+		type = apc_equipment_1
+		amount = 500
+	}
+	add_equipment_to_stockpile = {
+		type = ifv_equipment_1
+		amount = 1000
+	}	
+	add_equipment_to_stockpile = {
+		type = infantry_equipment_1
+		amount = 7500
+	}	
+	add_equipment_to_stockpile = {
+		type = modern_tank_equipment_1
+		amount = 700
+	}
+	add_equipment_to_stockpile = {
+		type = artillery_equipment_1
+		amount = 2000
+	}
+	add_equipment_to_stockpile = {
+		type = support_equipment
+		amount = 2000
+	}
+	add_equipment_to_stockpile = {
+		type = motorized_equipment_0
+		amount = 2000
+	}
+	add_equipment_to_stockpile = {
+		type = vertical_lift_assault_platform_equipment_1
+		amount = 500
+	}
+	add_equipment_to_stockpile = {
+		type = attack_helo_equipment_1
+		amount = 250
+	}
+	add_equipment_to_stockpile = {
+		type = transport_helo_equipment_1
+		amount = 100
+	}				
+
+
+
+add_opinion_modifier = {
+	target = CHF
+	modifier = dont_trade_with_me
+}
+
+add_opinion_modifier = {
+	target = FLA
+	modifier = dont_trade_with_me
+}
+
+add_opinion_modifier = {
+	target = AVI
+	modifier = dont_trade_with_me
+}
+
+add_opinion_modifier = {
+	target = TST
+	modifier = dont_trade_with_me
+}
+
+add_opinion_modifier = {
+	target = LAV
+	modifier = dont_trade_with_me
+}
+
+add_opinion_modifier = {
+	target = NSK
+	modifier = dont_trade_with_me
+}
+
+add_opinion_modifier = {
+	target = YAN
+	modifier = dont_trade_with_me
+}
+
+set_convoys = 152
+add_manpower = 214234
