@@ -2367,3 +2367,184 @@ guiTypes = {
 	}
 }
 
+guiTypes = {
+
+
+
+	containerWindowType = {
+		name = "mad_divinity_ui_window" # -------------------------------------- MADRIGAL DIVINITY -----------------------------------------
+		position = { x = 10 y = 0}	 # PERFECT SIZE FOR THESE SCRIPTED GUIS ARE 550 x 770, REFERENCE THE ONE I DID FOR THE SOLARIS MINIGAME
+		size = { width = 0 height= 400 } # THE WIDTH DOES NOT MATTER, IT DOESNT CHANGE. 725 HEIGHT IS THE BEST I COULD MAKE IT LOOK
+		orientation = center
+		origo = center
+#		fade_time = 100 DO NOT ENABLE THE FADE, WILL LITERALLY KILL EPILEPTICS
+		moveable = no
+#		fade_type = linear DO NOT ENABLE THE FADE, WILL LITERALLY KILL EPILEPTICS
+		click_to_front = no
+		clipping = no
+		
+	#	background = {
+#			name = "Background"		
+#			quadTextureSprite ="GFX_pro_the_third_skirmish_ui"
+#		}
+
+		iconType = {
+			name = "core"
+			spriteType = "GFX_mad_divinity_core_ui"
+			position = {
+				x = 80 y = -100
+			}
+			orientation = CENTER
+			scale = 0.45
+		}
+		iconType = {
+			name = "top_arrow_middle"
+			spriteType = "GFX_mad_arrow"
+			position = {
+				x = 232 y = -160
+			}
+			orientation = CENTER
+			scale = 0.7
+		}	
+		iconType = {
+			name = "top_arrow_right"
+			spriteType = "GFX_mad_arrow"
+			position = {
+				x = 425 y = -10
+			}
+			rotation = -1.57
+			orientation = CENTER
+			scale = 0.7
+		}
+		iconType = {
+			name = "top_arrow_left"
+			spriteType = "GFX_mad_arrow"
+			position = {
+				x = 30 y = -20
+			}
+			rotation = 1.57
+			orientation = CENTER
+			scale = 0.7
+		}					
+		iconType = {
+			name = "arrow_middle"
+			spriteType = "GFX_mad_arrow"
+			position = {
+				x = 238 y = -60
+			}
+			orientation = CENTER
+			scale = 0.36
+		}
+		
+		iconType = {
+			name = "arrow_right_1"
+			spriteType = "GFX_mad_arrow"
+			position = {
+				x = 285 y = -48
+			}
+			rotation = -0.45
+			orientation = CENTER
+			scale = 0.36
+		}
+		iconType = {
+			name = "arrow_right_2"
+			spriteType = "GFX_mad_arrow"
+			position = {
+				x = 325 y = -12
+			}
+			rotation = -0.9
+			orientation = CENTER
+			scale = 0.36
+		}	
+		iconType = {
+			name = "arrow_right_3"
+			spriteType = "GFX_mad_arrow"
+			position = {
+				x = 330 y = 30
+			}
+			rotation = -1.5
+			orientation = CENTER
+			scale = 0.36
+		}				
+
+		iconType = {
+			name = "arrow_left_1"
+			spriteType = "GFX_mad_arrow"
+			position = {
+				x = 185 y = -54
+			}
+			rotation = 0.45
+			orientation = CENTER
+			scale = 0.36
+		}	
+		iconType = {
+			name = "arrow_left_2"
+			spriteType = "GFX_mad_arrow"
+			position = {
+				x = 145 y = -20
+			}
+			rotation = 0.9
+			orientation = CENTER
+			scale = 0.36
+		}	
+		iconType = {
+			name = "arrow_left_3"
+			spriteType = "GFX_mad_arrow"
+			position = {
+				x = 130 y = 10
+			}
+			rotation = 1.5
+			orientation = CENTER
+			scale = 0.36
+		}									
+		iconType = {
+			name = "deity"
+			spriteType = "GFX_mad_deity"
+			position = {
+				x = 102 y = 100
+			}
+			orientation = CENTER
+			scale = 0.35
+		}	
+		iconType = {
+			name = "one_with_the_people"
+			spriteType = "GFX_mad_one_with_the_people"
+			position = {
+				x = 102 y = 100
+			}
+			orientation = CENTER
+			scale = 0.35
+		}	
+		iconType = {
+			name = "simply_human"
+			spriteType = "GFX_mad_simply_human"
+			position = {
+				x = 102 y = 100
+			}
+			orientation = CENTER
+			scale = 0.35
+		}
+		iconType = {
+			name = "goddess_of_victory"
+			spriteType = "GFX_mad_goddess_of_victory"
+			position = {
+				x = 102 y = 100
+			}
+			orientation = CENTER
+			scale = 0.35
+		}
+		iconType = {
+			name = "the_chosen_commoner"
+			spriteType = "GFX_mad_the_chosen_commoner"
+			position = {
+				x = 102 y = 100
+			}
+			orientation = CENTER
+			scale = 0.35
+		}								
+		
+
+
+	}
+}
+

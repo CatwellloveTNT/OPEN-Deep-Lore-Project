@@ -21,6 +21,87 @@ country_event = { #madrigal opening event
 
 	}
 }
+country_event = { #event that talks about the brutal civil war that occurred in madrigal and how clouds barely came out as the victor
+	id = mad.2
+	title = mad.2.t
+	desc = mad.2.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # We are broken, its time to rebuild again
+		name = mad.2.a
+		ai_chance = {factor = 100}
+
+	}
+}
+country_event = { #clouds must decide what type of leader she wants to be
+	id = mad.3
+	title = mad.3.t
+	desc = mad.3.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # I am no different from them, the common man
+		name = mad.3.a
+		ai_chance = {base = 70}
+
+		set_country_flag = mad_ruler_of_the_people_path
+
+		MAD = {
+			complete_national_focus = MAD_the_ruler_of_the_people
+		}		
+
+		custom_effect_tooltip = extra_space
+
+		add_ideas = mad_the_chosen_commoner_idea
+
+		custom_effect_tooltip = extra_space
+		custom_effect_tooltip = mad_the_ruler_of_the_people_path_tt		
+
+
+		mark_focus_tree_layout_dirty = yes	
+		
+		set_variable = {
+			global.mad_divinity = 6
+		}		
+
+		MSB = {
+			set_country_flag = msb_mad_divinity_anticrash
+		}		
+
+	}
+	option = { # I am their goddess, i will guide them
+		name = mad.3.b
+		ai_chance = {base = 30}
+
+		set_country_flag = mad_goddess_of_victory_path		
+
+		MAD = {
+			complete_national_focus = MAD_the_goddess_of_victory
+		}
+
+		custom_effect_tooltip = extra_space
+
+		add_ideas = mad_deity_idea		
+
+		custom_effect_tooltip = extra_space
+		custom_effect_tooltip = mad_goddess_of_victory_path_tt
+
+		mark_focus_tree_layout_dirty = yes
+
+		set_variable = {
+			global.mad_divinity = -6
+		}
+
+		MSB = {
+			set_country_flag = msb_mad_divinity_anticrash
+		}
+
+	}	
+	
+}
 
 
 

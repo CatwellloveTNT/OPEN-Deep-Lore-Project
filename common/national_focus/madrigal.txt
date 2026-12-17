@@ -1,0 +1,183 @@
+focus_tree = {
+	id = madrigal_focus
+	
+	country = {
+		factor = 0
+
+		modifier = {
+			add = 10
+			tag = MAD
+		}
+	}
+	
+	default = no
+
+	continuous_focus_position = { x = 50 y = 1500 }
+
+# -------------------------------- NARRATIVE TREE PHASE 1 ------------------------------------------
+
+
+	focus = { #opening focus with an event
+		id = MAD_a_light_in_the_dark
+		icon = GFX_goal_generic_consumer_goods
+		x = 6
+		y = 0
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		#relative_position_id = 
+		cost = 3
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+		allow_branch = {
+			has_country_flag = first_phase_mad
+		}
+		completion_reward = {
+
+			country_event = {
+				id = mad.2
+			}
+
+
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+
+	focus = { #
+		id = MAD_the_nation_she_inherited
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 2
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_a_light_in_the_dark
+		prerequisite = {
+			focus = MAD_a_light_in_the_dark
+		}
+		cost = 5
+		available = {
+
+			
+				has_country_flag = mad_royals_eliminated
+			
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel = {
+
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+			country_event = {
+				id = mad.3
+			}
+
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_the_goddess_of_victory
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 1
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_the_nation_she_inherited
+		prerequisite = {
+			focus = MAD_the_nation_she_inherited
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+		allow_branch = {
+			MAD = {
+				has_country_flag = mad_goddess_of_victory_path
+			}
+		}		
+
+		completion_reward = {
+
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+
+	focus = { #
+		id = MAD_the_ruler_of_the_people
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 1
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_the_nation_she_inherited
+		prerequisite = {
+			focus = MAD_the_nation_she_inherited
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+			MAD = {
+				has_country_flag = mad_ruler_of_the_people_path
+			}
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+}

@@ -1,0 +1,312 @@
+scripted_gui = {
+  mad_divinity_ui = {
+    context_type = decision_category
+    window_name = "mad_divinity_ui_window"
+
+   effects = {
+
+
+   }
+
+   triggers = {
+    
+    arrow_middle_visible = {
+
+      MAD = {
+        AND = {
+        has_idea = mad_simply_human_idea
+        NOT = {
+          OR = {
+        check_variable = {
+         var = global.mad_divinity
+         value = -2
+         compare = less_than_or_equals
+      } 
+        check_variable = {
+         var = global.mad_divinity
+         value = 2
+         compare = greater_than_or_equals
+      }                   
+          has_idea = mad_goddess_of_victory_idea
+          has_idea = mad_deity_idea 
+          has_idea = mad_one_with_the_people_idea   
+          has_idea = mad_the_chosen_commoner_idea                               
+          }
+
+        }
+        }
+
+      }
+
+
+    }
+
+    arrow_right_1_visible = {
+
+      MAD = {
+        AND = {
+        has_idea = mad_simply_human_idea
+        check_variable = {
+         var = global.mad_divinity
+         value = -2
+         compare = less_than_or_equals
+      }
+        NOT = {
+          OR = {
+          has_idea = mad_deity_idea
+          has_idea = mad_one_with_the_people_idea  
+          has_idea = mad_the_chosen_commoner_idea   
+          has_idea = mad_goddess_of_victory_idea                               
+          }
+
+        }
+        }
+
+      }
+
+
+    }    
+
+    arrow_right_2_visible = {
+
+      MAD = {
+        AND = {
+        has_idea = mad_deity_idea 
+        NOT = {
+          OR = {
+          has_idea = mad_goddess_of_victory_idea
+          has_idea = mad_simply_human_idea  
+          has_idea = mad_one_with_the_people_idea   
+          has_idea = mad_the_chosen_commoner_idea                               
+          }
+
+        }
+        }
+
+      }
+
+
+    }    
+
+    arrow_right_3_visible = {
+
+      MAD = {
+        AND = {
+        has_idea = mad_goddess_of_victory_idea
+        NOT = {
+          OR = {
+          has_idea = mad_deity_idea
+          has_idea = mad_simply_human_idea  
+          has_idea = mad_one_with_the_people_idea   
+          has_idea = mad_the_chosen_commoner_idea                               
+          }
+
+        }
+        }
+
+      }
+
+
+    }     
+
+    arrow_left_1_visible = {
+
+      MAD = {
+        AND = {
+        has_idea = mad_simply_human_idea
+        check_variable = {
+         var = global.mad_divinity
+         value = 2
+         compare = greater_than_or_equals
+      }
+        NOT = {
+          OR = {
+          has_idea = mad_deity_idea
+          has_idea = mad_one_with_the_people_idea  
+          has_idea = mad_the_chosen_commoner_idea   
+          has_idea = mad_goddess_of_victory_idea                               
+          }
+
+        }
+        }
+
+      }
+
+
+    }    
+
+    arrow_left_2_visible = {
+
+      MAD = {
+        AND = {
+        has_idea =  mad_the_chosen_commoner_idea
+        NOT = {
+          OR = {
+          has_idea = mad_deity_idea
+          has_idea = mad_simply_human_idea  
+          has_idea = mad_one_with_the_people_idea   
+          has_idea = mad_goddess_of_victory_idea                               
+          }
+
+        }
+        }
+
+      }
+
+
+    }  
+    
+    arrow_left_3_visible = {
+
+      MAD = {
+        AND = {
+        has_idea =  mad_one_with_the_people_idea
+        NOT = {
+          OR = {
+          has_idea = mad_deity_idea
+          has_idea = mad_simply_human_idea  
+          has_idea = mad_the_chosen_commoner_idea   
+          has_idea = mad_goddess_of_victory_idea                               
+          }
+
+        }
+        }
+
+      }
+
+
+    }    
+    
+    deity_visible = {
+
+      MAD = {
+        AND = {
+        has_idea = mad_deity_idea 
+        NOT = {
+          OR = {
+          has_idea = mad_goddess_of_victory_idea
+          has_idea = mad_simply_human_idea  
+          has_idea = mad_one_with_the_people_idea   
+          has_idea = mad_the_chosen_commoner_idea                               
+          }
+
+        }
+        }
+
+      }
+
+
+    }   
+    
+    one_with_the_people_visible = {
+
+      MAD = {
+        AND = {
+        has_idea = mad_one_with_the_people_idea
+        NOT = {
+          OR = {
+          has_idea = mad_goddess_of_victory_idea
+          has_idea = mad_simply_human_idea  
+          has_idea = mad_deity_idea   
+          has_idea = mad_the_chosen_commoner_idea                               
+          }
+
+        }
+        }
+
+      }
+
+
+    }
+    
+    simply_human_visible = {
+
+      MAD = {
+        AND = {
+        has_idea = mad_simply_human_idea
+        NOT = {
+          OR = {
+          has_idea = mad_goddess_of_victory_idea
+          has_idea = mad_one_with_the_people_idea  
+          has_idea = mad_deity_idea   
+          has_idea = mad_the_chosen_commoner_idea                               
+          }
+
+        }
+        }
+
+      }
+
+
+    } 
+    
+    goddess_of_victory_visible = {
+
+      MAD = {
+        AND = {
+        has_idea = mad_goddess_of_victory_idea
+        NOT = {
+          OR = {
+          has_idea = mad_simply_human_idea
+          has_idea = mad_one_with_the_people_idea  
+          has_idea = mad_deity_idea   
+          has_idea = mad_the_chosen_commoner_idea                               
+          }
+
+        }
+        }
+
+      }
+
+
+    }  
+    
+    the_chosen_commoner_visible = {
+
+      MAD = {
+        AND = {
+        has_idea = mad_the_chosen_commoner_idea
+        NOT = {
+          OR = {
+          has_idea = mad_simply_human_idea
+          has_idea = mad_one_with_the_people_idea  
+          has_idea = mad_deity_idea   
+          has_idea = mad_goddess_of_victory_idea                               
+          }
+
+        }
+        }
+
+      }
+
+
+    }    
+
+   }
+
+    ai_enabled = {
+      always = no
+    }
+
+    ai_test_interval = 100
+    ai_test_variance = 0.1
+
+    ai_check = {
+      has_country_flag = tst_aryx_scramble_minigame_unlocked_flag
+    }
+
+   # ai_check_scope = {
+    #  
+    #}
+
+
+   ai_weights = {
+  
+    }
+
+
+  }
+
+
+
+}

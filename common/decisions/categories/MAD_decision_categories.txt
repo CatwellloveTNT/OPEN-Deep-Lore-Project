@@ -1,0 +1,42 @@
+	MAD_aftermath = {
+		priority = 102
+
+		icon = SOV_paranoia
+
+
+		allowed = {
+			original_tag = MAD
+		}
+
+		visible = {
+			MAD = {
+				NOT = {
+					has_country_flag = mad_royals_eliminated
+				}
+			}
+		}
+
+		visible_when_empty = no
+	}
+	MAD_divinity = {
+		priority = 800
+
+		icon = SOV_paranoia
+
+		scripted_gui = mad_divinity_ui
+
+		allowed = {
+			original_tag = MAD
+		}
+
+		visible = {
+			MAD = {
+				OR = {
+					has_completed_focus = MAD_the_goddess_of_victory
+					has_completed_focus = MAD_the_ruler_of_the_people					
+				}
+			}
+		}
+
+		visible_when_empty = yes
+	}	

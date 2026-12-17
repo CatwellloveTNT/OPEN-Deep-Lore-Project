@@ -1,0 +1,154 @@
+ideas = {
+	country = {
+			mad_simply_human_idea = {
+			picture = warmed_up_pic
+
+			allowed = {
+				tag = AVI
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.1
+
+
+			}
+	}
+			mad_goddess_of_victory_idea = {
+			picture = warmed_up_pic
+
+			allowed = {
+				tag = AVI
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.1
+
+
+			}
+	}
+			mad_deity_idea = {
+			picture = warmed_up_pic
+
+			allowed = {
+				tag = AVI
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.1
+
+
+			}
+	}	
+			mad_one_with_the_people_idea = {
+			picture = warmed_up_pic
+
+			allowed = {
+				tag = AVI
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.1
+
+
+			}
+	}
+			mad_the_chosen_commoner_idea = {
+			picture = warmed_up_pic
+
+			allowed = {
+				tag = AVI
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.1
+
+
+			}
+	}	
+
+
+
+
+
+
+
+
+
+
+}
+}

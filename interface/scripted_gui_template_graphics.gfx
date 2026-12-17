@@ -287,5 +287,37 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_botns_defense_bar"
 		textureFile = "/gfx/interface/scripted_gui_graphics/botns_defense_bar.dds"
-	}							
+	}	
+	spriteType = {
+		name = "GFX_mad_above_the_people"
+		textureFile = "/gfx/interface/scripted_gui_graphics/mad_divinity_above_the_people_box.dds"
+	}	
+	spriteType = {
+		name = "GFX_mad_deity"
+		textureFile = "/gfx/interface/scripted_gui_graphics/mad_divinity_deity_box.dds"
+	}		
+	spriteType = {
+		name = "GFX_mad_goddess_of_victory"
+		textureFile = "/gfx/interface/scripted_gui_graphics/mad_divinity_goddess_of_victory_box.dds"
+	}	
+	spriteType = {
+		name = "GFX_mad_one_with_the_people"
+		textureFile = "/gfx/interface/scripted_gui_graphics/mad_divinity_one_with_the_people_box.dds"
+	}	
+	spriteType = {
+		name = "GFX_mad_simply_human"
+		textureFile = "/gfx/interface/scripted_gui_graphics/mad_divinity_simply_human_box.dds"
+	}	
+	spriteType = {
+		name = "GFX_mad_the_chosen_commoner"
+		textureFile = "/gfx/interface/scripted_gui_graphics/mad_divinity_the_chosen_commoner_box.dds"
+	}	
+	spriteType = {
+		name = "GFX_mad_arrow"
+		textureFile = "/gfx/interface/scripted_gui_graphics/mad_divinity_arrow.dds"
+	}
+	spriteType = {
+		name = "GFX_mad_divinity_core_ui"
+		textureFile = "/gfx/interface/scripted_gui_graphics/mad_divinity_core_ui.dds"
+	}
 }

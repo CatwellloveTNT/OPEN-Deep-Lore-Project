@@ -97,6 +97,9 @@ on_actions = {
 			AVI = {
 				set_country_flag = avi_buddy_its_time_to_chill
 			}
+			MAD = {
+				set_country_flag = first_phase_mad
+			}
 			set_global_flag = nuclear_exchange_hasnt_happened
 		}
 		effect = { # ----------------------------- START GAME VARIABLE SETUP ------------------------------
@@ -209,7 +212,13 @@ on_actions = {
 			# FOR THE SHADOWLORD
 			set_variable = { global.number_of_arcadian_battalions_destroyed = 0 }
 			set_variable = { global.number_of_laventillian_battalions_destroyed = 0 }							
-			# ---------------- THE BATTLE OF THE NARVA GAP -------------------- #		
+			# ---------------- THE BATTLE OF THE NARVA GAP -------------------- #	
+			
+			# ---------------- DIVINITY -------------------- #
+			
+				set_variable = { global.mad_divinity = 0 }
+						
+			# ---------------- DIVINITY -------------------- #
 
 		}
 
