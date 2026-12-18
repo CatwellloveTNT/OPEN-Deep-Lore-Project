@@ -1,0 +1,18 @@
+	xpa_ai_decisions = {
+		priority = 102
+
+		icon = SOV_paranoia
+
+
+		allowed = {
+			original_tag = XPA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		visible_when_empty = yes
+	}
+
+

@@ -319,10 +319,15 @@
  col.1071.t: "Operation Blue Crested Eagle"
  col.1071.d: "todo: the cls goes in to secure the circuit once again"
  col.1071.a: "Let's push them back"
- col.1073.t: "Arcadia Request we Support Nova Yanov"
- col.1073.d: "todo: Arcadia sends the coalition states a request to intervene in Nova Yanov"
- col.1073.a: "Fight alongside Second World Avians?... Fine, if only for them"
- col.1073.b: "Arcadia should know by now our views on fighting alongside those Second Worlders"
+ col.1072.t: "Arcadia Request we Support Nova Yanov"
+ col.1072.d: "todo: Arcadia sends the coalition states a request to intervene in Nova Yanov"
+ col.1072.a: "Fight alongside Second World Avians?... Fine, if only for them"
+ col.1072.b: "Arcadia should know by now our views on fighting alongside those Second Worlders"
+ col.1073.t: "Tarmarizu Makes a Case for Madrigal"
+ col.1073.d: "todo: Tarmarizu makes a case for madrigal for the removal of sanctions "
+ col.1073.a: "No. End of Discussion."
+ col.1073.b: "We'll reduce it"
+ col.1073.c: "Well I guess that thing is technically human..."
  col.10000.t: "cls stop making divisons"
  col.10001.t: "cls start making divisons"
 
@@ -1702,13 +1707,25 @@ mad.3.t: "The Question of Divinity"
 mad.3.d: "todo: clouds must decide what type of leader she wants to be"
 mad.3.a: "I am no different from them, the common man"
 mad.3.b: "I am their goddess, I will guide them"
+mad.4.t: "The Sanctions on our People"
+mad.4.d: "todo: madrigal reaches out to tarmarizu to reach out to the coalition to get them to either remove or reduce the sanctions placed upon them"
+mad.4.a: "Let's hope for the best"
+mad.5.t: "Humanity Walks us out the Door"
+mad.5.d: "todo: the discussions go horribly and the coalition kicks madrigal's representative out of the room, claiming they are not truly human"
+mad.5.a: "What have we done to deserve this!?"
+mad.6.t: "The Coalition Reduces Sanctions"
+mad.6.d: "todo: the coalition states reduces the sanctions on us but still remains distrusting"
+mad.6.a: "Its the best we could've gotten"
+mad.7.t: "Sanctioned No More"
+mad.7.d: "todo: the coalition states removes all sanctions on madrigal"
+mad.7.a: "We are one step closer to true human unity!"
 
 
 
 # -------------------- XPERIA --------------------
-xpr.1.t: "Xperia - The Fallen Empire"
-xpr.1.d: "todo: explains xperia's history on the tarmarizu sub continent, explain the heights of the empire and its gradual fall, explain that the nation is re nationalizing and that it seeks to reclaim the empire"
-xpr.1.a: "We must reclaim our birthright"
+xpa.1.t: "Xperia - The Fallen Empire"
+xpa.1.d: "todo: explains xperia's history on the tarmarizu sub continent, explain the heights of the empire and its gradual fall, explain that the nation is re nationalizing and that it seeks to reclaim the empire"
+xpa.1.a: "We must reclaim our birthright"
 
 # -------------------- MAYARO --------------------
 may.2.t: "L-lets g-give a-another offer..."
@@ -1863,6 +1880,7 @@ hal.3.t: "Mayaro Betrays the Alliance!"
  avi.21_tt:0 "В путь! В путь! В путь!"
  mad_the_ruler_of_the_people_path_tt:0 "The §YDivinity§W mechanic will activate, Clouds starts at §YThe Chosen Commoner§W, but her idea of herself may change overtime..."
  mad_goddess_of_victory_path_tt:0 "The §YDivinity§W mechanic will activate, Clouds starts at §YDeity§W, but her idea of herself may change overtime..."
+ mad.5_tt:0 "§ROur Sanctions shall remain...§W"
 
 
  

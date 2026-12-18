@@ -102,6 +102,80 @@ country_event = { #clouds must decide what type of leader she wants to be
 	}	
 	
 }
+country_event = { #madrigal reaches out to tarmarizu as a middle man to reach out to the other nations of the first world for sactions
+	id = mad.4
+	title = mad.4.t
+	desc = mad.4.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # Let's hope for the best
+		name = mad.4.a
+		ai_chance = {factor = 100}
+
+		CLS = {
+			country_event = {
+				id = col.1073
+				days = 1
+			}
+		}
+
+	}
+}
+country_event = { #The Coalition does not remove sacntions
+	id = mad.5
+	title = mad.5.t
+	desc = mad.5.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # What did we do to deserve this?!
+		name = mad.5.a
+		ai_chance = {factor = 100}
+
+		custom_effect_tooltip = mad.5_tt
+
+	}
+}
+country_event = { #The Coalition reduces sanctions
+	id = mad.6
+	title = mad.6.t
+	desc = mad.6.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # Its better than nothing
+		name = mad.6.a
+		ai_chance = {factor = 100}
+
+		MAD = {
+			swap_ideas = {
+				remove_idea = coalition_sanctions_idea
+				add_idea = coalition_sanctions_idea_2
+			}
+		}
+
+	}
+}
+country_event = { #The Coalition removes sanctions
+	id = mad.7
+	title = mad.7.t
+	desc = mad.7.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # We are one step closer to true unity!
+		name = mad.7.a
+		ai_chance = {factor = 100}
+
+		remove_ideas = coalition_sanctions_idea
+
+	}
+}
 
 
 

@@ -4,7 +4,7 @@ ideas = {
 			picture = warmed_up_pic
 
 			allowed = {
-				tag = AVI
+				tag = MAD
 			}
 
 			available = {
@@ -32,7 +32,7 @@ ideas = {
 			picture = warmed_up_pic
 
 			allowed = {
-				tag = AVI
+				tag = MAD
 			}
 
 			available = {
@@ -60,7 +60,7 @@ ideas = {
 			picture = warmed_up_pic
 
 			allowed = {
-				tag = AVI
+				tag = MAD
 			}
 
 			available = {
@@ -88,7 +88,7 @@ ideas = {
 			picture = warmed_up_pic
 
 			allowed = {
-				tag = AVI
+				tag = MAD
 			}
 
 			available = {
@@ -116,7 +116,7 @@ ideas = {
 			picture = warmed_up_pic
 
 			allowed = {
-				tag = AVI
+				tag = MAD
 			}
 
 			available = {
@@ -141,9 +141,72 @@ ideas = {
 			}
 	}	
 
+			coalition_sanctions_idea = {
+			picture = warmed_up_pic
+
+			allowed = {
+				tag = MAD
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = -0.15
+				industrial_capacity_factory = -0.1
+				industrial_capacity_dockyard = -0.1
+				consumer_goods_factor = 0.15
+				production_speed_buildings_factor = -0.15
 
 
 
+			}
+	}
+
+			coalition_sanctions_idea_2 = {
+			picture = warmed_up_pic
+
+			allowed = {
+				tag = MAD
+			}
+
+			available = {
+				always = yes
+			}
+
+			cancel = {
+				always = no
+			}
+
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = -0.05
+				industrial_capacity_dockyard = -0.05
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = -0.05
+
+
+
+			}
+	}
 
 
 

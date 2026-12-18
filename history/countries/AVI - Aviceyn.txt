@@ -8,7 +8,7 @@ set_technology = {
 }
 
 set_politics = {
-	ruling_party = neutrality
+	ruling_party = aviceyn_diarchy
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
@@ -18,7 +18,8 @@ set_popularities = {
 	democratic = 0
 	fascism = 0
 	communism = 0
-	neutrality = 100
+	neutrality = 0
+	aviceyn_diarchy = 100
 }
 
 	set_technology = {

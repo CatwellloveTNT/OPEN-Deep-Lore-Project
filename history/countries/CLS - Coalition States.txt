@@ -1,12 +1,6 @@
 capital = 1008
 OOB = "CLS_2032"
 set_naval_oob = "CLS_2032_naval"
-set_technology = {
-	infantry_weapons = 1
-	tech_trucks = 1
-	tech_support = 1
-	tech_recon = 1
-}
 
 set_politics = {
 	ruling_party = democratic
@@ -16,10 +10,11 @@ set_politics = {
 }
 
 set_popularities = {
-	democratic = 100
+	democratic = 85
 	fascism = 0
 	communism = 0
 	neutrality = 0
+	protean_democracy = 15
 }
 
 	set_technology = {

@@ -1,0 +1,33 @@
+﻿#####################
+# XPERIA EVENTS
+###########################
+
+add_namespace = xpa
+
+
+# opening event
+country_event = {
+	id = xpa.1
+	title = xpa.1.t
+	desc = xpa.1.d
+	picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # terror attack gets authorized
+		name = xpa.1.a
+		ai_chance = {factor = 100}
+		add_political_power = 100
+		news_event = {
+			id = news.45
+			days = 1
+		}
+		add_named_threat = {
+			threat = 5
+			name = "Xperia Proclaims Empire"
+		}
+	}
+}
+
+
+

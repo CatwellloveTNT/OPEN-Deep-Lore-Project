@@ -2294,7 +2294,55 @@ country_event = { #Arcadia sends the coalition states a request to intervene in 
 
 	}	
 }
+country_event = { #madrigal reaches out to cls
+	id = col.1073
+	title = col.1073.t
+	desc = col.1073.d
+	picture = GFX_placeholder_art
 
+	is_triggered_only = yes
+
+
+	option = { # No. End of discussion
+		name = col.1073.a
+		ai_chance = {base = 50}
+
+		MAD = {
+			country_event = {
+				id = mad.5
+				days = 1
+			}
+
+		}
+
+
+
+	}
+	option = { # Reduce Sanctions
+		name = col.1073.b
+		ai_chance = {base = 20}
+
+		MAD = {
+			country_event = {
+				id = mad.6
+				days = 1
+			}
+		}
+
+	}
+	option = { # They are still humans, i guess...
+		name = col.1073.c
+		ai_chance = {base = 30}
+
+		MAD = {
+			country_event = {
+				id = mad.7
+				days = 1
+			}
+		}		
+
+	}			
+}
 
 
 country_event = { #testing event that makes the coalition not make divions

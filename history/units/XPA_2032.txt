@@ -1,0 +1,216 @@
+﻿
+division_template = {
+	name = "Infantry Division"
+	division_names_group = FLA_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }	
+		artillery_brigade = { x = 2 y = 0 }		
+		artillery_brigade = { x = 2 y = 1 }					
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+        artillery = { x = 0 y = 1 }
+	}
+
+
+}
+
+division_template = {
+	name = "Armoured Division"
+	division_names_group = FLA_ARM_01
+
+	regiments = {
+		open_ifv_unit = { x = 0 y = 0 }
+		open_ifv_unit = { x = 0 y = 1 }
+		modern_armor = { x = 1 y = 0 }
+		modern_armor = { x = 1 y = 1 }
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+	}
+
+}
+
+
+division_template = {
+	name = "IFV Division"
+	division_names_group = FLA_MEC_01
+
+	regiments = {
+		open_ifv_unit = { x = 0 y = 0 }
+		open_ifv_unit = { x = 0 y = 1 }
+		open_ifv_unit = { x = 0 y = 2 }
+		open_ifv_unit = { x = 0 y = 3 }
+		mot_artillery_brigade = { x = 1 y = 0 }
+		mot_artillery_brigade = { x = 1 y = 1 }		
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+	}
+
+
+}
+
+division_template = {
+	name = "APC Division"
+	division_names_group = FLA_MEC_01
+
+	regiments = {
+		open_apc_unit = { x = 0 y = 0 }
+		open_apc_unit = { x = 0 y = 1 }
+		open_apc_unit = { x = 0 y = 2 }
+		open_apc_unit = { x = 0 y = 3 }
+		mot_artillery_brigade = { x = 1 y = 0 }
+		mot_artillery_brigade = { x = 1 y = 1 }		
+	}
+}
+
+division_template = {
+	name = "Air Assault Division"
+	division_names_group = PRO_AIR_01
+
+	regiments = {
+		attack_helicopters = { x = 0 y = 0 }
+		attack_helicopters = { x = 0 y = 1 }
+		attack_helicopters = { x = 0 y = 2 }
+		transport_helicopter_infantry = { x = 1 y = 0 }
+		transport_helicopter_infantry = { x = 1 y = 1 }		
+	}
+
+	support = {
+        engineer = { x = 0 y = 0 }
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+	
+}
+
+units = {
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 19943 # POLAND HEIGHTS
+		division_template = "IFV Division"
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.66
+
+	}
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 19931 # Havana
+		division_template = "IFV Division"
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.55
+
+	}
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 14353 # Havana
+		division_template = "IFV Division"
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.55
+
+	}
+	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 14486 # Havana
+		division_template = "IFV Division"
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.55
+
+	}	
+	
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 14094 # Havana
+		division_template = "Infantry Division"
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.5
+
+	}	
+
+	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 14496 # Havana
+		division_template = "Infantry Division"
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.5
+
+	}	
+	
+	
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 14085 # Havana
+		division_template = "Air Assault Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1
+
+	}	
+
+	division= {	# "1a Brigada de Ejercito"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 13686 # Havana
+		division_template = "Air Assault Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1
+
+	}		
+	
+		
+
+	##### No Notable Naval Forces #####
+}
+
+##### No Notable Air Forces #####
+
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "XPA"
+		}
+		requested_factories = 1
+		progress = 0.54
+		efficiency = 100
+	}
+}

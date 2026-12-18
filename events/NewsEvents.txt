@@ -716,4 +716,20 @@ news_event = { #SSK wins the sscw
 
 }
 
+news_event = { #Xperia Proclaims Empire
+	id = news.45
+	title = news.45.t
+	desc = news.45.d
+	picture = GFX_news_haki_terror_attack_event_image
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = news.45.a
+	}
+
+}
+
 

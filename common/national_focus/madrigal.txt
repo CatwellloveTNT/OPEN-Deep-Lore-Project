@@ -12,7 +12,7 @@ focus_tree = {
 	
 	default = no
 
-	continuous_focus_position = { x = 50 y = 1500 }
+	continuous_focus_position = { x = 50 y = 3500 }
 
 # -------------------------------- NARRATIVE TREE PHASE 1 ------------------------------------------
 
@@ -162,6 +162,2838 @@ focus_tree = {
 			MAD = {
 				has_country_flag = mad_ruler_of_the_people_path
 			}
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+
+	focus = { #
+		id = MAD_strengthen_the_treasury
+		icon = GFX_goal_generic_consumer_goods
+		x = 12
+		y = 1
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_the_ruler_of_the_people
+		prerequisite = {
+			focus = MAD_the_ruler_of_the_people
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+			MAD = {
+				OR = {
+				has_country_flag = mad_ruler_of_the_people_path
+				has_country_flag = mad_goddess_of_victory_path
+				}
+
+			}
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_repair_the_highways
+		icon = GFX_goal_generic_consumer_goods
+		x = 2
+		y = 1
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_strengthen_the_treasury
+		prerequisite = {
+			focus = MAD_strengthen_the_treasury
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_revive_our_coastal_market
+		icon = GFX_goal_generic_consumer_goods
+		x = -2
+		y = 1
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_strengthen_the_treasury
+		prerequisite = {
+			focus = MAD_strengthen_the_treasury
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_construct_the_melitople_school_of_thought
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 1
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_strengthen_the_treasury
+		prerequisite = {
+			focus = MAD_strengthen_the_treasury
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_assess_our_economy
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 2
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_construct_the_melitople_school_of_thought
+		prerequisite = {
+			focus = MAD_repair_the_highways
+		}
+		prerequisite = {
+			focus = MAD_construct_the_melitople_school_of_thought
+		}	
+		prerequisite = {
+			focus = MAD_revive_our_coastal_market
+		}				
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_expand_our_industrial_sector
+		icon = GFX_goal_generic_consumer_goods
+		x = 2
+		y = 1
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_assess_our_economy
+		prerequisite = {
+			focus = MAD_assess_our_economy
+		}		
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_power_the_nation
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 1
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_assess_our_economy
+		prerequisite = {
+			focus = MAD_assess_our_economy
+		}		
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_take_to_the_seas
+		icon = GFX_goal_generic_consumer_goods
+		x = -2
+		y = 1
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_assess_our_economy
+		prerequisite = {
+			focus = MAD_assess_our_economy
+		}		
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_serve_your_goddess
+		icon = GFX_goal_generic_consumer_goods
+		x = 1
+		y = 1
+		mutually_exclusive = { focus = MAD_economic_policy_reform }
+		relative_position_id = MAD_power_the_nation
+		prerequisite = {
+			focus = MAD_power_the_nation
+		}		
+		cost = 5
+		available = {
+
+			has_idea = mad_goddess_of_victory_idea
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_economic_policy_reform
+		icon = GFX_goal_generic_consumer_goods
+		x = -1
+		y = 1
+		mutually_exclusive = { focus = MAD_serve_your_goddess }
+		relative_position_id = MAD_power_the_nation
+		prerequisite = {
+			focus = MAD_power_the_nation
+		}		
+		cost = 5
+		available = {
+
+			has_idea = mad_one_with_the_people_idea
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_provincial_administration_reform
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 2
+	#	mutually_exclusive = { focus = MAD_serve_your_goddess }
+		relative_position_id = MAD_power_the_nation
+		prerequisite = {
+			focus = MAD_serve_your_goddess focus = MAD_economic_policy_reform
+		}		
+		cost = 5
+		available = {
+
+			has_idea = mad_one_with_the_people_idea
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_prepare_the_nation
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 2
+	#	mutually_exclusive = { focus = MAD_serve_your_goddess }
+		relative_position_id = MAD_provincial_administration_reform
+		prerequisite = {
+			focus = MAD_provincial_administration_reform
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_invest_in_our_military_defense_industry
+		icon = GFX_goal_generic_consumer_goods
+		x = 5
+		y = 1
+	#	mutually_exclusive = { focus = MAD_serve_your_goddess }
+		relative_position_id = MAD_prepare_the_nation
+		prerequisite = {
+			focus = MAD_prepare_the_nation
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_implement_robotic_combat_cats
+		icon = GFX_goal_generic_consumer_goods
+		x = 2
+		y = 1
+		mutually_exclusive = { focus = MAD_introduce_robotic_supply_dogs }
+		relative_position_id = MAD_invest_in_our_military_defense_industry
+		prerequisite = {
+			focus = MAD_invest_in_our_military_defense_industry
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_introduce_robotic_supply_dogs
+		icon = GFX_goal_generic_consumer_goods
+		x = -2
+		y = 1
+		mutually_exclusive = { focus = MAD_implement_robotic_combat_cats }
+		relative_position_id = MAD_invest_in_our_military_defense_industry
+		prerequisite = {
+			focus = MAD_invest_in_our_military_defense_industry
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_automate_the_factories
+		icon = GFX_goal_generic_consumer_goods
+		x = 3
+		y = 1
+	#	mutually_exclusive = { focus = MAD_implement_robotic_combat_cats }
+		relative_position_id = MAD_introduce_robotic_supply_dogs
+		prerequisite = {
+			focus = MAD_introduce_robotic_supply_dogs focus = MAD_implement_robotic_combat_cats
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_streamline_production_lines
+		icon = GFX_goal_generic_consumer_goods
+		x = 1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_implement_robotic_combat_cats }
+		relative_position_id = MAD_introduce_robotic_supply_dogs
+		prerequisite = {
+			focus = MAD_introduce_robotic_supply_dogs focus = MAD_implement_robotic_combat_cats
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_expand_the_surplus
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 3
+	#	mutually_exclusive = { focus = MAD_implement_robotic_combat_cats }
+		relative_position_id = MAD_invest_in_our_military_defense_industry
+		prerequisite = {
+			focus = MAD_streamline_production_lines
+		}
+		prerequisite = {
+			focus = MAD_automate_the_factories
+		}					
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_the_future_looks_bright
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 6
+	#	mutually_exclusive = { focus = MAD_implement_robotic_combat_cats }
+		relative_position_id = MAD_prepare_the_nation
+		prerequisite = {
+			focus = MAD_expand_the_surplus
+		}
+		prerequisite = {
+			focus = MAD_further_economic_reforms
+		}					
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_bolster_the_civilian_sector
+		icon = GFX_goal_generic_consumer_goods
+		x = -5
+		y = 1
+	#	mutually_exclusive = { focus = MAD_serve_your_goddess }
+		relative_position_id = MAD_prepare_the_nation
+		prerequisite = {
+			focus = MAD_prepare_the_nation
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_additional_roads
+		icon = GFX_goal_generic_consumer_goods
+		x = 2
+		y = 1
+	#	mutually_exclusive = { focus = MAD_serve_your_goddess }
+		relative_position_id = MAD_bolster_the_civilian_sector
+		prerequisite = {
+			focus = MAD_bolster_the_civilian_sector
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_supply_highways
+		icon = GFX_goal_generic_consumer_goods
+		x = 1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_serve_your_goddess }
+		relative_position_id = MAD_additional_roads
+		prerequisite = {
+			focus = MAD_additional_roads
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_expand_the_depots
+		icon = GFX_goal_generic_consumer_goods
+		x = -1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_serve_your_goddess }
+		relative_position_id = MAD_additional_roads
+		prerequisite = {
+			focus = MAD_additional_roads
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_efficiency_efficiency_efficiency
+		icon = GFX_goal_generic_consumer_goods
+		x = -2
+		y = 1
+	#	mutually_exclusive = { focus = MAD_serve_your_goddess }
+		relative_position_id = MAD_bolster_the_civilian_sector
+		prerequisite = {
+			focus = MAD_bolster_the_civilian_sector
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_expand_factory_quotas
+		icon = GFX_goal_generic_consumer_goods
+		x = 1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_serve_your_goddess }
+		relative_position_id = MAD_efficiency_efficiency_efficiency
+		prerequisite = {
+			focus = MAD_efficiency_efficiency_efficiency
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_import_modern_factory_equipment
+		icon = GFX_goal_generic_consumer_goods
+		x = -1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_serve_your_goddess }
+		relative_position_id = MAD_efficiency_efficiency_efficiency
+		prerequisite = {
+			focus = MAD_efficiency_efficiency_efficiency
+		}		
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_further_economic_reforms
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 3
+	#	mutually_exclusive = { focus = MAD_serve_your_goddess }
+		relative_position_id = MAD_bolster_the_civilian_sector
+		prerequisite = {
+			focus = MAD_import_modern_factory_equipment
+		}	
+		prerequisite = {
+			focus = MAD_expand_factory_quotas
+		}	
+		prerequisite = {
+			focus = MAD_expand_the_depots
+		}	
+		prerequisite = {
+			focus = MAD_supply_highways
+		}								
+		cost = 5
+		available = {
+
+
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_assess_the_armed_forces
+		icon = GFX_goal_generic_consumer_goods
+		x = -16
+		y = 1
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_the_ruler_of_the_people
+		prerequisite = {
+			focus = MAD_the_ruler_of_the_people
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+			MAD = {
+				OR = {
+				has_country_flag = mad_ruler_of_the_people_path
+				has_country_flag = mad_goddess_of_victory_path
+				}
+
+			}
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_an_army_of_the_people
+		icon = GFX_goal_generic_consumer_goods
+		x = 5
+		y = 1
+		mutually_exclusive = { focus = MAD_fight_for_your_goddess }
+		relative_position_id = MAD_assess_the_armed_forces
+		prerequisite = {
+			focus = MAD_assess_the_armed_forces
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_fight_for_your_goddess
+		icon = GFX_goal_generic_consumer_goods
+		x = -5
+		y = 1
+		mutually_exclusive = { focus = MAD_an_army_of_the_people }
+		relative_position_id = MAD_assess_the_armed_forces
+		prerequisite = {
+			focus = MAD_assess_the_armed_forces
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+
+	focus = { #
+		id = MAD_promote_the_faithful
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 1
+		#mutually_exclusive = { focus =  }
+		relative_position_id = MAD_fight_for_your_goddess
+		prerequisite = {
+			focus = MAD_assess_the_armed_forces
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_indoctrination_programs
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 1
+		#mutually_exclusive = { focus =  }
+		relative_position_id = MAD_promote_the_faithful
+		prerequisite = {
+			focus = MAD_assess_the_armed_forces
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_eliminate_the_faithless
+		icon = GFX_goal_generic_consumer_goods
+		x = 2
+		y = 1
+		#mutually_exclusive = { focus =  }
+		relative_position_id = MAD_promote_the_faithful
+		prerequisite = {
+			focus = MAD_promote_the_faithful
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+	
+	focus = { #
+		id = MAD_prevent_rebellion
+		icon = GFX_goal_generic_consumer_goods
+		x = -2
+		y = 1
+		#mutually_exclusive = { focus =  }
+		relative_position_id = MAD_promote_the_faithful
+		prerequisite = {
+			focus = MAD_promote_the_faithful
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_the_ears_inspire
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 3
+		#mutually_exclusive = { focus =  }
+		relative_position_id = MAD_promote_the_faithful
+		prerequisite = {
+			focus = MAD_prevent_rebellion
+		}
+		prerequisite = {
+			focus = MAD_indoctrination_programs
+		}
+		prerequisite = {
+			focus = MAD_eliminate_the_faithless
+		}				
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+	
+	focus = { #
+		id = MAD_rebuild_our_supply_network
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 2
+	#	mutually_exclusive = { focus = MAD_an_army_of_the_people }
+		relative_position_id = MAD_assess_the_armed_forces
+		prerequisite = {
+			focus = MAD_an_army_of_the_people
+			focus = MAD_fight_for_your_goddess
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_promote_the_competent
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 1
+	#	mutually_exclusive = { focus = MAD_an_army_of_the_people }
+		relative_position_id = MAD_an_army_of_the_people
+		prerequisite = {
+			focus = MAD_an_army_of_the_people
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_restaff_the_old_royal_barracks
+		icon = GFX_goal_generic_consumer_goods
+		x = 2
+		y = 1
+	#	mutually_exclusive = { focus = MAD_an_army_of_the_people }
+		relative_position_id = MAD_promote_the_competent
+		prerequisite = {
+			focus = MAD_promote_the_competent
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_reorganize_the_general_staff
+		icon = GFX_goal_generic_consumer_goods
+		x = 1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_an_army_of_the_people }
+		relative_position_id = MAD_restaff_the_old_royal_barracks
+		prerequisite = {
+			focus = MAD_restaff_the_old_royal_barracks
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_seize_the_royal_armoury
+		icon = GFX_goal_generic_consumer_goods
+		x = -1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_an_army_of_the_people }
+		relative_position_id = MAD_restaff_the_old_royal_barracks
+		prerequisite = {
+			focus = MAD_restaff_the_old_royal_barracks
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #mha stands for madrigal home army
+		id = MAD_establish_the_mha
+		icon = GFX_goal_generic_consumer_goods
+		x = -2
+		y = 1
+	#	mutually_exclusive = { focus = MAD_an_army_of_the_people }
+		relative_position_id = MAD_promote_the_competent
+		prerequisite = {
+			focus = MAD_promote_the_competent
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_reintroduce_conscription
+		icon = GFX_goal_generic_consumer_goods
+		x = -1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_an_army_of_the_people }
+		relative_position_id = MAD_establish_the_mha
+		prerequisite = {
+			focus = MAD_establish_the_mha
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_prepare_for_chaos
+		icon = GFX_goal_generic_consumer_goods
+		x = 1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_an_army_of_the_people }
+		relative_position_id = MAD_establish_the_mha
+		prerequisite = {
+			focus = MAD_establish_the_mha
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_prepared_and_ready
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 3
+	#	mutually_exclusive = { focus = MAD_an_army_of_the_people }
+		relative_position_id = MAD_promote_the_competent
+		prerequisite = {
+			focus = MAD_reintroduce_conscription
+		}
+		prerequisite = {
+			focus = MAD_prepare_for_chaos
+		}
+		prerequisite = {
+			focus = MAD_seize_the_royal_armoury
+		}
+		prerequisite = {
+			focus = MAD_reorganize_the_general_staff
+		}						
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_the_defense_of_the_nation
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 5
+	#	mutually_exclusive = { focus = MAD_an_army_of_the_people }
+		relative_position_id = MAD_rebuild_our_supply_network
+		prerequisite = {
+			focus = MAD_the_ears_inspire
+		}
+		prerequisite = {
+			focus = MAD_prepared_and_ready
+		}		
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_enact_defensive_measures
+		icon = GFX_goal_generic_consumer_goods
+		x = 7
+		y = 1
+		mutually_exclusive = { focus = MAD_fight_against_the_odds }
+		relative_position_id = MAD_the_defense_of_the_nation
+		prerequisite = {
+			focus = MAD_the_defense_of_the_nation
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+
+	focus = { #
+		id = MAD_expand_the_trenchlines
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 1
+	#	mutually_exclusive = { focus = MAD_fight_against_the_odds }
+		relative_position_id = MAD_enact_defensive_measures
+		prerequisite = {
+			focus = MAD_enact_defensive_measures
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+
+	focus = { #
+		id = MAD_new_defensive_drills
+		icon = GFX_goal_generic_consumer_goods
+		x = 2
+		y = 1
+	#	mutually_exclusive = { focus = MAD_fight_against_the_odds }
+		relative_position_id = MAD_expand_the_trenchlines
+		prerequisite = {
+			focus = MAD_expand_the_trenchlines
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_reform_the_military_academy
+		icon = GFX_goal_generic_consumer_goods
+		x = -2
+		y = 1
+	#	mutually_exclusive = { focus = MAD_fight_against_the_odds }
+		relative_position_id = MAD_expand_the_trenchlines
+		prerequisite = {
+			focus = MAD_expand_the_trenchlines
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_preventative_measures
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 1
+	#	mutually_exclusive = { focus = MAD_fight_against_the_odds }
+		relative_position_id = MAD_expand_the_trenchlines
+		prerequisite = {
+			focus = MAD_expand_the_trenchlines
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_promote_individual_bravery
+		icon = GFX_goal_generic_consumer_goods
+		x = -1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_fight_against_the_odds }
+		relative_position_id = MAD_preventative_measures
+		prerequisite = {
+			focus = MAD_preventative_measures
+		}
+		prerequisite = {
+			focus = MAD_reform_the_military_academy
+		}				
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_import_artifical_shields
+		icon = GFX_goal_generic_consumer_goods
+		x = 1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_fight_against_the_odds }
+		relative_position_id = MAD_preventative_measures
+		prerequisite = {
+			focus = MAD_preventative_measures
+		}
+		prerequisite = {
+			focus = MAD_new_defensive_drills
+		}				
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_fighting_the_colossus
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 3
+	#	mutually_exclusive = { focus = MAD_fight_against_the_odds }
+		relative_position_id = MAD_preventative_measures
+		prerequisite = {
+			focus = MAD_promote_individual_bravery
+		}
+		prerequisite = {
+			focus = MAD_import_artifical_shields
+		}				
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+	
+	focus = { #
+		id = MAD_remember_our_past_victories
+		icon = GFX_goal_generic_consumer_goods
+		x = -4
+		y = 1
+		mutually_exclusive = { focus = MAD_forget_our_past }
+		relative_position_id = MAD_enact_defensive_measures
+		prerequisite = { 
+			focus = MAD_fight_against_the_odds focus = MAD_enact_defensive_measures
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_the_honored_knights_of_tarmarizu
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 2
+	#	mutually_exclusive = { focus = MAD_forget_our_past }
+		relative_position_id = MAD_remember_our_past_victories
+		prerequisite = { 
+			focus = MAD_remember_our_past_victories
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #coco needs to come up with a name of this place
+		id = MAD_the_battle_of_place
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 2
+	#	mutually_exclusive = { focus = MAD_forget_our_past }
+		relative_position_id = MAD_the_honored_knights_of_tarmarizu
+		prerequisite = { 
+			focus = MAD_the_honored_knights_of_tarmarizu
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+	
+	focus = { #
+		id = MAD_fight_against_the_odds
+		icon = GFX_goal_generic_consumer_goods
+		x = -7
+		y = 1
+		mutually_exclusive = { focus = MAD_enact_defensive_measures }
+		relative_position_id = MAD_the_defense_of_the_nation
+		prerequisite = {
+			focus = MAD_the_defense_of_the_nation
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_forget_our_past
+		icon = GFX_goal_generic_consumer_goods
+		x = 4
+		y = 1
+		mutually_exclusive = { focus = MAD_remember_our_past_victories }
+		relative_position_id = MAD_fight_against_the_odds
+		prerequisite = {
+			focus = MAD_fight_against_the_odds focus = MAD_enact_defensive_measures
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_study_humanitys_victories
+		icon = GFX_goal_generic_consumer_goods
+		x = 1
+		y = 1
+		mutually_exclusive = { focus = MAD_learn_from_ponykinds_triumps }
+		relative_position_id = MAD_forget_our_past
+		prerequisite = {
+			focus = MAD_forget_our_past
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+
+	focus = { #
+		id = MAD_forge_a_new_future
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 4
+	#	mutually_exclusive = { focus = MAD_learn_from_ponykinds_triumps }
+		relative_position_id = MAD_forget_our_past
+		prerequisite = {
+			focus = MAD_study_humanitys_victories focus = MAD_learn_from_ponykinds_triumps
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_learn_from_ponykinds_triumps
+		icon = GFX_goal_generic_consumer_goods
+		x = -1
+		y = 1
+		mutually_exclusive = { focus = MAD_study_humanitys_victories }
+		relative_position_id = MAD_forget_our_past
+		prerequisite = {
+			focus = MAD_forget_our_past
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+	
+	focus = { #
+		id = MAD_construct_the_clouds_tank_factory
+		icon = GFX_goal_generic_consumer_goods
+		x = -2
+		y = 1
+	#	mutually_exclusive = { focus = MAD_enact_defensive_measures }
+		relative_position_id = MAD_fight_against_the_odds
+		prerequisite = {
+			focus = MAD_fight_against_the_odds
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+
+	focus = { #
+		id = MAD_new_tank_doctrine
+		icon = GFX_goal_generic_consumer_goods
+		x = 2
+		y = 1
+	#	mutually_exclusive = { focus = MAD_enact_defensive_measures }
+		relative_position_id = MAD_construct_the_clouds_tank_factory
+		prerequisite = {
+			focus = MAD_construct_the_clouds_tank_factory
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #fits stands for future infantry tank
+		id = MAD_the_fit_program
+		icon = GFX_goal_generic_consumer_goods
+		x = -2
+		y = 1
+	#	mutually_exclusive = { focus = MAD_enact_defensive_measures }
+		relative_position_id = MAD_construct_the_clouds_tank_factory
+		prerequisite = {
+			focus = MAD_construct_the_clouds_tank_factory
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_breakthrough_tactics
+		icon = GFX_goal_generic_consumer_goods
+		x = -1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_enact_defensive_measures }
+		relative_position_id = MAD_new_tank_doctrine
+		prerequisite = {
+			focus = MAD_new_tank_doctrine
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_uparmoured_vehicles
+		icon = GFX_goal_generic_consumer_goods
+		x = 1
+		y = 1
+	#	mutually_exclusive = { focus = MAD_enact_defensive_measures }
+		relative_position_id = MAD_the_fit_program
+		prerequisite = {
+			focus = MAD_the_fit_program
+		}	
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}
+	
+	focus = { #
+		id = MAD_an_underdog_no_longer
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 4
+	#	mutually_exclusive = { focus = MAD_enact_defensive_measures }
+		relative_position_id = MAD_construct_the_clouds_tank_factory
+		prerequisite = {
+			focus = MAD_uparmoured_vehicles
+		}	
+		prerequisite = {
+			focus = MAD_breakthrough_tactics
+		}		
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+	
+	focus = { #
+		id = MAD_our_one_friend
+		icon = GFX_goal_generic_consumer_goods
+		x = 3
+		y = 2
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_the_ruler_of_the_people
+		prerequisite = {
+			focus = MAD_the_ruler_of_the_people
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+			custom_effect_tooltip = MAD_our_one_friend_tt
+			custom_effect_tooltip = extra_space
+
+			country_event = {
+				id = mad.4
+			}
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_the_domestic_situation
+		icon = GFX_goal_generic_consumer_goods
+		x = -3
+		y = 2
+		#mutually_exclusive = { focus = ARC_bust_the_myth }
+		relative_position_id = MAD_the_ruler_of_the_people
+		prerequisite = {
+			focus = MAD_the_ruler_of_the_people
+		}
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+
+
+			
+		}
+
+		ai_will_do = {
+		factor = 100
+		}
+	}	
+
+	focus = { #
+		id = MAD_never_conquered_again
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 8
+	#	mutually_exclusive = { focus = MAD_enact_defensive_measures }
+		relative_position_id = MAD_the_defense_of_the_nation
+		prerequisite = {
+			focus = MAD_an_underdog_no_longer focus = MAD_fighting_the_colossus
+		}	
+		prerequisite = {
+			focus = MAD_forge_a_new_future focus = MAD_the_battle_of_place
+		}			
+		cost = 5
+		available = {
+
+		}
+		
+		bypass = {
+
+		
+		}
+
+		allow_branch = {
+
 		}
 
 		cancel_if_invalid = yes

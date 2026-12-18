@@ -3928,6 +3928,98 @@ puppetmaster = {
 
 }
 
+	msb_mad_change_divinity_ideas_10 = { 
+		priority = 310
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		allowed = {
+			original_tag = MSB
+		}
+
+		available = {
+
+
+			AND = {
+				has_country_flag = msb_mad_divinity_anticrash				
+        check_variable = {
+         var = global.mad_divinity
+         value = 10
+         compare = greater_than_or_equals
+      }
+
+	  	NOT = {
+			MAD = {
+				OR = {
+				has_idea = mad_one_with_the_people_idea
+
+				}
+
+			}
+		}
+			}
+
+
+							
+
+
+		}
+
+		visible = {
+			always = yes
+		}
+
+		cost = 0
+
+		fire_only_once = no
+
+		days_re_enable = 1
+
+		days_remove = 1
+
+		modifier = {
+		}
+
+
+		complete_effect = {
+			
+
+			if = {
+				limit = { 
+					MAD = {
+					OR = {			
+						has_idea = mad_deity_idea
+						has_idea = mad_one_with_the_people_idea		
+						has_idea = mad_simply_human_idea
+						has_idea = mad_the_chosen_commoner_idea
+						has_idea = mad_goddess_of_victory_idea																	
+					}
+				}
+				 }
+
+				MAD = {
+				remove_ideas = mad_the_chosen_commoner_idea
+				remove_ideas = mad_goddess_of_victory_idea
+				remove_ideas = mad_simply_human_idea
+				remove_ideas = mad_deity_idea
+
+				add_ideas = mad_one_with_the_people_idea				
+				}
+
+			}
+
+
+		}
+
+
+		ai_will_do = {
+			factor = 5000
+		}		
+
+	
+
+}
+
 
 }
 
