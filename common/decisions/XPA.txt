@@ -10,6 +10,9 @@ xpa_ai_decisions = {
 
 		available = {
 
+			has_global_flag = global_the_second_roadtrip_war_is_ongoing
+
+
 		}
 
 		visible = {
@@ -20,24 +23,335 @@ xpa_ai_decisions = {
 
 		days_re_enable = 20
 
-		days_remove = 2
+		days_remove = 30
 
 		fire_only_once = yes
 
 		modifier = {
 		}
 
-		complete_effect = {
-
+		remove_effect = {
+			
 			news_event = {
 				id = news.45
+				days = 1
 			}
 
+			set_country_flag = xpa_has_activated
+
+
 		}
+
 
 		ai_will_do = {
 			factor = 500
 		}		
 	}
+
+	xpa_attack_ron_and_atx = { 
+		priority = 310
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		allowed = {
+			original_tag = XPA
+		}
+
+		available = {
+
+			has_country_flag = xpa_has_activated
+
+		}
+
+		visible = {
+			always = yes
+		}
+
+		cost = 0
+
+		fire_only_once = yes
+
+		days_re_enable = 1
+
+		days_remove = 120
+
+		modifier = {
+		}
+
+
+		complete_effect = {
+			
+			TAM = {
+				country_event = {
+					id = tam.2
+				}
+			}
+
+		}
+
+		remove_effect = {
+			
+			XPA = {
+				declare_war_on = {
+					target = RON
+					type = annex_everything
+				}
+			}
+			XPA = {
+				declare_war_on = {
+					target = ATX
+					type = annex_everything
+				}
+			}	
+			
+			
+
+		}
+
+		war_with_on_remove = RON
+		war_with_on_remove = ATX
+
+		ai_will_do = {
+			factor = 5000
+		}		
+
+	
+
+}
+
+	xpa_attack_hit = { 
+		priority = 310
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		allowed = {
+			original_tag = XPA
+		}
+
+		available = {
+
+			AND = {
+			RON = {
+				exists = no
+			}
+			ATX = {
+				exists = no
+			}	
+		has_army_manpower = { size > 150000 }					
+			}
+
+
+		}
+
+		visible = {
+			always = yes
+		}
+
+		cost = 0
+
+		fire_only_once = yes
+
+		days_re_enable = 1
+
+		days_remove = 70
+
+		modifier = {
+		}
+
+
+		complete_effect = {
+			
+
+
+		}
+
+		remove_effect = {
+			
+			XPA = {
+				declare_war_on = {
+					target = HIT
+					type = annex_everything
+				}
+			}
+
+			
+			
+
+		}
+
+		war_with_on_remove = HIT
+
+		ai_will_do = {
+			factor = 5000
+		}		
+
+	
+
+}
+
+	xpa_attack_sav_and_oly = { 
+		priority = 310
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		allowed = {
+			original_tag = XPA
+		}
+
+		available = {
+
+			AND = {
+
+		has_army_manpower = { size > 250000 }
+			HIT = {
+				exists = no
+			}			
+		
+			}
+
+		}
+
+		visible = {
+			always = yes
+		}
+
+		cost = 0
+
+		fire_only_once = yes
+
+		days_re_enable = 1
+
+		days_remove = 120
+
+		modifier = {
+		}
+
+
+		complete_effect = {
+			
+
+
+		}
+
+		remove_effect = {
+			
+			XPA = {
+				declare_war_on = {
+					target = RON
+					type = annex_everything
+				}
+			}
+			XPA = {
+				declare_war_on = {
+					target = ATX
+					type = annex_everything
+				}
+			}	
+			
+			
+
+		}
+
+		war_with_on_remove = SAV
+		war_with_on_remove = OLY
+
+		ai_will_do = {
+			factor = 5000
+		}		
+
+	
+
+}
+
+	xpa_attack_mad_tam_and_leg = { 
+		priority = 310
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		allowed = {
+			original_tag = XPA
+		}
+
+		available = {
+
+			AND = {
+
+		has_army_manpower = { size > 550000 }
+			OLY = {
+				exists = no
+			}			
+			SAV = {
+				exists = no
+			}		
+			}
+
+		}
+
+		visible = {
+			always = yes
+		}
+
+		cost = 0
+
+		fire_only_once = yes
+
+		days_re_enable = 1
+
+		days_remove = 120
+
+		modifier = {
+		}
+
+
+		complete_effect = {
+			
+
+
+		}
+
+		remove_effect = {
+			
+			XPA = {
+				declare_war_on = {
+					target = LEG
+					type = annex_everything
+				}
+			}
+			XPA = {
+				declare_war_on = {
+					target = MAD
+					type = annex_everything
+				}
+			}
+			XPA = {
+				declare_war_on = {
+					target = TAM
+					type = annex_everything
+				}
+			}				
+
+			set_global_flag = tarmarizu_in_flames
+			
+			
+
+		}
+
+		war_with_on_remove = TAM
+		war_with_on_remove = MAD
+		war_with_on_remove = LEG	
+		
+		complete_effect = {
+			
+
+		}
+
+		ai_will_do = {
+			factor = 5000
+		}		
+
+	
+
+}
+
 
 }

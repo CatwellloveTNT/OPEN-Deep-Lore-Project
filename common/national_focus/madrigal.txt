@@ -188,7 +188,8 @@ focus_tree = {
 		#mutually_exclusive = { focus = ARC_bust_the_myth }
 		relative_position_id = MAD_the_ruler_of_the_people
 		prerequisite = {
-			focus = MAD_the_ruler_of_the_people
+			focus = MAD_the_ruler_of_the_people focus = MAD_the_goddess_of_victory
+			
 		}
 		cost = 5
 		available = {
@@ -217,7 +218,14 @@ focus_tree = {
 
 		completion_reward = {
 
-
+			add_to_variable = {
+				mad_eco_dynamic_cgf = -0.05
+			}
+			add_to_variable = {
+				mad_eco_dynamic_icf = 0.025
+			}		
+			
+			custom_effect_tooltip = MAD_strengthen_the_treasury_tt
 			
 		}
 
@@ -1255,7 +1263,7 @@ focus_tree = {
 		#mutually_exclusive = { focus = ARC_bust_the_myth }
 		relative_position_id = MAD_the_ruler_of_the_people
 		prerequisite = {
-			focus = MAD_the_ruler_of_the_people
+			focus = MAD_the_ruler_of_the_people focus = MAD_the_goddess_of_victory
 		}
 		cost = 5
 		available = {
@@ -1284,7 +1292,9 @@ focus_tree = {
 
 		completion_reward = {
 
-
+			add_dynamic_modifier = {
+				modifier = MAD_dynamic_military
+			}
 			
 		}
 

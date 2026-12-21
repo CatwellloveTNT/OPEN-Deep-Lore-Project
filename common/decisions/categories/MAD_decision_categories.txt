@@ -40,3 +40,20 @@
 
 		visible_when_empty = yes
 	}	
+	MAD_the_battle_for_madrigal = {
+		priority = 799
+
+		icon = SOV_paranoia
+
+	#	scripted_gui = mad_divinity_ui
+
+		allowed = {
+			original_tag = MAD
+		}
+
+		visible = {
+			has_global_flag = war_for_madrigal_ongoing
+		}
+
+		visible_when_empty = yes
+	}		

@@ -2919,7 +2919,7 @@ focus_tree = {
 		prerequisite = {
 			focus = TST_dogfighting_the_tristan_way
 		}			
-		cost = 5
+		cost = 2
 		available = {
 			has_war = no
 		}

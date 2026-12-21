@@ -74,7 +74,7 @@ division_template = {
 
 division_template = {
 	name = "Air Assault Division"
-	division_names_group = PRO_AIR_01
+	division_names_group = XPA_AIR_01
 
 	regiments = {
 		attack_helicopters = { x = 0 y = 0 }

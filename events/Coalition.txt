@@ -2343,6 +2343,42 @@ country_event = { #madrigal reaches out to cls
 
 	}			
 }
+country_event = { #Tamarizu requests cls to embargo madrigal (madrigal's mad.10 handles this event and tamarizu is bypassed in the code)
+	id = col.1074
+	title = col.1074.t
+	desc = col.1074.d
+	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+
+	option = { #ok, sure
+		name = col.1074.a
+		ai_chance = {base = 60}	
+	
+			MAD = {
+			country_event = {
+				id = mad.12
+			}
+		}
+
+		custom_effect_tooltip = extra_space
+
+		CLS = {
+			send_embargo = MAD
+		}
+		PRO = {
+			send_embargo = MAD
+		}
+
+	}
+	option = { #We have no reason to do such a thing
+		name = col.1074.b
+		ai_chance = {base = 40}	
+	
+
+	}	
+}
 
 
 country_event = { #testing event that makes the coalition not make divions

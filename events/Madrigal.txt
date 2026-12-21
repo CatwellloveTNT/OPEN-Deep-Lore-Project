@@ -176,6 +176,149 @@ country_event = { #The Coalition removes sanctions
 
 	}
 }
+country_event = { #Tamarizu proposes the commonwealth protection decree (ruler of the people path)
+	id = mad.8
+	title = mad.8.t
+	desc = mad.8.d
+	#picture = GFX_haki_terror_attack_event_image
 
+	is_triggered_only = yes
+
+	option = { # Absolutely not
+		name = mad.8.a
+		ai_chance = {base = 80}
+
+		TAM = {
+			country_event = {
+				id = tam.5
+			}
+		}
+
+	}
+	option = { # Do we even have a choice?
+		name = mad.8.b
+		ai_chance = {base = 20}
+
+		custom_effect_tooltip = mad.8_tt
+		custom_effect_tooltip = extra_space
+
+		TAM = {
+			annex_country = {
+				target = MAD
+			}
+
+			country_event = {
+				id = tam.6
+			}			
+		}
+
+	}	
+}
+country_event = { #Tamarizu guarantees madrigal after they refuse annexation
+	id = mad.9
+	title = mad.9.t
+	desc = mad.9.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # I'd say thats a best case scenario
+		name = mad.9.a
+		ai_chance = {base = 100}
+
+		
+
+	}
+}
+country_event = { #Tamarizu attacks madrigal after they refuse annexation
+	id = mad.10
+	title = mad.10.t
+	desc = mad.10.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # scripted loc that either says For our Goddess! or For Madrigal!
+		name = mad.10.a
+		ai_chance = {base = 100}
+
+		set_global_flag = war_for_madrigal_ongoing
+
+		CLS = {
+
+			hidden_effect = {
+				if = {
+					limit = { has_global_flag = war_for_madrigal_ongoing }
+
+					country_event = {
+						id = col.1074
+						days = 12
+					}
+				}
+			}
+
+		}		
+
+	}
+}
+country_event = { #Tamarizu proposes the commonwealth protection decree (goddess of victory path)
+	id = mad.11
+	title = mad.11.t
+	desc = mad.11.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # Absolutely not
+		name = mad.11.a
+		ai_chance = {base = 99}
+
+		TAM = {
+			country_event = {
+				id = tam.7
+			}
+		}
+
+	}
+	option = { # Do we even have a choice?
+		name = mad.11.b
+		ai_chance = {base = 1}
+
+		custom_effect_tooltip = mad.8_tt
+		custom_effect_tooltip = extra_space
+
+		TAM = {
+			annex_country = {
+				target = MAD
+			}
+
+			country_event = {
+				id = tam.6
+			}			
+		}
+
+	}	
+}
+country_event = { #cls embargos madrigal
+	id = mad.12
+	title = mad.12.t
+	desc = mad.12.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # Damn
+		name = mad.12.a
+		ai_chance = {base = 100}
+
+		CLS = {
+			send_embargo = MAD
+		}
+		PRO = {
+			send_embargo = MAD
+		}
+
+	}	
+}
 
 

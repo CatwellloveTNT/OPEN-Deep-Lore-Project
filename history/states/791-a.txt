@@ -24,6 +24,7 @@ state={
 	history = {
 		owner = HIT
 		add_core_of = HIT
+		add_core_of = XPA
 
 		victory_points = {
 			14467

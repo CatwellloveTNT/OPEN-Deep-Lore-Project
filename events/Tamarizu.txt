@@ -1,0 +1,234 @@
+﻿#####################
+# TAMARIZU EVENTS
+###########################
+
+add_namespace = tam
+
+
+# opening event
+country_event = {
+	id = tam.1
+	title = tam.1.t
+	desc = tam.1.d
+	picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = tam.1.a
+		ai_chance = {factor = 100}
+
+	}
+}
+country_event = { #this event shoots when xpa attacks hitagawa
+	id = tam.2
+	title = tam.2.t
+	desc = tam.2.d
+	picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = tam.2.a
+		ai_chance = {factor = 100}
+
+		USH = {
+			country_event = {
+				id = ush.1
+			}
+		}
+
+		if = {
+			limit = { MAD = {
+				has_completed_focus = MAD_the_ruler_of_the_people
+			} }
+
+			MAD = {
+				country_event = {
+					id = mad.8
+				}
+			}
+
+			else_if = {
+				limit = { MAD = {
+					has_completed_focus = MAD_the_goddess_of_victory
+				} }
+
+				MAD = {
+					country_event = {
+						id = mad.11
+					}
+				}
+
+			}
+
+			else = { #if for whatsoever reason the player does not push their focus tree at all, they still get the event
+				MAD = {
+					country_event = {
+						id = mad.8
+					}
+				}
+			}
+
+		}
+
+	}
+}
+country_event = { #ushon accepts annexation
+	id = tam.3
+	title = tam.3.t
+	desc = tam.3.d
+	picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # 
+		name = tam.3.a
+		ai_chance = {factor = 100}
+
+		TAM = {
+			annex_country = {
+				target = USH
+			}
+		}
+
+	}
+}
+
+country_event = { #ushon refuses to be annexed
+	id = tam.4
+	title = tam.4.t
+	desc = tam.4.d
+	picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #it wasnt a question
+		name = tam.4.a
+		ai_chance = {base = 90}
+
+		TAM = {
+			declare_war_on = {
+				target = USH
+				type = take_core_state
+			}
+		}
+
+	}
+	option = { #i guess they shall serve as a buffer state
+		name = tam.4.b
+		ai_chance = {base = 10}
+
+	}	
+}
+
+country_event = { #madrigal refuses to be annexed
+	id = tam.5
+	title = tam.5.t
+	desc = tam.5.d
+	picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #They must still be protected
+		name = tam.5.a
+		ai_chance = {base = 60}
+
+		TAM = {
+			give_guarantee = MAD
+		}
+
+		MAD = {
+			country_event = {
+				id = mad.9
+			}
+		}
+
+	}
+	option = { #We cannot risk our flank being exposed
+		name = tam.5.b
+		ai_chance = {base = 40}
+
+		TAM = {
+			declare_war_on = {
+				target = MAD
+				type = take_core_state
+			}
+
+		}
+
+		MAD = {
+			country_event = {
+				id = mad.10
+			}
+		}
+
+	}	
+}
+country_event = { #madrigal submits
+	id = tam.6
+	title = tam.6.t
+	desc = tam.6.d
+	picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Good
+		name = tam.6.a
+		ai_chance = {base = 100}
+
+
+	}	
+}
+country_event = { #MADRIGAL REFUSES DIPLOMACY
+	id = tam.7
+	title = tam.7.t
+	desc = tam.7.d
+	picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Then we have no other choice
+		name = tam.7.a
+		ai_chance = {base = 100}
+
+		TAM = {
+			declare_war_on = {
+				target = MAD
+				type = take_core_state
+			}
+		}
+
+		MAD = {
+			country_event = {
+				id = mad.10
+			}
+		}	
+
+	}
+
+}
+country_event = { #Madrigal wins the war for madrigal
+	id = tam.8
+	title = tam.8.t
+	desc = tam.8.d
+	picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #Shit
+		name = tam.8.a
+		ai_chance = {base = 100}
+
+		TAM = {
+			set_country_flag = tam_lost_war_for_madrigal
+		}
+
+
+	}
+
+}
+
+
+
+

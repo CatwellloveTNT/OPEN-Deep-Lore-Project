@@ -1,0 +1,42 @@
+﻿#####################
+# USHON EVENTS
+###########################
+
+add_namespace = ush
+
+
+# opening event
+country_event = {
+	id = ush.1
+	title = ush.1.t
+	desc = ush.1.d
+	picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { #ush lets itself be annexed
+		name = ush.1.a
+		ai_chance = {factor = 100}
+
+		TAM = {
+		country_event = {
+			id = tam.3
+		}
+		}
+
+
+	}
+
+	option = { #USHON REFUSES DIPLOMACY
+		name = ush.1.b
+		ai_chance = {factor = 100}
+
+		TAM = {
+		country_event = {
+			id = tam.4
+		}
+		}
+
+	}
+
+}

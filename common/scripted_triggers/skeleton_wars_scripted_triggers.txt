@@ -1,0 +1,12 @@
+tam_win_the_battle_of_madrigal_scripted_trigger = {
+
+
+	MAD = {
+		AND = {
+		has_global_flag = war_for_madrigal_ongoing
+		surrender_progress = 0.90
+		}		
+	}
+
+
+}

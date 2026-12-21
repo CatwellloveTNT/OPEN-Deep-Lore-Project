@@ -137,5 +137,55 @@ add_ideas = {
 
 }
 
+add_dynamic_modifier = {
+	modifier = MAD_dynamic_economy
+}
+
+# -------------------------------------- MADRIGAL ECONOMY VARS --------------------------------------
+set_variable = { mad_eco_dynamic_st = 0.00 } #stability
+set_variable = { mad_eco_dynamic_mef = -0.05 } #max efficency cap
+set_variable = { mad_eco_dynamic_egf = -0.05 } #efficieny growth
+set_variable = { mad_eco_dynamic_icf = -0.05 } #factory output
+set_variable = { mad_eco_dynamic_cgf = 0.10 } #consumer goods factor
+set_variable = { mad_eco_dynamic_bf = -0.15 } #constrution speed
+set_variable = { mad_eco_dynamic_icd = -0.10 } #dockyard output
+set_variable = { mad_eco_dynamic_bunker_speed = 0.00 } #bunker build speed
+set_variable = { mad_eco_dynamic_adf = 0.0 } #enemy strat bombing on our factories factor
+set_variable = { mad_eco_dynamic_frf = 0.00 } #free repair factor
+set_variable = { mad_eco_dynamic_ref = 0.00 } #repair factor
+set_variable = { mad_eco_dynamic_lrf = -0.10 } #local resources factor
+set_variable = { mad_eco_dynamic_plrpf = -0.10 } #lack of resources penality factor
+# -------------------------------------- MADRIGAL MILITARY VARS --------------------------------------
+set_variable = { mad_dynamic_army_aaf = -0.05 } #army attack
+set_variable = { mad_dynamic_army_adf = -0.05 } #army defense
+set_variable = { mad_dynamic_army_asf = 0.0 } #army speed
+set_variable = { mad_dynamic_army_aof = -0.15 } #army org
+set_variable = { mad_dynamic_army_aor = 0 } #army org regain
+set_variable = { mad_dynamic_army_btf = -0.1 } #army breakthrough
+set_variable = { mad_dynamic_army_mpf = -0.20 } #max planning
+set_variable = { mad_dynamic_army_pns = 0 } #lol pns #planning speed
+set_variable = { mad_dynamic_army_spf = 0 } #supply consumption factor
+set_variable = { mad_dynamic_army_mtl = 0.0 } #min training time
+set_variable = { mad_dynamic_army_con = 0.00 } #recruitable pop %
+set_variable = { mad_dynamic_army_crb = 0.0 } #coordination bonus
+set_variable = { mad_dynamic_army_ahf = 0.00 } #army health
+set_variable = { mad_dynamic_army_rcf = 0.00 } #recon factor
+set_variable = { mad_dynamic_army_mdi = 0 } #max entrenchment
+set_variable = { mad_dynamic_army_mdf = 0.00 } #entrenchment speed
+set_variable = { mad_dynamic_army_lbef = 0.00 } #land fort effectiveness
+set_variable = { mad_dynamic_army_ifcf = 0.00} #intel from combat factor
+set_variable = { mad_dynamic_army_aaaf = 0.00} #armor specific attack factor
+# -------------------------------------- MADRIGAL AIR FORCE VARS --------------------------------------
+set_variable = { mad_dynamic_air_acf = 0} #air accidents
+set_variable = { mad_dynamic_air_aagf = -0.10} # air agility
+set_variable = { mad_dynamic_air_aatkf = -0.10} #air attack
+set_variable = { mad_dynamic_air_adf = -0.10} # air defense
+set_variable = { mad_dynamic_air_nstf = 0} # naval strike factor
+set_variable = { mad_dynamic_air_arf = 0.00} # air range
+set_variable = { mad_dynamic_air_ase = 0.0} # air superiority
+set_variable = { mad_dynamic_air_gtf = 0.05} # ground attack factor
+set_variable = { mad_dynamic_air_ahdf = 0.1} # air home defense factor
+set_variable = { mad_dynamic_air_asbc = -0.10 } # air_superiority_bonus_in_combat
+
 set_war_support = 0.07
 set_stability = 0.15

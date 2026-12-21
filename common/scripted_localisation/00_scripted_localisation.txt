@@ -537,4 +537,27 @@ defined_text = { #
 	}
 }
 
+defined_text = { # 
+	name = mad_battle_of_madrigal_for_the_nation
+	text = {
+		trigger = {
+			MAD = {
+				has_completed_focus = MAD_the_ruler_of_the_people
+			}
+		}
+	localization_key = mad_battle_of_madrigal_for_the_nation_loc
+	}
+}
+defined_text = { # 
+	name = mad_battle_of_madrigal_for_our_goddess
+	text = {
+		trigger = {
+			MAD = {
+				has_completed_focus = MAD_the_goddess_of_victory
+			}
+		}
+	localization_key = mad_battle_of_madrigal_for_our_goddess_loc
+	}
+}
+
 

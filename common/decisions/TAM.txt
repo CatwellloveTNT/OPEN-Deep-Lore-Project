@@ -1,0 +1,52 @@
+TAM_ai_decisions = {
+	tam_attack_legoshi_if_madrigal_was_defeated = { 
+		priority = 310
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		allowed = {
+			original_tag = TAM
+		}
+
+		available = {
+
+			TAM = {
+				owns_state = 849
+			}
+
+
+		}
+
+		visible = {
+			always = yes		
+		}
+
+		cost = 1
+
+		days_re_enable = 20
+
+		days_remove = 60
+
+		fire_only_once = yes
+
+		modifier = {
+		}
+
+		remove_effect = {
+			
+			TAM = {
+				declare_war_on = {
+					target = LEG
+					type = annex_everything
+				}
+			}
+
+
+		}
+
+
+		ai_will_do = {
+			factor = 500
+		}		
+	}
+}

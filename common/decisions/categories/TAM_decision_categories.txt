@@ -1,0 +1,36 @@
+	
+	TAM_the_battle_for_madrigal = {
+		priority = 799
+
+		icon = SOV_paranoia
+
+	#	scripted_gui = mad_divinity_ui
+
+		allowed = {
+			original_tag = TAM
+		}
+
+		visible = {
+			has_global_flag = war_for_madrigal_ongoing
+		}
+
+		visible_when_empty = no
+	}
+	
+	TAM_ai_decisions = {
+		priority = 799
+
+		icon = SOV_paranoia
+
+	#	scripted_gui = mad_divinity_ui
+
+		allowed = {
+			original_tag = TAM
+		}
+
+		visible = {
+			always = yes
+		}
+
+		visible_when_empty = yes
+	}	

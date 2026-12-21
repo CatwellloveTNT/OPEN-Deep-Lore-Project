@@ -1,0 +1,12 @@
+tam_wins_the_battle_of_madrigal_scripted_effect = {
+
+	TAM = {
+		annex_country = {
+			target = MAD
+		}
+
+		set_country_flag = tam_defeated_madrigal
+
+	}
+
+}

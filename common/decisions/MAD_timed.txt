@@ -182,3 +182,64 @@
 
 
 	}	
+
+	MAD_the_battle_for_madrigal = {
+
+
+	mad_survive_war_for_madrigal = {
+		priority = 200
+		icon = GFX_decision_eng_trade_unions_support
+		days_mission_timeout = 120
+		is_good = no
+		days_re_enable = 5
+
+
+		activation = {
+			has_global_flag =  war_for_madrigal_ongoing
+		}
+
+		available = {
+
+			always = no
+			
+		
+		}
+
+		fire_only_once = yes
+
+		visible = {
+
+			has_global_flag =  war_for_madrigal_ongoing
+		}
+
+
+		complete_effect = {
+
+
+		}
+
+		timeout_effect = {
+
+			TAM = {
+				country_event = {
+					id = tam.8
+				}
+			}
+
+			white_peace = TAM
+
+			MAD = {
+				set_country_flag = mad_survived_battle_of_madrigal
+			}
+
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+
+
+
+	}	

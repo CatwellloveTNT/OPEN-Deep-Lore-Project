@@ -24,12 +24,12 @@ state={
 	history = {
 		owner = HIT
 		add_core_of = HIT
-
+		add_core_of = XPA
 
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 1
+			arms_factory = 0
 			radar_station = 0
 			dockyard = 0
 			air_base = 0
