@@ -187,5 +187,8 @@ set_variable = { mad_dynamic_air_gtf = 0.05} # ground attack factor
 set_variable = { mad_dynamic_air_ahdf = 0.1} # air home defense factor
 set_variable = { mad_dynamic_air_asbc = -0.10 } # air_superiority_bonus_in_combat
 
+
+recruit_character = MAD_clouds_normal
+
 set_war_support = 0.07
 set_stability = 0.15

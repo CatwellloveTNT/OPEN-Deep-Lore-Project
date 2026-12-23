@@ -207,7 +207,7 @@ technology_folders = {
 	pony_genetics_folder = {
 		ledger = civilian
 		available = {
-		any_country = {
+		
 		has_idea = pony_majority_population
 		NOT = {
 			OR = {
@@ -215,7 +215,7 @@ technology_folders = {
 				has_idea = avian_majority_population
 			}
 		}			
-		}
+		
 
 		}		
 	

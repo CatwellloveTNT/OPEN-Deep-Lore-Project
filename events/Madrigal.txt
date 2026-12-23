@@ -71,6 +71,27 @@ country_event = { #clouds must decide what type of leader she wants to be
 			set_country_flag = msb_mad_divinity_anticrash
 		}		
 
+		set_politics = {
+		ruling_party = felineism
+    	elections_allowed = no
+    	last_election = "2032.1.1"
+    	election_frequency = 48
+		}
+
+		set_political_party = {
+			ideology = felineism
+			popularity = 50
+		}
+
+		add_country_leader_role = {
+			character = MAD_clouds_normal
+			promote_leader = yes
+			country_leader = {
+				ideology = catgirlism
+				expire = "2055.1.1.1"
+			}
+		}
+
 	}
 	option = { # I am their goddess, i will guide them
 		name = mad.3.b
@@ -97,6 +118,31 @@ country_event = { #clouds must decide what type of leader she wants to be
 
 		MSB = {
 			set_country_flag = msb_mad_divinity_anticrash
+		}
+
+		recruit_character = MAD_clouds_normal
+
+		set_politics = {
+		ruling_party = felineism
+    	elections_allowed = no
+    	last_election = "2032.1.1"
+    	election_frequency = 48
+		}
+
+		set_political_party = {
+			ideology = felineism
+			popularity = 50
+		}
+		
+		
+
+		add_country_leader_role = {
+			character = MAD_clouds_normal
+			promote_leader = yes
+			country_leader = {
+				ideology = catgirlism
+				expire = "2055.1.1.1"
+			}
 		}
 
 	}	
@@ -316,6 +362,89 @@ country_event = { #cls embargos madrigal
 		}
 		PRO = {
 			send_embargo = MAD
+		}
+
+	}	
+}
+country_event = { #clouds sees to the domestic sitation
+	id = mad.13
+	title = mad.13.t
+	desc = mad.13.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # lets patch this up
+		name = mad.13.a
+		ai_chance = {base = 100}
+
+
+	}	
+}
+country_event = { #legoshi says no (scripted event  that bypasses legoshi)
+	id = mad.14
+	title = mad.14.t
+	desc = mad.14.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # unfortunate
+		name = mad.14.a
+		ai_chance = {base = 100}
+
+		hidden_effect = {
+			
+			country_event = {
+				id = mad.15
+				days = 1
+			}
+			
+		}
+
+	}	
+}
+country_event = { #savimb says no (scripted event  that bypasses savimb)
+	id = mad.15
+	title = mad.15.t
+	desc = mad.15.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # unfortunate
+		name = mad.15.a
+		ai_chance = {base = 100}
+
+
+		hidden_effect = {
+			
+			country_event = {
+				id = mad.16
+				days = 1
+			}
+			
+		}		
+
+	}	
+}
+country_event = { #sanby says no (scripted event  that bypasses sanby)
+	id = mad.16
+	title = mad.16.t
+	desc = mad.16.d
+	#picture = GFX_haki_terror_attack_event_image
+
+	is_triggered_only = yes
+
+	option = { # unfortunate
+		name = mad.16.a
+		ai_chance = {base = 100}
+
+		hidden_effect = {
+			news_event = {
+				id = news.46
+				days = 1
+			}
 		}
 
 	}	

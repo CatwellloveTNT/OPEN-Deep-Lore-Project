@@ -1405,7 +1405,7 @@ country_event = { #Arcadia comes to the coalition states to help put extra sanct
 
 		custom_effect_tooltip = col.1032_a_tt
 
-		add_to_variable = {
+		add_to_variable = { #BOND WITH OUR LITTLE SIBLINGS yes 1
 			global.coalition_said_yes = 1
 		}
 
@@ -1430,7 +1430,7 @@ country_event = { #Arcadia comes to the coalition states to help put extra sanct
 
 		custom_effect_tooltip = col.1032_b_tt
 
-		add_to_variable = {
+		add_to_variable = {#BOND WITH OUR LITTLE SIBLINGS no 1
 			global.coalition_said_no = 1
 		}
 
@@ -2234,7 +2234,7 @@ country_event = { #Arcadia sends the coalition states a request to intervene in 
 		name = col.1072.a
 		ai_chance = {base = 80}	
 	
-		add_to_variable = {
+		add_to_variable = { #BOND WITH OUR LITTLE SIBLINGS YES 2
 			global.coalition_said_yes = 1
 		}
 
@@ -2277,7 +2277,7 @@ country_event = { #Arcadia sends the coalition states a request to intervene in 
 		name = col.1072.b
 		ai_chance = {base = 20}	
 	
-		add_to_variable = {
+		add_to_variable = { #BOND WITH OUR LITTLE SIBLINGS NO 2
 			global.coalition_said_no = 1
 
 		}
@@ -2378,6 +2378,167 @@ country_event = { #Tamarizu requests cls to embargo madrigal (madrigal's mad.10 
 	
 
 	}	
+}
+country_event = { #upon the outbreak of the laventillian war against arcaida, kyle garatz, leader of the coalition states proposes a massive land lease package for arcadia
+	id = col.1075
+	title = col.1075.t
+	desc = col.1075.d
+	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+
+	option = { #Those little ponies need our help, and they need it now
+		name = col.1075.a
+		ai_chance = {base = 90}	
+	
+		country_event = {
+			id = col.1076
+			days = 1
+		}
+
+		add_to_variable = { #BOND WITH OUR LITTLE SIBLINGS yes 3
+			global.coalition_said_yes = 1
+
+		}			
+
+		custom_effect_tooltip = extra_space
+		custom_effect_tooltip = coalition_arcadian_land_lease
+		custom_effect_tooltip = extra_space		
+		custom_effect_tooltip = col.1032_a_tt
+
+	}
+	option = { #Arcadia can handle herself
+		name = col.1075.b
+		ai_chance = {base = 10}	
+	
+		add_to_variable = { #BOND WITH OUR LITTLE SIBLINGS NO 3
+			global.coalition_said_no = 1
+
+		}		
+
+		custom_effect_tooltip = col_1072_b_tt	
+
+	}	
+}
+country_event = { #event 1 that lists off all land lease to be sent to the arcadians
+	id = col.1076
+	title = col.1076.t
+	desc = col.1076.d
+	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+
+
+	option = { #There's more!
+		name = col.1076.a
+		ai_chance = {base = 100}	
+	
+		country_event = {
+			id = col.1077
+			days = 1
+		}
+
+
+			ARC = {
+			country_event = {
+				id = arc.61
+				days = 1
+			}
+		}
+
+	}
+	
+}
+
+country_event = { #event 2 that lists off all land lease to be sent to the arcadians
+	id = col.1077
+	title = col.1077.t
+	desc = col.1077.d
+	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+
+	option = { #Those little ponies need our help, and they need it now
+		name = col.1077.a
+		ai_chance = {base = 90}	
+	
+		country_event = {
+			id = col.1078
+			days = 1
+		}
+
+			ARC = {
+			country_event = {
+				id = arc.62
+				days = 2
+			}
+		}
+			
+		custom_effect_tooltip = extra_space
+		custom_effect_tooltip = thats_alot_of_stuff_tt
+
+	}
+	
+}
+
+country_event = { #event 3 that lists off all land lease to be sent to the arcadians
+	id = col.1078
+	title = col.1078.t
+	desc = col.1078.d
+	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+
+
+	option = { #There's more!
+		name = col.1078.a
+		ai_chance = {base = 100}	
+	
+		country_event = {
+			id = col.1079
+			days = 1
+		}
+
+
+			ARC = {
+			country_event = {
+				id = arc.63
+				days = 2
+			}
+		}
+
+	}
+	
+}
+
+country_event = { #event 3 that lists off all land lease to be sent to the arcadians
+	id = col.1079
+	title = col.1079.t
+	desc = col.1079.d
+	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+
+
+	option = { #Thats alot of stuff
+		name = col.1079.a
+		ai_chance = {base = 100}	
+	
+
+			ARC = {
+			country_event = {
+				id = arc.64
+				days = 2
+			}
+		}
+
+	}
+	
 }
 
 

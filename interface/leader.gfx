@@ -1,0 +1,9 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_clouds_normal_portrait"
+		texturefile = "gfx/leaders/MAD/portrait_mad_clouds_normal.dds"
+	}
+
+
+}

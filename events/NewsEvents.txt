@@ -732,4 +732,20 @@ news_event = { #Xperia Proclaims Empire
 
 }
 
+news_event = { #The MDO is created
+	id = news.46
+	title = news.46.t
+	desc = news.46.d
+	picture = GFX_news_haki_terror_attack_event_image
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = news.46.a
+	}
+
+}
+
 

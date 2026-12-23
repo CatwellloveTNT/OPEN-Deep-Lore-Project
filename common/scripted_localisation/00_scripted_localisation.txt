@@ -559,5 +559,30 @@ defined_text = { #
 	localization_key = mad_battle_of_madrigal_for_our_goddess_loc
 	}
 }
+defined_text = { # 
+	name = cls_we_helped_srakin_dynamic_dialogue
+	text = {
+		trigger = {
+			CLS = {
+				has_country_flag = cls_we_helped_srakin
+			}
+		}
+	localization_key = cls_we_helped_srakin_dynamic_dialogue_loc
+	}
+}
+defined_text = { # 
+	name = cls_we_did_not_helped_srakin_dynamic_dialogue
+	text = {
+		trigger = {
+			CLS = {
+				NOT = {
+					has_country_flag = cls_we_helped_srakin
+				}
+				
+			}
+		}
+	localization_key = cls_we_did_not_helped_srakin_dynamic_dialogue_loc
+	}
+}
 
 

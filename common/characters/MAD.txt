@@ -1,0 +1,18 @@
+characters={
+	MAD_clouds_normal={
+		name="Clouds"
+		portraits={
+			civilian={
+				large="GFX_clouds_normal_portrait"
+			}
+		}
+		country_leader={
+			ideology=catgirlism
+			traits={
+
+			}
+		desc = ""			
+			expire="2050.1.1.1"
+		}
+	}
+}

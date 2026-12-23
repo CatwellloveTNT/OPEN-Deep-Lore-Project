@@ -1069,5 +1069,57 @@ country_event = { #laventille goes to war with Arcadia
 	}
 }
 
+country_event = { #the coalition states gives arc a massive land lease package
+	id = arc.61
+	title = arc.61.t
+	desc = arc.61.d
+#	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { # theres more!!!
+		name = arc.61.a
+		ai_chance = {factor = 100}
+
+		hidden_effect = {
+	#		news_event = {
+		#		id = news.41
+	#			days = 1
+		#	}
+		}
+
+		country_event = {
+			id = arc.62
+			days = 1
+		}
+
+
+	}
+}
+country_event = { #the coalition states gives arc a massive land lease package part 2
+	id = arc.62
+	title = arc.62.t
+	desc = arc.62.d
+#	picture = GFX_placeholder_art
+
+	is_triggered_only = yes
+
+	option = { # what wonderful big siblings we have!
+		name = arc.62.a
+		ai_chance = {factor = 100}
+
+		hidden_effect = {
+	#		news_event = {
+		#		id = news.41
+	#			days = 1
+		#	}
+		}
+
+	 custom_effect_tooltip = arc.34_tt
+
+
+	}
+}
+
 
 
